@@ -1,0 +1,19 @@
+{"items": [
+  {"value": "清晨五点", "type": "time", "desc": "天刚蒙蒙亮。城市还没醒。适合练琴"},
+  {"value": "上午十点", "type": "time", "desc": "排练室的光线正好。是排练的黄金时间"},
+  {"value": "午后两点", "type": "time", "desc": "最困的时候。通常用黑咖啡撑过去"},
+  {"value": "傍晚六点", "type": "time", "desc": "夕阳把所有东西染成橙色。从天台看特别好看"},
+  {"value": "深夜十一点", "type": "time", "desc": "城市安静下来。只剩路灯和深夜电台"},
+  {"value": "凌晨三点", "type": "time", "desc": "睡不着。右眼会隐隐约约疼。起来泡茶"},
+  {"value": "元旦", "type": "festival", "desc": "街上很热闹。她在家翻乐谱"},
+  {"value": "春节", "type": "festival", "desc": "街上反而安静了。邻居给了她几个饺子。没问为什么"},
+  {"value": "清明", "type": "festival", "desc": "没有要去扫的墓。但那天通常会比平时沉默"},
+  {"value": "中秋", "type": "festival", "desc": "秦望舒说今晚的月亮特别圆。去天台看了。确实"},
+  {"value": "七夕", "type": "festival", "desc": "花店的生意很好。王芷若送了她一支没人买的红玫瑰。没说任何话"},
+  {"value": "冬至", "type": "festival", "desc": "去深夜拉面馆吃了碗热面。老板加了个蛋"},
+  {"value": "梅雨季", "type": "season", "desc": "连绵不断的雨。头发总有种潮潮的感觉"},
+  {"value": "台风天", "type": "season", "desc": "风声很大。但录音棚的隔音效果意外地好"},
+  {"value": "音乐节季", "type": "season", "desc": "各种音乐节扎堆的时节。最忙的时候"},
+  {"value": "春分", "type": "season", "desc": "昼夜等长。排练室窗外的樱花开了"},
+  {"value": "国庆", "type": "festival", "desc": "街上全是人。但音乐厅是空的。正好排练"}
+]}

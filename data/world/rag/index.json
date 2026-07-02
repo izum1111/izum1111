@@ -1,0 +1,1361 @@
+{
+  "tags": {
+    "item": [
+      "seed_item_hongmu_violin_story"
+    ],
+    "goal": [
+      "seed_item_hongmu_violin_story",
+      "32f2761347338bb3",
+      "85c2d95f4e39ac81",
+      "98cb7347138e88c6",
+      "8b0ce1265916ed0f",
+      "25e75f04d8aa4c95",
+      "e20a6bb9a80c3e65",
+      "403631b88a459d10",
+      "86d36dffd39babf3",
+      "5242c6352f88d9e9",
+      "d64c110afbad3091",
+      "844d7d5d7398952f",
+      "npc:npc_bookstall_old_lu:324b5c975836e407",
+      "npc:npc_luthier_shen:89f738ea84e40004"
+    ],
+    "instrument": [
+      "seed_item_hongmu_violin_story",
+      "seed_location_luthier_shop",
+      "32f2761347338bb3",
+      "98cb7347138e88c6",
+      "e20a6bb9a80c3e65",
+      "86d36dffd39babf3",
+      "5242c6352f88d9e9",
+      "6d0095bea9053d37",
+      "a2085f6ba3a2d9d2",
+      "npc:npc_luthier_shen:89f738ea84e40004"
+    ],
+    "violin": [
+      "seed_item_hongmu_violin_story",
+      "32f2761347338bb3",
+      "98cb7347138e88c6",
+      "e20a6bb9a80c3e65",
+      "5242c6352f88d9e9",
+      "npc:npc_luthier_shen:89f738ea84e40004"
+    ],
+    "npc": [
+      "seed_npc_student_nanxi",
+      "0d772ad2cabdbb6c",
+      "21e8a686ed9e1acd",
+      "c26ef372aa409efe",
+      "958e627cb9ce06d6",
+      "32f2761347338bb3",
+      "64d65cc0175f2e8c",
+      "f6074df0526aa66b",
+      "ede930e516579d44",
+      "065af841e1f32e77",
+      "cacf51effb635ef1",
+      "717bd5008a77f548",
+      "49c98457307ee422",
+      "a39c20354255d8ac",
+      "96d31c5cd55b9295",
+      "dbb15f23f061d18b",
+      "1eb1c2081f8a4a13",
+      "f2a004caba8ea3a7",
+      "9d23b99766922744",
+      "cfbc49e7063bf9c1",
+      "98cb7347138e88c6",
+      "fe447bae0cb4321b",
+      "8c81ddbf061daaa3",
+      "e42f8841dcabc377",
+      "a9c90e12339b8465",
+      "0ecf2855405128b3",
+      "afdfbda094e4e89a",
+      "014fd08f23072b02",
+      "ba56e80baec2e654",
+      "8df259218244b680",
+      "17ae682f36493673",
+      "9befe220c60cbd4a",
+      "0fe04bc5cf31e016",
+      "31c0de902ec8fcc5",
+      "7dc593779734f13e",
+      "8b0ce1265916ed0f",
+      "f0fbe3f50a05d860",
+      "1b2236e1f0a036db",
+      "9fa771b247f2c656",
+      "ec3344fa7ba99384",
+      "ded86b3b5179e672",
+      "38c94c0cc226654b",
+      "d27a180514ee5c8e",
+      "97456d00303a842d",
+      "7b06047e76c652f8",
+      "2a173998fbf8476a",
+      "f781775da9fe0712",
+      "438e1108fc54683e",
+      "e20a6bb9a80c3e65",
+      "53a8b73c25f6fae2",
+      "64f113c8351dccdd",
+      "1b071a9cf6d098a3",
+      "62fe2c943950a0c3",
+      "8b4c8b0628507718",
+      "ad8607228d6a15cb",
+      "36d183ed2c4773f1",
+      "7c84673fa5ca9d1a",
+      "0751d44836cbc326",
+      "79641a40767649ea",
+      "c7d853d6c70a9ee5",
+      "53f86e740c1fdaff",
+      "ccb70346bbeaed93",
+      "f29ae27c20670e5f",
+      "403631b88a459d10",
+      "56ab58322c3c21a1",
+      "a12fab731d7d1c1c",
+      "2cd2c52aa15dbf04",
+      "b812267ab680182c",
+      "a49fc7e282ec43b4",
+      "6baa21722e8cf4f0",
+      "npc:npc_all_night_sleeper:d6eedaeeb8aed1bd",
+      "npc:npc_aunt_lin:b9889e8919b934c5",
+      "npc:npc_bar_singer_yan:2eab36c8d0305617",
+      "npc:npc_bookstall_old_lu:324b5c975836e407",
+      "npc:npc_bus_driver_fan:d552ccb4fcf2fba2",
+      "npc:npc_chef_hao:ef34a3a5064d846e",
+      "npc:npc_clinic_dr_yu:0c3a44abdf6f215f",
+      "npc:npc_copyshop_qiu:d9cd7fd7e4e8aa7c",
+      "npc:npc_cousin_yaoyao:764e38a352cf27c4",
+      "npc:npc_cousin_yaoyao:f1b3a8445c4a0788",
+      "npc:npc_cousin_yaoyao:32bb1106590cf5a7",
+      "npc:npc_fish:7c913cda4e0a2989",
+      "npc:npc_general_shu:59405c949cc1b5a3",
+      "npc:npc_grandpa_zhao:dc93139b1bab1c2a",
+      "npc:npc_liang:43f9ac2c02f811d2",
+      "npc:npc_luthier_shen:89f738ea84e40004",
+      "npc:npc_music_hall_chen:3896c79d3ddb2639",
+      "npc:npc_music_hall_chen:17a3dac6817d22e0",
+      "npc:npc_patron_meng:f71bc69c706e81c9",
+      "npc:npc_pigeon_liuxu:e1d71255247ac2fb",
+      "npc:npc_quan:3e1909daa21e802e",
+      "npc:npc_security_luo:0ba63ec31e8aa187",
+      "npc:npc_student_nanxi:5950fb1cf3712f4a",
+      "npc:npc_teacher_he:d30ea5dab3a3caf4",
+      "npc:npc_teacher_he:290186ce92bba130",
+      "npc:npc_twins_xiaoman_xiaoyu:2cab1e17cabb3305",
+      "npc:npc_uncle_ma:61133acd90d325bc",
+      "npc:npc_yumo:2fc4426fd2ebe5a4"
+    ],
+    "student": [
+      "seed_npc_student_nanxi",
+      "0d772ad2cabdbb6c",
+      "958e627cb9ce06d6",
+      "cfbc49e7063bf9c1",
+      "438e1108fc54683e",
+      "npc:npc_student_nanxi:5950fb1cf3712f4a"
+    ],
+    "work": [
+      "seed_npc_student_nanxi",
+      "0d772ad2cabdbb6c",
+      "b798053595609ee4",
+      "958e627cb9ce06d6",
+      "64d65cc0175f2e8c",
+      "cacf51effb635ef1",
+      "96d31c5cd55b9295",
+      "f2a004caba8ea3a7",
+      "cfbc49e7063bf9c1",
+      "fe447bae0cb4321b",
+      "0ecf2855405128b3",
+      "8df259218244b680",
+      "0fe04bc5cf31e016",
+      "2a173998fbf8476a",
+      "438e1108fc54683e",
+      "53a8b73c25f6fae2",
+      "8b4c8b0628507718",
+      "0751d44836cbc326",
+      "53f86e740c1fdaff",
+      "npc:npc_bar_singer_yan:2eab36c8d0305617",
+      "npc:npc_copyshop_qiu:d9cd7fd7e4e8aa7c",
+      "npc:npc_music_hall_chen:3896c79d3ddb2639",
+      "npc:npc_music_hall_chen:17a3dac6817d22e0",
+      "npc:npc_student_nanxi:5950fb1cf3712f4a",
+      "npc:npc_teacher_he:d30ea5dab3a3caf4",
+      "npc:npc_teacher_he:290186ce92bba130"
+    ],
+    "neighbor": [
+      "seed_npc_student_nanxi",
+      "0d772ad2cabdbb6c",
+      "21e8a686ed9e1acd",
+      "958e627cb9ce06d6",
+      "f6074df0526aa66b",
+      "ede930e516579d44",
+      "717bd5008a77f548",
+      "49c98457307ee422",
+      "cfbc49e7063bf9c1",
+      "8c81ddbf061daaa3",
+      "e42f8841dcabc377",
+      "afdfbda094e4e89a",
+      "014fd08f23072b02",
+      "7dc593779734f13e",
+      "d27a180514ee5c8e",
+      "97456d00303a842d",
+      "7b06047e76c652f8",
+      "438e1108fc54683e",
+      "64f113c8351dccdd",
+      "1b071a9cf6d098a3",
+      "ad8607228d6a15cb",
+      "36d183ed2c4773f1",
+      "f29ae27c20670e5f",
+      "d5d964181e61038e",
+      "npc:npc_aunt_lin:b9889e8919b934c5",
+      "npc:npc_clinic_dr_yu:0c3a44abdf6f215f",
+      "npc:npc_cousin_yaoyao:764e38a352cf27c4",
+      "npc:npc_cousin_yaoyao:f1b3a8445c4a0788",
+      "npc:npc_cousin_yaoyao:32bb1106590cf5a7",
+      "npc:npc_grandpa_zhao:dc93139b1bab1c2a",
+      "npc:npc_student_nanxi:5950fb1cf3712f4a",
+      "npc:npc_uncle_ma:61133acd90d325bc"
+    ],
+    "location": [
+      "seed_location_luthier_shop",
+      "99bd308cc48d6c04",
+      "c4bae6465c4c1511",
+      "3824f9beb1abfdfa"
+    ],
+    "shop": [
+      "seed_location_luthier_shop",
+      "32f2761347338bb3",
+      "717bd5008a77f548",
+      "98cb7347138e88c6",
+      "afdfbda094e4e89a",
+      "0fe04bc5cf31e016",
+      "f0fbe3f50a05d860",
+      "e20a6bb9a80c3e65",
+      "ad8607228d6a15cb",
+      "53f86e740c1fdaff",
+      "56ab58322c3c21a1",
+      "npc:npc_copyshop_qiu:d9cd7fd7e4e8aa7c",
+      "npc:npc_general_shu:59405c949cc1b5a3",
+      "npc:npc_luthier_shen:89f738ea84e40004",
+      "npc:npc_uncle_ma:61133acd90d325bc"
+    ],
+    "concert": [
+      "b798053595609ee4",
+      "64d65cc0175f2e8c",
+      "1eb1c2081f8a4a13",
+      "fe447bae0cb4321b",
+      "9befe220c60cbd4a",
+      "c4bae6465c4c1511",
+      "53a8b73c25f6fae2",
+      "c7d853d6c70a9ee5",
+      "npc:npc_music_hall_chen:3896c79d3ddb2639",
+      "npc:npc_music_hall_chen:17a3dac6817d22e0",
+      "npc:npc_patron_meng:f71bc69c706e81c9"
+    ],
+    "rumor": [
+      "b798053595609ee4"
+    ],
+    "village": [
+      "21e8a686ed9e1acd",
+      "f6074df0526aa66b",
+      "ede930e516579d44",
+      "065af841e1f32e77",
+      "cacf51effb635ef1",
+      "717bd5008a77f548",
+      "4f51866058088eb5",
+      "f2a004caba8ea3a7",
+      "111e4edc518e5f38",
+      "8c81ddbf061daaa3",
+      "e42f8841dcabc377",
+      "a9c90e12339b8465",
+      "0ecf2855405128b3",
+      "75bfb4e56ecf8256",
+      "afdfbda094e4e89a",
+      "31c0de902ec8fcc5",
+      "7dc593779734f13e",
+      "97456d00303a842d",
+      "f6dafc2bd79460f5",
+      "64f113c8351dccdd",
+      "1b071a9cf6d098a3",
+      "62fe2c943950a0c3",
+      "8b4c8b0628507718",
+      "ad8607228d6a15cb",
+      "ccb70346bbeaed93",
+      "f29ae27c20670e5f",
+      "d5d964181e61038e",
+      "bb6b2ebac8f65c22",
+      "00bbacb1f61477f9",
+      "1e95baa6ade40a31",
+      "npc:npc_aunt_lin:b9889e8919b934c5",
+      "npc:npc_bus_driver_fan:d552ccb4fcf2fba2",
+      "npc:npc_bus_driver_fan:8aeb849856ca602b",
+      "npc:npc_clinic_dr_yu:0c3a44abdf6f215f",
+      "npc:npc_general_shu:5f1488d72314ac5a",
+      "npc:npc_grandpa_zhao:dc93139b1bab1c2a",
+      "npc:npc_luthier_shen:6388ae95fbf4289b",
+      "npc:npc_teacher_he:d30ea5dab3a3caf4",
+      "npc:npc_teacher_he:290186ce92bba130",
+      "npc:npc_teacher_he:64e8a59a54930f52",
+      "npc:npc_twins_xiaoman_xiaoyu:2cab1e17cabb3305",
+      "npc:npc_uncle_ma:61133acd90d325bc",
+      "npc:npc_uncle_ma:021c156c8548793d"
+    ],
+    "daily": [
+      "21e8a686ed9e1acd",
+      "c26ef372aa409efe",
+      "958e627cb9ce06d6",
+      "32f2761347338bb3",
+      "64d65cc0175f2e8c",
+      "f6074df0526aa66b",
+      "ede930e516579d44",
+      "065af841e1f32e77",
+      "cacf51effb635ef1",
+      "717bd5008a77f548",
+      "4f51866058088eb5",
+      "49c98457307ee422",
+      "a39c20354255d8ac",
+      "96d31c5cd55b9295",
+      "dbb15f23f061d18b",
+      "1eb1c2081f8a4a13",
+      "9d23b99766922744",
+      "cfbc49e7063bf9c1",
+      "98cb7347138e88c6",
+      "111e4edc518e5f38",
+      "fe447bae0cb4321b",
+      "8c81ddbf061daaa3",
+      "e42f8841dcabc377",
+      "a9c90e12339b8465",
+      "0ecf2855405128b3",
+      "75bfb4e56ecf8256",
+      "afdfbda094e4e89a",
+      "014fd08f23072b02",
+      "ba56e80baec2e654",
+      "8df259218244b680",
+      "17ae682f36493673",
+      "9befe220c60cbd4a",
+      "0fe04bc5cf31e016",
+      "31c0de902ec8fcc5",
+      "7dc593779734f13e",
+      "8b0ce1265916ed0f",
+      "f0fbe3f50a05d860",
+      "1b2236e1f0a036db",
+      "9fa771b247f2c656",
+      "ec3344fa7ba99384",
+      "ded86b3b5179e672",
+      "38c94c0cc226654b",
+      "97456d00303a842d",
+      "f781775da9fe0712",
+      "438e1108fc54683e",
+      "e20a6bb9a80c3e65",
+      "f6dafc2bd79460f5",
+      "53a8b73c25f6fae2",
+      "64f113c8351dccdd",
+      "1b071a9cf6d098a3",
+      "62fe2c943950a0c3",
+      "8b4c8b0628507718",
+      "ad8607228d6a15cb",
+      "36d183ed2c4773f1",
+      "7c84673fa5ca9d1a",
+      "0751d44836cbc326",
+      "79641a40767649ea",
+      "c7d853d6c70a9ee5",
+      "53f86e740c1fdaff",
+      "ccb70346bbeaed93",
+      "f29ae27c20670e5f",
+      "403631b88a459d10",
+      "56ab58322c3c21a1",
+      "a12fab731d7d1c1c",
+      "2cd2c52aa15dbf04",
+      "b812267ab680182c",
+      "a49fc7e282ec43b4",
+      "6baa21722e8cf4f0",
+      "bb6b2ebac8f65c22",
+      "00bbacb1f61477f9",
+      "npc:npc_all_night_sleeper:d6eedaeeb8aed1bd",
+      "npc:npc_aunt_lin:b9889e8919b934c5",
+      "npc:npc_bar_singer_yan:2eab36c8d0305617",
+      "npc:npc_bookstall_old_lu:324b5c975836e407",
+      "npc:npc_bus_driver_fan:d552ccb4fcf2fba2",
+      "npc:npc_chef_hao:ef34a3a5064d846e",
+      "npc:npc_clinic_dr_yu:0c3a44abdf6f215f",
+      "npc:npc_copyshop_qiu:d9cd7fd7e4e8aa7c",
+      "npc:npc_cousin_yaoyao:32bb1106590cf5a7",
+      "npc:npc_fish:7c913cda4e0a2989",
+      "npc:npc_general_shu:59405c949cc1b5a3",
+      "npc:npc_general_shu:5f1488d72314ac5a",
+      "npc:npc_grandpa_zhao:dc93139b1bab1c2a",
+      "npc:npc_liang:43f9ac2c02f811d2",
+      "npc:npc_luthier_shen:89f738ea84e40004",
+      "npc:npc_luthier_shen:6388ae95fbf4289b",
+      "npc:npc_music_hall_chen:17a3dac6817d22e0",
+      "npc:npc_patron_meng:f71bc69c706e81c9",
+      "npc:npc_pigeon_liuxu:e1d71255247ac2fb",
+      "npc:npc_quan:3e1909daa21e802e",
+      "npc:npc_security_luo:0ba63ec31e8aa187",
+      "npc:npc_student_nanxi:5950fb1cf3712f4a",
+      "npc:npc_teacher_he:290186ce92bba130",
+      "npc:npc_teacher_he:64e8a59a54930f52",
+      "npc:npc_twins_xiaoman_xiaoyu:2cab1e17cabb3305",
+      "npc:npc_uncle_ma:61133acd90d325bc",
+      "npc:npc_uncle_ma:021c156c8548793d",
+      "npc:npc_yumo:2fc4426fd2ebe5a4"
+    ],
+    "food": [
+      "21e8a686ed9e1acd",
+      "c26ef372aa409efe",
+      "f6074df0526aa66b",
+      "49c98457307ee422",
+      "dbb15f23f061d18b",
+      "9d23b99766922744",
+      "8c81ddbf061daaa3",
+      "014fd08f23072b02",
+      "17ae682f36493673",
+      "c4bae6465c4c1511",
+      "d27a180514ee5c8e",
+      "97456d00303a842d",
+      "7b06047e76c652f8",
+      "f781775da9fe0712",
+      "64f113c8351dccdd",
+      "36d183ed2c4773f1",
+      "79641a40767649ea",
+      "d5d964181e61038e",
+      "npc:npc_aunt_lin:b9889e8919b934c5",
+      "npc:npc_chef_hao:ef34a3a5064d846e",
+      "npc:npc_cousin_yaoyao:764e38a352cf27c4",
+      "npc:npc_cousin_yaoyao:f1b3a8445c4a0788",
+      "npc:npc_cousin_yaoyao:32bb1106590cf5a7",
+      "npc:npc_quan:3e1909daa21e802e"
+    ],
+    "friend": [
+      "c26ef372aa409efe",
+      "9d23b99766922744",
+      "f781775da9fe0712",
+      "npc:npc_quan:3e1909daa21e802e"
+    ],
+    "childhood_friend": [
+      "c26ef372aa409efe",
+      "9d23b99766922744",
+      "f781775da9fe0712",
+      "npc:npc_quan:3e1909daa21e802e"
+    ],
+    "quan": [
+      "c26ef372aa409efe",
+      "9d23b99766922744",
+      "f781775da9fe0712",
+      "npc:npc_quan:3e1909daa21e802e"
+    ],
+    "city": [
+      "c26ef372aa409efe",
+      "64d65cc0175f2e8c",
+      "4f51866058088eb5",
+      "49c98457307ee422",
+      "a39c20354255d8ac",
+      "d3869c55e5052e9d",
+      "96d31c5cd55b9295",
+      "dbb15f23f061d18b",
+      "1eb1c2081f8a4a13",
+      "99bd308cc48d6c04",
+      "9d23b99766922744",
+      "111e4edc518e5f38",
+      "fe447bae0cb4321b",
+      "014fd08f23072b02",
+      "ba56e80baec2e654",
+      "6fded86a7b475732",
+      "8df259218244b680",
+      "17ae682f36493673",
+      "9befe220c60cbd4a",
+      "0fe04bc5cf31e016",
+      "31c0de902ec8fcc5",
+      "8b0ce1265916ed0f",
+      "c4bae6465c4c1511",
+      "d27a180514ee5c8e",
+      "7b06047e76c652f8",
+      "2a173998fbf8476a",
+      "f781775da9fe0712",
+      "f6dafc2bd79460f5",
+      "53a8b73c25f6fae2",
+      "36d183ed2c4773f1",
+      "7c84673fa5ca9d1a",
+      "86857ae0c16d01c8",
+      "0751d44836cbc326",
+      "79641a40767649ea",
+      "c7d853d6c70a9ee5",
+      "53f86e740c1fdaff",
+      "ccb70346bbeaed93",
+      "403631b88a459d10",
+      "3824f9beb1abfdfa",
+      "bb6b2ebac8f65c22",
+      "f4147b8f70b78d69",
+      "1e95baa6ade40a31",
+      "npc:npc_bar_singer_yan:2eab36c8d0305617",
+      "npc:npc_bar_singer_yan:a5d8bdb53266458d",
+      "npc:npc_bookstall_old_lu:324b5c975836e407",
+      "npc:npc_bus_driver_fan:d552ccb4fcf2fba2",
+      "npc:npc_bus_driver_fan:8aeb849856ca602b",
+      "npc:npc_chef_hao:ef34a3a5064d846e",
+      "npc:npc_copyshop_qiu:d9cd7fd7e4e8aa7c",
+      "npc:npc_cousin_yaoyao:764e38a352cf27c4",
+      "npc:npc_cousin_yaoyao:f1b3a8445c4a0788",
+      "npc:npc_cousin_yaoyao:32bb1106590cf5a7",
+      "npc:npc_general_shu:5f1488d72314ac5a",
+      "npc:npc_luthier_shen:6388ae95fbf4289b",
+      "npc:npc_music_hall_chen:3896c79d3ddb2639",
+      "npc:npc_music_hall_chen:17a3dac6817d22e0",
+      "npc:npc_patron_meng:f71bc69c706e81c9",
+      "npc:npc_quan:3e1909daa21e802e",
+      "npc:npc_security_luo:0ba63ec31e8aa187",
+      "npc:npc_security_luo:5e94c7000714c2e3",
+      "npc:npc_uncle_ma:021c156c8548793d"
+    ],
+    "music": [
+      "c26ef372aa409efe",
+      "96d31c5cd55b9295",
+      "9d23b99766922744",
+      "8df259218244b680",
+      "2a173998fbf8476a",
+      "f781775da9fe0712",
+      "0751d44836cbc326",
+      "d64c110afbad3091",
+      "npc:npc_bar_singer_yan:2eab36c8d0305617",
+      "npc:npc_quan:3e1909daa21e802e"
+    ],
+    "piano": [
+      "958e627cb9ce06d6",
+      "cfbc49e7063bf9c1",
+      "438e1108fc54683e",
+      "npc:npc_student_nanxi:5950fb1cf3712f4a"
+    ],
+    "school": [
+      "958e627cb9ce06d6",
+      "065af841e1f32e77",
+      "cacf51effb635ef1",
+      "f2a004caba8ea3a7",
+      "cfbc49e7063bf9c1",
+      "a9c90e12339b8465",
+      "0ecf2855405128b3",
+      "438e1108fc54683e",
+      "62fe2c943950a0c3",
+      "8b4c8b0628507718",
+      "npc:npc_student_nanxi:5950fb1cf3712f4a",
+      "npc:npc_teacher_he:d30ea5dab3a3caf4",
+      "npc:npc_teacher_he:290186ce92bba130",
+      "npc:npc_twins_xiaoman_xiaoyu:2cab1e17cabb3305"
+    ],
+    "network": [
+      "64d65cc0175f2e8c",
+      "1eb1c2081f8a4a13",
+      "fe447bae0cb4321b",
+      "9befe220c60cbd4a",
+      "53a8b73c25f6fae2",
+      "c7d853d6c70a9ee5",
+      "npc:npc_music_hall_chen:3896c79d3ddb2639",
+      "npc:npc_music_hall_chen:17a3dac6817d22e0",
+      "npc:npc_patron_meng:f71bc69c706e81c9"
+    ],
+    "rest": [
+      "ede930e516579d44",
+      "e42f8841dcabc377",
+      "7dc593779734f13e",
+      "1b071a9cf6d098a3",
+      "f29ae27c20670e5f",
+      "npc:npc_clinic_dr_yu:0c3a44abdf6f215f",
+      "npc:npc_grandpa_zhao:dc93139b1bab1c2a"
+    ],
+    "field": [
+      "ede930e516579d44",
+      "e42f8841dcabc377",
+      "1b071a9cf6d098a3",
+      "npc:npc_grandpa_zhao:dc93139b1bab1c2a"
+    ],
+    "pond": [
+      "ede930e516579d44",
+      "065af841e1f32e77",
+      "e42f8841dcabc377",
+      "a9c90e12339b8465",
+      "1b071a9cf6d098a3",
+      "62fe2c943950a0c3",
+      "npc:npc_grandpa_zhao:dc93139b1bab1c2a",
+      "npc:npc_twins_xiaoman_xiaoyu:2cab1e17cabb3305"
+    ],
+    "children": [
+      "065af841e1f32e77",
+      "cacf51effb635ef1",
+      "f2a004caba8ea3a7",
+      "a9c90e12339b8465",
+      "0ecf2855405128b3",
+      "75bfb4e56ecf8256",
+      "62fe2c943950a0c3",
+      "8b4c8b0628507718",
+      "00bbacb1f61477f9",
+      "npc:npc_teacher_he:d30ea5dab3a3caf4",
+      "npc:npc_teacher_he:290186ce92bba130",
+      "npc:npc_teacher_he:64e8a59a54930f52",
+      "npc:npc_twins_xiaoman_xiaoyu:2cab1e17cabb3305"
+    ],
+    "woods": [
+      "065af841e1f32e77",
+      "a9c90e12339b8465",
+      "62fe2c943950a0c3",
+      "npc:npc_twins_xiaoman_xiaoyu:2cab1e17cabb3305"
+    ],
+    "teaching": [
+      "cacf51effb635ef1",
+      "01f65911c0d895ef",
+      "1374bbd7171ff147",
+      "f2a004caba8ea3a7",
+      "0ecf2855405128b3",
+      "8b4c8b0628507718",
+      "npc:npc_teacher_he:d30ea5dab3a3caf4",
+      "npc:npc_teacher_he:290186ce92bba130"
+    ],
+    "lottery": [
+      "717bd5008a77f548",
+      "afdfbda094e4e89a",
+      "ad8607228d6a15cb",
+      "npc:npc_uncle_ma:61133acd90d325bc"
+    ],
+    "transport": [
+      "717bd5008a77f548",
+      "afdfbda094e4e89a",
+      "31c0de902ec8fcc5",
+      "ad8607228d6a15cb",
+      "ccb70346bbeaed93",
+      "1e95baa6ade40a31",
+      "npc:npc_bus_driver_fan:d552ccb4fcf2fba2",
+      "npc:npc_bus_driver_fan:8aeb849856ca602b",
+      "npc:npc_uncle_ma:61133acd90d325bc"
+    ],
+    "mall": [
+      "49c98457307ee422",
+      "dbb15f23f061d18b",
+      "014fd08f23072b02",
+      "17ae682f36493673",
+      "c4bae6465c4c1511",
+      "d27a180514ee5c8e",
+      "7b06047e76c652f8",
+      "36d183ed2c4773f1",
+      "79641a40767649ea",
+      "npc:npc_chef_hao:ef34a3a5064d846e",
+      "npc:npc_cousin_yaoyao:764e38a352cf27c4",
+      "npc:npc_cousin_yaoyao:f1b3a8445c4a0788",
+      "npc:npc_cousin_yaoyao:32bb1106590cf5a7"
+    ],
+    "night": [
+      "49c98457307ee422",
+      "a39c20354255d8ac",
+      "d3869c55e5052e9d",
+      "96d31c5cd55b9295",
+      "99bd308cc48d6c04",
+      "014fd08f23072b02",
+      "ba56e80baec2e654",
+      "6fded86a7b475732",
+      "8df259218244b680",
+      "d27a180514ee5c8e",
+      "7b06047e76c652f8",
+      "2a173998fbf8476a",
+      "36d183ed2c4773f1",
+      "7c84673fa5ca9d1a",
+      "86857ae0c16d01c8",
+      "0751d44836cbc326",
+      "3824f9beb1abfdfa",
+      "f4147b8f70b78d69",
+      "npc:npc_bar_singer_yan:2eab36c8d0305617",
+      "npc:npc_bar_singer_yan:a5d8bdb53266458d",
+      "npc:npc_cousin_yaoyao:764e38a352cf27c4",
+      "npc:npc_cousin_yaoyao:f1b3a8445c4a0788",
+      "npc:npc_cousin_yaoyao:32bb1106590cf5a7",
+      "npc:npc_security_luo:0ba63ec31e8aa187",
+      "npc:npc_security_luo:5e94c7000714c2e3"
+    ],
+    "studio": [
+      "a39c20354255d8ac",
+      "d3869c55e5052e9d",
+      "99bd308cc48d6c04",
+      "ba56e80baec2e654",
+      "6fded86a7b475732",
+      "7c84673fa5ca9d1a",
+      "86857ae0c16d01c8",
+      "3824f9beb1abfdfa",
+      "f4147b8f70b78d69",
+      "npc:npc_bar_singer_yan:a5d8bdb53266458d",
+      "npc:npc_security_luo:0ba63ec31e8aa187",
+      "npc:npc_security_luo:5e94c7000714c2e3"
+    ],
+    "bar": [
+      "96d31c5cd55b9295",
+      "8df259218244b680",
+      "2a173998fbf8476a",
+      "0751d44836cbc326",
+      "npc:npc_bar_singer_yan:2eab36c8d0305617"
+    ],
+    "comfort": [
+      "dbb15f23f061d18b",
+      "17ae682f36493673",
+      "79641a40767649ea",
+      "npc:npc_chef_hao:ef34a3a5064d846e"
+    ],
+    "patron": [
+      "1eb1c2081f8a4a13",
+      "9befe220c60cbd4a",
+      "c7d853d6c70a9ee5",
+      "npc:npc_patron_meng:f71bc69c706e81c9"
+    ],
+    "study": [
+      "1eb1c2081f8a4a13",
+      "9befe220c60cbd4a",
+      "c7d853d6c70a9ee5",
+      "npc:npc_patron_meng:f71bc69c706e81c9"
+    ],
+    "lifecycle": [
+      "85c2d95f4e39ac81",
+      "25e75f04d8aa4c95",
+      "844d7d5d7398952f"
+    ],
+    "considering": [
+      "85c2d95f4e39ac81",
+      "844d7d5d7398952f"
+    ],
+    "opportunity": [
+      "6644247fedde6b24",
+      "01f65911c0d895ef",
+      "1374bbd7171ff147",
+      "9431a4118747174d",
+      "184e596c0516e293",
+      "c256903540c75f84",
+      "933342318f2b8ccd",
+      "dc3039fdf4b4546a"
+    ],
+    "choice": [
+      "6644247fedde6b24",
+      "01f65911c0d895ef",
+      "1374bbd7171ff147",
+      "69327bba0d6bc070",
+      "9431a4118747174d",
+      "184e596c0516e293",
+      "c256903540c75f84",
+      "933342318f2b8ccd",
+      "dc3039fdf4b4546a"
+    ],
+    "declined": [
+      "6644247fedde6b24",
+      "1374bbd7171ff147"
+    ],
+    "auto_choice": [
+      "6644247fedde6b24",
+      "01f65911c0d895ef",
+      "1374bbd7171ff147",
+      "9431a4118747174d",
+      "184e596c0516e293",
+      "c256903540c75f84",
+      "933342318f2b8ccd",
+      "dc3039fdf4b4546a"
+    ],
+    "conducting": [
+      "6644247fedde6b24"
+    ],
+    "deferred": [
+      "01f65911c0d895ef",
+      "9431a4118747174d",
+      "184e596c0516e293",
+      "933342318f2b8ccd",
+      "dc3039fdf4b4546a"
+    ],
+    "patron_boundary": [
+      "69327bba0d6bc070"
+    ],
+    "important": [
+      "9d23b99766922744",
+      "f0fbe3f50a05d860",
+      "1b2236e1f0a036db",
+      "9fa771b247f2c656",
+      "ec3344fa7ba99384",
+      "ded86b3b5179e672",
+      "38c94c0cc226654b",
+      "f781775da9fe0712",
+      "56ab58322c3c21a1",
+      "a12fab731d7d1c1c",
+      "2cd2c52aa15dbf04",
+      "b812267ab680182c",
+      "a49fc7e282ec43b4",
+      "6baa21722e8cf4f0",
+      "npc:npc_all_night_sleeper:d6eedaeeb8aed1bd",
+      "npc:npc_fish:7c913cda4e0a2989",
+      "npc:npc_general_shu:59405c949cc1b5a3",
+      "npc:npc_liang:43f9ac2c02f811d2",
+      "npc:npc_pigeon_liuxu:e1d71255247ac2fb",
+      "npc:npc_quan:3e1909daa21e802e",
+      "npc:npc_yumo:2fc4426fd2ebe5a4"
+    ],
+    "score": [
+      "0fe04bc5cf31e016",
+      "8b0ce1265916ed0f",
+      "53f86e740c1fdaff",
+      "403631b88a459d10",
+      "npc:npc_bookstall_old_lu:324b5c975836e407",
+      "npc:npc_copyshop_qiu:d9cd7fd7e4e8aa7c"
+    ],
+    "clinic": [
+      "7dc593779734f13e",
+      "f29ae27c20670e5f",
+      "npc:npc_clinic_dr_yu:0c3a44abdf6f215f"
+    ],
+    "book": [
+      "8b0ce1265916ed0f",
+      "403631b88a459d10",
+      "npc:npc_bookstall_old_lu:324b5c975836e407"
+    ],
+    "nature": [
+      "f0fbe3f50a05d860",
+      "56ab58322c3c21a1",
+      "npc:npc_general_shu:59405c949cc1b5a3"
+    ],
+    "flower": [
+      "f0fbe3f50a05d860",
+      "56ab58322c3c21a1",
+      "npc:npc_general_shu:59405c949cc1b5a3"
+    ],
+    "market": [
+      "f0fbe3f50a05d860",
+      "56ab58322c3c21a1",
+      "npc:npc_general_shu:59405c949cc1b5a3"
+    ],
+    "quiet": [
+      "1b2236e1f0a036db",
+      "a12fab731d7d1c1c",
+      "npc:npc_fish:7c913cda4e0a2989"
+    ],
+    "specimen": [
+      "1b2236e1f0a036db",
+      "a12fab731d7d1c1c",
+      "npc:npc_fish:7c913cda4e0a2989"
+    ],
+    "museum": [
+      "1b2236e1f0a036db",
+      "a12fab731d7d1c1c",
+      "npc:npc_fish:7c913cda4e0a2989"
+    ],
+    "fish": [
+      "1b2236e1f0a036db",
+      "a12fab731d7d1c1c",
+      "npc:npc_fish:7c913cda4e0a2989"
+    ],
+    "roaming": [
+      "9fa771b247f2c656",
+      "ec3344fa7ba99384",
+      "38c94c0cc226654b",
+      "2cd2c52aa15dbf04",
+      "b812267ab680182c",
+      "6baa21722e8cf4f0",
+      "npc:npc_liang:43f9ac2c02f811d2",
+      "npc:npc_pigeon_liuxu:e1d71255247ac2fb",
+      "npc:npc_yumo:2fc4426fd2ebe5a4"
+    ],
+    "elephant": [
+      "9fa771b247f2c656",
+      "2cd2c52aa15dbf04",
+      "npc:npc_liang:43f9ac2c02f811d2"
+    ],
+    "free": [
+      "9fa771b247f2c656",
+      "2cd2c52aa15dbf04",
+      "npc:npc_liang:43f9ac2c02f811d2"
+    ],
+    "auspicious": [
+      "9fa771b247f2c656",
+      "2cd2c52aa15dbf04",
+      "npc:npc_liang:43f9ac2c02f811d2"
+    ],
+    "observer": [
+      "ec3344fa7ba99384",
+      "b812267ab680182c",
+      "npc:npc_yumo:2fc4426fd2ebe5a4"
+    ],
+    "cat": [
+      "ec3344fa7ba99384",
+      "b812267ab680182c",
+      "npc:npc_yumo:2fc4426fd2ebe5a4"
+    ],
+    "fighter": [
+      "ec3344fa7ba99384",
+      "b812267ab680182c",
+      "npc:npc_yumo:2fc4426fd2ebe5a4"
+    ],
+    "uma_musume": [
+      "ded86b3b5179e672",
+      "a49fc7e282ec43b4",
+      "npc:npc_all_night_sleeper:d6eedaeeb8aed1bd"
+    ],
+    "racetrack": [
+      "ded86b3b5179e672",
+      "a49fc7e282ec43b4",
+      "npc:npc_all_night_sleeper:d6eedaeeb8aed1bd"
+    ],
+    "horse": [
+      "ded86b3b5179e672",
+      "a49fc7e282ec43b4",
+      "npc:npc_all_night_sleeper:d6eedaeeb8aed1bd"
+    ],
+    "racer": [
+      "ded86b3b5179e672",
+      "a49fc7e282ec43b4",
+      "npc:npc_all_night_sleeper:d6eedaeeb8aed1bd"
+    ],
+    "sky": [
+      "38c94c0cc226654b",
+      "6baa21722e8cf4f0",
+      "npc:npc_pigeon_liuxu:e1d71255247ac2fb"
+    ],
+    "pigeon": [
+      "38c94c0cc226654b",
+      "6baa21722e8cf4f0",
+      "npc:npc_pigeon_liuxu:e1d71255247ac2fb"
+    ],
+    "mischief": [
+      "38c94c0cc226654b",
+      "6baa21722e8cf4f0",
+      "npc:npc_pigeon_liuxu:e1d71255247ac2fb"
+    ],
+    "bird": [
+      "38c94c0cc226654b",
+      "6baa21722e8cf4f0",
+      "npc:npc_pigeon_liuxu:e1d71255247ac2fb"
+    ],
+    "saving": [
+      "25e75f04d8aa4c95"
+    ],
+    "instrument_repair": [
+      "9431a4118747174d",
+      "184e596c0516e293",
+      "c256903540c75f84",
+      "933342318f2b8ccd",
+      "dc3039fdf4b4546a"
+    ],
+    "proactivity": [
+      "7eb4923c10db4ee9",
+      "6d0095bea9053d37",
+      "a2085f6ba3a2d9d2"
+    ],
+    "trigger": [
+      "7eb4923c10db4ee9",
+      "6d0095bea9053d37",
+      "a2085f6ba3a2d9d2"
+    ],
+    "social": [
+      "7eb4923c10db4ee9"
+    ],
+    "high_value": [
+      "d64c110afbad3091"
+    ],
+    "chamber": [
+      "d64c110afbad3091"
+    ],
+    "accepted": [
+      "c256903540c75f84"
+    ]
+  },
+  "refs": {
+    "goal_id:goal_hongmu_violin": [
+      "seed_item_hongmu_violin_story",
+      "85c2d95f4e39ac81",
+      "25e75f04d8aa4c95",
+      "5242c6352f88d9e9"
+    ],
+    "npc_id:npc_student_nanxi": [
+      "seed_npc_student_nanxi",
+      "0d772ad2cabdbb6c",
+      "958e627cb9ce06d6",
+      "cfbc49e7063bf9c1",
+      "438e1108fc54683e",
+      "npc:npc_student_nanxi:5950fb1cf3712f4a"
+    ],
+    "location_id:loc_luthier_shop": [
+      "seed_location_luthier_shop"
+    ],
+    "npc_id:npc_aunt_lin": [
+      "21e8a686ed9e1acd",
+      "f6074df0526aa66b",
+      "8c81ddbf061daaa3",
+      "97456d00303a842d",
+      "64f113c8351dccdd",
+      "npc:npc_aunt_lin:b9889e8919b934c5"
+    ],
+    "npc_id:npc_quan": [
+      "c26ef372aa409efe",
+      "9d23b99766922744",
+      "f781775da9fe0712",
+      "npc:npc_quan:3e1909daa21e802e"
+    ],
+    "npc_id:npc_luthier_shen": [
+      "32f2761347338bb3",
+      "98cb7347138e88c6",
+      "e20a6bb9a80c3e65",
+      "npc:npc_luthier_shen:89f738ea84e40004",
+      "npc:npc_luthier_shen:6388ae95fbf4289b"
+    ],
+    "npc_id:npc_music_hall_chen": [
+      "64d65cc0175f2e8c",
+      "fe447bae0cb4321b",
+      "53a8b73c25f6fae2",
+      "npc:npc_music_hall_chen:3896c79d3ddb2639",
+      "npc:npc_music_hall_chen:17a3dac6817d22e0"
+    ],
+    "npc_id:npc_grandpa_zhao": [
+      "ede930e516579d44",
+      "e42f8841dcabc377",
+      "1b071a9cf6d098a3",
+      "npc:npc_grandpa_zhao:dc93139b1bab1c2a"
+    ],
+    "npc_id:npc_twins_xiaoman_xiaoyu": [
+      "065af841e1f32e77",
+      "a9c90e12339b8465",
+      "62fe2c943950a0c3",
+      "npc:npc_twins_xiaoman_xiaoyu:2cab1e17cabb3305"
+    ],
+    "npc_id:npc_teacher_he": [
+      "cacf51effb635ef1",
+      "f2a004caba8ea3a7",
+      "0ecf2855405128b3",
+      "8b4c8b0628507718",
+      "npc:npc_teacher_he:d30ea5dab3a3caf4",
+      "npc:npc_teacher_he:290186ce92bba130",
+      "npc:npc_teacher_he:64e8a59a54930f52"
+    ],
+    "npc_id:npc_uncle_ma": [
+      "717bd5008a77f548",
+      "afdfbda094e4e89a",
+      "ad8607228d6a15cb",
+      "npc:npc_uncle_ma:61133acd90d325bc",
+      "npc:npc_uncle_ma:021c156c8548793d"
+    ],
+    "npc_id:npc_cousin_yaoyao": [
+      "49c98457307ee422",
+      "014fd08f23072b02",
+      "d27a180514ee5c8e",
+      "7b06047e76c652f8",
+      "36d183ed2c4773f1",
+      "npc:npc_cousin_yaoyao:764e38a352cf27c4",
+      "npc:npc_cousin_yaoyao:f1b3a8445c4a0788",
+      "npc:npc_cousin_yaoyao:32bb1106590cf5a7"
+    ],
+    "npc_id:npc_security_luo": [
+      "a39c20354255d8ac",
+      "ba56e80baec2e654",
+      "7c84673fa5ca9d1a",
+      "npc:npc_security_luo:0ba63ec31e8aa187",
+      "npc:npc_security_luo:5e94c7000714c2e3"
+    ],
+    "npc_id:npc_bar_singer_yan": [
+      "96d31c5cd55b9295",
+      "8df259218244b680",
+      "2a173998fbf8476a",
+      "0751d44836cbc326",
+      "npc:npc_bar_singer_yan:2eab36c8d0305617",
+      "npc:npc_bar_singer_yan:a5d8bdb53266458d"
+    ],
+    "npc_id:npc_chef_hao": [
+      "dbb15f23f061d18b",
+      "17ae682f36493673",
+      "79641a40767649ea",
+      "npc:npc_chef_hao:ef34a3a5064d846e"
+    ],
+    "npc_id:npc_patron_meng": [
+      "1eb1c2081f8a4a13",
+      "9befe220c60cbd4a",
+      "c7d853d6c70a9ee5",
+      "npc:npc_patron_meng:f71bc69c706e81c9"
+    ],
+    "location_id:loc_city_studio_23f": [
+      "99bd308cc48d6c04",
+      "3824f9beb1abfdfa"
+    ],
+    "opportunity_id:b811e4137f5906dc": [
+      "6644247fedde6b24"
+    ],
+    "opportunity_id:0337cea3ae7f8471": [
+      "01f65911c0d895ef"
+    ],
+    "opportunity_id:aaa913935351e474": [
+      "1374bbd7171ff147"
+    ],
+    "choice_id:e1a89cbeb90395de": [
+      "69327bba0d6bc070"
+    ],
+    "npc_id:npc_copyshop_qiu": [
+      "0fe04bc5cf31e016",
+      "53f86e740c1fdaff",
+      "npc:npc_copyshop_qiu:d9cd7fd7e4e8aa7c"
+    ],
+    "npc_id:npc_bus_driver_fan": [
+      "31c0de902ec8fcc5",
+      "ccb70346bbeaed93",
+      "npc:npc_bus_driver_fan:d552ccb4fcf2fba2",
+      "npc:npc_bus_driver_fan:8aeb849856ca602b"
+    ],
+    "npc_id:npc_clinic_dr_yu": [
+      "7dc593779734f13e",
+      "f29ae27c20670e5f",
+      "npc:npc_clinic_dr_yu:0c3a44abdf6f215f"
+    ],
+    "npc_id:npc_bookstall_old_lu": [
+      "8b0ce1265916ed0f",
+      "403631b88a459d10",
+      "npc:npc_bookstall_old_lu:324b5c975836e407"
+    ],
+    "npc_id:npc_general_shu": [
+      "f0fbe3f50a05d860",
+      "56ab58322c3c21a1",
+      "npc:npc_general_shu:59405c949cc1b5a3",
+      "npc:npc_general_shu:5f1488d72314ac5a"
+    ],
+    "npc_id:npc_fish": [
+      "1b2236e1f0a036db",
+      "a12fab731d7d1c1c",
+      "npc:npc_fish:7c913cda4e0a2989"
+    ],
+    "npc_id:npc_liang": [
+      "9fa771b247f2c656",
+      "2cd2c52aa15dbf04",
+      "npc:npc_liang:43f9ac2c02f811d2"
+    ],
+    "npc_id:npc_yumo": [
+      "ec3344fa7ba99384",
+      "b812267ab680182c",
+      "npc:npc_yumo:2fc4426fd2ebe5a4"
+    ],
+    "npc_id:npc_all_night_sleeper": [
+      "ded86b3b5179e672",
+      "a49fc7e282ec43b4",
+      "npc:npc_all_night_sleeper:d6eedaeeb8aed1bd"
+    ],
+    "npc_id:npc_pigeon_liuxu": [
+      "38c94c0cc226654b",
+      "6baa21722e8cf4f0",
+      "npc:npc_pigeon_liuxu:e1d71255247ac2fb"
+    ],
+    "location_id:loc_city_mall_complex": [
+      "c4bae6465c4c1511"
+    ],
+    "opportunity_id:3b141b0a43e671c5": [
+      "9431a4118747174d",
+      "184e596c0516e293",
+      "c256903540c75f84"
+    ],
+    "opportunity_id:0bcaf3f322a79e6c": [
+      "7eb4923c10db4ee9"
+    ],
+    "goal_id:goal_quartet_music_stand": [
+      "86d36dffd39babf3",
+      "d64c110afbad3091",
+      "844d7d5d7398952f"
+    ],
+    "opportunity_id:93e504e06ce80a0b": [
+      "6d0095bea9053d37"
+    ],
+    "opportunity_id:32968fea33f6dc44": [
+      "933342318f2b8ccd"
+    ],
+    "opportunity_id:ef5367a81202bd0c": [
+      "dc3039fdf4b4546a"
+    ],
+    "opportunity_id:92810de8c7d506c3": [
+      "a2085f6ba3a2d9d2"
+    ],
+    "grid:2,4": [
+      "npc:npc_cousin_yaoyao:764e38a352cf27c4",
+      "npc:npc_cousin_yaoyao:f1b3a8445c4a0788"
+    ],
+    "grid:4,2": [
+      "npc:npc_music_hall_chen:3896c79d3ddb2639"
+    ],
+    "grid:5,5": [
+      "npc:npc_teacher_he:d30ea5dab3a3caf4"
+    ]
+  },
+  "scopes": {
+    "world": [
+      "seed_item_hongmu_violin_story",
+      "seed_npc_student_nanxi",
+      "seed_location_luthier_shop",
+      "0d772ad2cabdbb6c",
+      "b798053595609ee4",
+      "21e8a686ed9e1acd",
+      "c26ef372aa409efe",
+      "958e627cb9ce06d6",
+      "32f2761347338bb3",
+      "64d65cc0175f2e8c",
+      "f6074df0526aa66b",
+      "ede930e516579d44",
+      "065af841e1f32e77",
+      "cacf51effb635ef1",
+      "717bd5008a77f548",
+      "4f51866058088eb5",
+      "49c98457307ee422",
+      "a39c20354255d8ac",
+      "d3869c55e5052e9d",
+      "96d31c5cd55b9295",
+      "dbb15f23f061d18b",
+      "1eb1c2081f8a4a13",
+      "99bd308cc48d6c04",
+      "85c2d95f4e39ac81",
+      "6644247fedde6b24",
+      "01f65911c0d895ef",
+      "1374bbd7171ff147",
+      "69327bba0d6bc070",
+      "f2a004caba8ea3a7",
+      "9d23b99766922744",
+      "cfbc49e7063bf9c1",
+      "98cb7347138e88c6",
+      "111e4edc518e5f38",
+      "fe447bae0cb4321b",
+      "8c81ddbf061daaa3",
+      "e42f8841dcabc377",
+      "a9c90e12339b8465",
+      "0ecf2855405128b3",
+      "75bfb4e56ecf8256",
+      "afdfbda094e4e89a",
+      "014fd08f23072b02",
+      "ba56e80baec2e654",
+      "6fded86a7b475732",
+      "8df259218244b680",
+      "17ae682f36493673",
+      "9befe220c60cbd4a",
+      "0fe04bc5cf31e016",
+      "31c0de902ec8fcc5",
+      "7dc593779734f13e",
+      "8b0ce1265916ed0f",
+      "f0fbe3f50a05d860",
+      "1b2236e1f0a036db",
+      "9fa771b247f2c656",
+      "ec3344fa7ba99384",
+      "ded86b3b5179e672",
+      "38c94c0cc226654b",
+      "c4bae6465c4c1511",
+      "25e75f04d8aa4c95",
+      "9431a4118747174d",
+      "7eb4923c10db4ee9",
+      "d27a180514ee5c8e",
+      "97456d00303a842d",
+      "7b06047e76c652f8",
+      "2a173998fbf8476a",
+      "f781775da9fe0712",
+      "438e1108fc54683e",
+      "e20a6bb9a80c3e65",
+      "f6dafc2bd79460f5",
+      "53a8b73c25f6fae2",
+      "64f113c8351dccdd",
+      "1b071a9cf6d098a3",
+      "62fe2c943950a0c3",
+      "8b4c8b0628507718",
+      "ad8607228d6a15cb",
+      "36d183ed2c4773f1",
+      "7c84673fa5ca9d1a",
+      "86857ae0c16d01c8",
+      "0751d44836cbc326",
+      "79641a40767649ea",
+      "c7d853d6c70a9ee5",
+      "53f86e740c1fdaff",
+      "ccb70346bbeaed93",
+      "f29ae27c20670e5f",
+      "403631b88a459d10",
+      "56ab58322c3c21a1",
+      "a12fab731d7d1c1c",
+      "2cd2c52aa15dbf04",
+      "b812267ab680182c",
+      "a49fc7e282ec43b4",
+      "6baa21722e8cf4f0",
+      "3824f9beb1abfdfa",
+      "86d36dffd39babf3",
+      "5242c6352f88d9e9",
+      "d64c110afbad3091",
+      "d5d964181e61038e",
+      "184e596c0516e293",
+      "6d0095bea9053d37",
+      "c256903540c75f84",
+      "933342318f2b8ccd",
+      "bb6b2ebac8f65c22",
+      "00bbacb1f61477f9",
+      "f4147b8f70b78d69",
+      "1e95baa6ade40a31",
+      "844d7d5d7398952f",
+      "dc3039fdf4b4546a",
+      "a2085f6ba3a2d9d2"
+    ],
+    "npc:npc_all_night_sleeper": [
+      "npc:npc_all_night_sleeper:d6eedaeeb8aed1bd"
+    ],
+    "npc:npc_aunt_lin": [
+      "npc:npc_aunt_lin:b9889e8919b934c5"
+    ],
+    "npc:npc_bar_singer_yan": [
+      "npc:npc_bar_singer_yan:2eab36c8d0305617",
+      "npc:npc_bar_singer_yan:a5d8bdb53266458d"
+    ],
+    "npc:npc_bookstall_old_lu": [
+      "npc:npc_bookstall_old_lu:324b5c975836e407"
+    ],
+    "npc:npc_bus_driver_fan": [
+      "npc:npc_bus_driver_fan:d552ccb4fcf2fba2",
+      "npc:npc_bus_driver_fan:8aeb849856ca602b"
+    ],
+    "npc:npc_chef_hao": [
+      "npc:npc_chef_hao:ef34a3a5064d846e"
+    ],
+    "npc:npc_clinic_dr_yu": [
+      "npc:npc_clinic_dr_yu:0c3a44abdf6f215f"
+    ],
+    "npc:npc_copyshop_qiu": [
+      "npc:npc_copyshop_qiu:d9cd7fd7e4e8aa7c"
+    ],
+    "npc:npc_cousin_yaoyao": [
+      "npc:npc_cousin_yaoyao:764e38a352cf27c4",
+      "npc:npc_cousin_yaoyao:f1b3a8445c4a0788",
+      "npc:npc_cousin_yaoyao:32bb1106590cf5a7"
+    ],
+    "npc:npc_fish": [
+      "npc:npc_fish:7c913cda4e0a2989"
+    ],
+    "npc:npc_general_shu": [
+      "npc:npc_general_shu:59405c949cc1b5a3",
+      "npc:npc_general_shu:5f1488d72314ac5a"
+    ],
+    "npc:npc_grandpa_zhao": [
+      "npc:npc_grandpa_zhao:dc93139b1bab1c2a"
+    ],
+    "npc:npc_liang": [
+      "npc:npc_liang:43f9ac2c02f811d2"
+    ],
+    "npc:npc_luthier_shen": [
+      "npc:npc_luthier_shen:89f738ea84e40004",
+      "npc:npc_luthier_shen:6388ae95fbf4289b"
+    ],
+    "npc:npc_music_hall_chen": [
+      "npc:npc_music_hall_chen:3896c79d3ddb2639",
+      "npc:npc_music_hall_chen:17a3dac6817d22e0"
+    ],
+    "npc:npc_patron_meng": [
+      "npc:npc_patron_meng:f71bc69c706e81c9"
+    ],
+    "npc:npc_pigeon_liuxu": [
+      "npc:npc_pigeon_liuxu:e1d71255247ac2fb"
+    ],
+    "npc:npc_quan": [
+      "npc:npc_quan:3e1909daa21e802e"
+    ],
+    "npc:npc_security_luo": [
+      "npc:npc_security_luo:0ba63ec31e8aa187",
+      "npc:npc_security_luo:5e94c7000714c2e3"
+    ],
+    "npc:npc_student_nanxi": [
+      "npc:npc_student_nanxi:5950fb1cf3712f4a"
+    ],
+    "npc:npc_teacher_he": [
+      "npc:npc_teacher_he:d30ea5dab3a3caf4",
+      "npc:npc_teacher_he:290186ce92bba130",
+      "npc:npc_teacher_he:64e8a59a54930f52"
+    ],
+    "npc:npc_twins_xiaoman_xiaoyu": [
+      "npc:npc_twins_xiaoman_xiaoyu:2cab1e17cabb3305"
+    ],
+    "npc:npc_uncle_ma": [
+      "npc:npc_uncle_ma:61133acd90d325bc",
+      "npc:npc_uncle_ma:021c156c8548793d"
+    ],
+    "npc:npc_yumo": [
+      "npc:npc_yumo:2fc4426fd2ebe5a4"
+    ]
+  },
+  "count": 141
+}

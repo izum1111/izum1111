@@ -1,0 +1,140 @@
+[
+  {
+    "id": "0337cea3ae7f8471",
+    "title": "给凉加一节考前钢琴课",
+    "kind": "teaching",
+    "starts_at": "2026-06-21",
+    "expires_at": "2026-06-22",
+    "cost": 0.0,
+    "income": 600.0,
+    "fatigue": 0.16,
+    "desire": 0.34,
+    "pressure": 0.42,
+    "source": "npc:npc_student_nanxi",
+    "status": "expired",
+    "description": "短工作，能拒绝。她会心软，但系统不应该连续压榨她。",
+    "metadata": {
+      "source_actor": "npc:npc_student_nanxi"
+    }
+  },
+  {
+    "id": "20f8ee59a63da1d0",
+    "title": "夜市酒吧救一首短合奏",
+    "kind": "performance",
+    "starts_at": "2026-06-21",
+    "expires_at": "2026-06-22",
+    "cost": 0.0,
+    "income": 900.0,
+    "fatigue": 0.14,
+    "desire": 0.33,
+    "pressure": 0.28,
+    "source": "npc:npc_bar_singer_yan",
+    "status": "expired",
+    "description": "很短，也很吵。可以赚钱，但她完全有权利因为不想下楼而拒绝。",
+    "metadata": {
+      "source_actor": "npc:npc_bar_singer_yan"
+    }
+  },
+  {
+    "id": "77c7f4abf60505f0",
+    "title": "和林姨顺路吃点好的",
+    "kind": "comfort_meal",
+    "starts_at": "2026-06-21",
+    "expires_at": "2026-06-23",
+    "cost": 90.0,
+    "income": 0.0,
+    "fatigue": -0.02,
+    "desire": 0.46,
+    "pressure": 0.08,
+    "source": "npc:npc_aunt_lin",
+    "status": "expired",
+    "description": "小额舒适消费，不是必须，但会让日子更像自己的。",
+    "metadata": {
+      "source_actor": "npc:npc_aunt_lin"
+    }
+  },
+  {
+    "id": "647969653d0faba5",
+    "title": "和瑶瑶顺路吃点好的",
+    "kind": "comfort_meal",
+    "starts_at": "2026-06-21",
+    "expires_at": "2026-06-23",
+    "cost": 90.0,
+    "income": 0.0,
+    "fatigue": -0.02,
+    "desire": 0.46,
+    "pressure": 0.08,
+    "source": "npc:npc_cousin_yaoyao",
+    "status": "expired",
+    "description": "小额舒适消费，不是必须，但会让日子更像自己的。",
+    "metadata": {
+      "source_actor": "npc:npc_cousin_yaoyao"
+    }
+  },
+  {
+    "id": "75852cec148815e6",
+    "title": "巷口小学短小提琴示范课",
+    "kind": "teaching",
+    "starts_at": "2026-06-21",
+    "expires_at": "2026-06-25",
+    "cost": 0.0,
+    "income": 450.0,
+    "fatigue": 0.1,
+    "desire": 0.4,
+    "pressure": 0.18,
+    "source": "npc:npc_teacher_he",
+    "status": "expired",
+    "description": "时间短，收入不高，但会让南溪巷的孩子们记住一次真正的演奏。",
+    "metadata": {
+      "source_actor": "npc:npc_teacher_he"
+    }
+  },
+  {
+    "id": "9a0fc00528cb698b",
+    "title": "公开排练后短评顾问",
+    "kind": "consulting",
+    "starts_at": "2026-06-21",
+    "expires_at": "2026-06-26",
+    "cost": 0.0,
+    "income": 1600.0,
+    "fatigue": 0.16,
+    "desire": 0.34,
+    "pressure": 0.32,
+    "source": "event_choice",
+    "status": "expired",
+    "description": "只写一页短评，不参加长期项目。她可以接，也可以不接。",
+    "metadata": {}
+  },
+  {
+    "id": "f7ba8831cd2acba9",
+    "title": "退休中心音乐欣赏课",
+    "kind": "teaching",
+    "starts_at": "2026-07-01",
+    "expires_at": "2026-07-01",
+    "cost": 0.0,
+    "income": 620.0,
+    "fatigue": 0.06,
+    "desire": 0.55,
+    "pressure": 0.194,
+    "source": "work_manager",
+    "status": "expired",
+    "description": "在退休中心讲一节课，放一些录音，讲讲作曲家的故事，最后拉了首短的。老人们鼓掌很认真。",
+    "metadata": {}
+  },
+  {
+    "id": "3507fa2881c0fb43",
+    "title": "退休中心音乐欣赏课",
+    "kind": "teaching",
+    "starts_at": "2026-07-02",
+    "expires_at": "2026-07-02",
+    "cost": 0.0,
+    "income": 620.0,
+    "fatigue": 0.06,
+    "desire": 0.55,
+    "pressure": 0.194,
+    "source": "work_manager",
+    "status": "expired",
+    "description": "在退休中心讲一节课，放一些录音，讲讲作曲家的故事，最后拉了首短的。老人们鼓掌很认真。",
+    "metadata": {}
+  }
+]

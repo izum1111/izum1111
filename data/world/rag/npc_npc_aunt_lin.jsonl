@@ -1,0 +1,1 @@
+{"id": "b9889e8919b934c5", "date": "2026-07-03", "kind": "npc_daily_story", "title": "林姨 的日常变化", "text": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。", "tags": ["neighbor", "food", "daily", "village", "npc"], "refs": {"npc_id": "npc_aunt_lin"}, "importance": 0.43, "scope": "npc:npc_aunt_lin"}

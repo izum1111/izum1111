@@ -1,0 +1,215 @@
+[
+  {
+    "id": "4df7784fa338ba6c",
+    "date": "2026-07-01",
+    "created_at": "2026-07-01T09:24:07",
+    "drive": {
+      "name": "earn_money",
+      "reason": "目标「手工红木小提琴」接近可推进，需要更主动找短工",
+      "urgency": 0.746,
+      "action_type": "opportunity_inject",
+      "action_data": {
+        "kind": "work",
+        "source": "goal_pressure"
+      }
+    },
+    "result": {
+      "ok": true,
+      "created": true,
+      "opportunity": {
+        "id": "f7ba8831cd2acba9",
+        "title": "退休中心音乐欣赏课",
+        "kind": "teaching",
+        "starts_at": "2026-07-01",
+        "expires_at": "2026-07-01",
+        "cost": 0.0,
+        "income": 620.0,
+        "fatigue": 0.06,
+        "desire": 0.55,
+        "pressure": 0.194,
+        "source": "work_manager",
+        "status": "active",
+        "description": "在退休中心讲一节课，放一些录音，讲讲作曲家的故事，最后拉了首短的。老人们鼓掌很认真。",
+        "metadata": {}
+      }
+    }
+  },
+  {
+    "id": "cf32d6c28ed9ac9a",
+    "date": "2026-07-01",
+    "created_at": "2026-07-01T09:24:07",
+    "drive": {
+      "name": "seek_social",
+      "reason": "社交负担低且精力足，可以生成轻量邀约",
+      "urgency": 0.579,
+      "action_type": "trigger_event",
+      "action_data": {
+        "text": "吃饭 出去"
+      }
+    },
+    "result": {
+      "ok": true,
+      "event": "南溪巷晚饭邀约",
+      "opportunity": {
+        "id": "0bcaf3f322a79e6c",
+        "title": "南溪巷晚饭邀约",
+        "kind": "social",
+        "starts_at": "2026-07-01",
+        "expires_at": "2026-07-03",
+        "cost": 80.0,
+        "income": 0.0,
+        "fatigue": 0.05,
+        "desire": 0.7,
+        "pressure": 0.15,
+        "source": "user_interaction_trigger",
+        "status": "active",
+        "description": "熟人顺口问她要不要一起吃点东西，不是正式社交。",
+        "metadata": {
+          "trigger_text": "吃饭 出去"
+        }
+      }
+    }
+  },
+  {
+    "id": "42cabcaf987de002",
+    "date": "2026-07-02",
+    "created_at": "2026-07-02T09:13:52",
+    "drive": {
+      "name": "earn_money",
+      "reason": "目标「手工红木小提琴」接近可推进，需要更主动找短工",
+      "urgency": 0.745,
+      "action_type": "opportunity_inject",
+      "action_data": {
+        "kind": "work",
+        "source": "goal_pressure"
+      }
+    },
+    "result": {
+      "ok": true,
+      "created": true,
+      "opportunity": {
+        "id": "3507fa2881c0fb43",
+        "title": "退休中心音乐欣赏课",
+        "kind": "teaching",
+        "starts_at": "2026-07-02",
+        "expires_at": "2026-07-02",
+        "cost": 0.0,
+        "income": 620.0,
+        "fatigue": 0.06,
+        "desire": 0.55,
+        "pressure": 0.194,
+        "source": "work_manager",
+        "status": "active",
+        "description": "在退休中心讲一节课，放一些录音，讲讲作曲家的故事，最后拉了首短的。老人们鼓掌很认真。",
+        "metadata": {}
+      }
+    }
+  },
+  {
+    "id": "e3e37940fee47bfd",
+    "date": "2026-07-02",
+    "created_at": "2026-07-02T13:43:54",
+    "drive": {
+      "name": "visit_luthier",
+      "reason": "longing 很高，且余额足够安全，可以去旧琴坊看一眼",
+      "urgency": 0.92,
+      "action_type": "trigger_event",
+      "action_data": {
+        "text": "旧琴 琴坊 买琴"
+      }
+    },
+    "result": {
+      "ok": true,
+      "event": "去旧琴坊看一眼",
+      "opportunity": {
+        "id": "93e504e06ce80a0b",
+        "title": "去旧琴坊看一眼",
+        "kind": "instrument",
+        "starts_at": "2026-07-02",
+        "expires_at": "2026-07-04",
+        "cost": 0.0,
+        "income": 0.0,
+        "fatigue": 0.08,
+        "desire": 0.7,
+        "pressure": 0.15,
+        "source": "user_interaction_trigger",
+        "status": "active",
+        "description": "不一定买，只是去听听那把琴的声音。",
+        "metadata": {
+          "trigger_text": "旧琴 琴坊 买琴"
+        }
+      }
+    }
+  },
+  {
+    "id": "af640305cb031e08",
+    "date": "2026-07-03",
+    "created_at": "2026-07-03T00:43:44",
+    "drive": {
+      "name": "visit_luthier",
+      "reason": "longing 很高，且余额足够安全，可以去旧琴坊看一眼",
+      "urgency": 0.92,
+      "action_type": "trigger_event",
+      "action_data": {
+        "text": "旧琴 琴坊 买琴"
+      }
+    },
+    "result": {
+      "ok": true,
+      "event": "去旧琴坊看一眼",
+      "opportunity": {
+        "id": "92810de8c7d506c3",
+        "title": "去旧琴坊看一眼",
+        "kind": "instrument",
+        "starts_at": "2026-07-03",
+        "expires_at": "2026-07-05",
+        "cost": 0.0,
+        "income": 0.0,
+        "fatigue": 0.08,
+        "desire": 0.7,
+        "pressure": 0.15,
+        "source": "user_interaction_trigger",
+        "status": "active",
+        "description": "不一定买，只是去听听那把琴的声音。",
+        "metadata": {
+          "trigger_text": "旧琴 琴坊 买琴"
+        }
+      }
+    }
+  },
+  {
+    "id": "7ea2f24795249c71",
+    "date": "2026-07-03",
+    "created_at": "2026-07-03T00:43:44",
+    "drive": {
+      "name": "earn_money",
+      "reason": "目标「手工红木小提琴」接近可推进，需要更主动找短工",
+      "urgency": 0.734,
+      "action_type": "opportunity_inject",
+      "action_data": {
+        "kind": "work",
+        "source": "goal_pressure"
+      }
+    },
+    "result": {
+      "ok": true,
+      "created": true,
+      "opportunity": {
+        "id": "c68e7174c4d6be5a",
+        "title": "退休中心音乐欣赏课",
+        "kind": "teaching",
+        "starts_at": "2026-07-03",
+        "expires_at": "2026-07-03",
+        "cost": 0.0,
+        "income": 620.0,
+        "fatigue": 0.06,
+        "desire": 0.518,
+        "pressure": 0.159,
+        "source": "work_manager",
+        "status": "active",
+        "description": "在退休中心讲一节课，放一些录音，讲讲作曲家的故事，最后拉了首短的。老人们鼓掌很认真。",
+        "metadata": {}
+      }
+    }
+  }
+]

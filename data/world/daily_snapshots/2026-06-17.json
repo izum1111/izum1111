@@ -1,0 +1,508 @@
+{
+  "date": "2026-06-17",
+  "world_state": {
+    "version": "3.0.0-alpha",
+    "balance": 99385.0,
+    "financial_security": 0.843,
+    "spending_temperature": 0.42,
+    "work_pressure": 0.005,
+    "work_fatigue": 0.15,
+    "autonomy_need": 0.75,
+    "reputation": 0.4,
+    "network_strength": 0.3,
+    "energy": 0.62,
+    "current_date": "2026-06-20",
+    "last_world_tick": "2026-06-20",
+    "last_daily_simulation": "2026-06-20",
+    "budgets": {
+      "living": 35000,
+      "art": 25000,
+      "travel": 15000,
+      "reserve": 60000,
+      "goals": 0
+    },
+    "flags": {
+      "goal_pressure": 0.093
+    }
+  },
+  "timeline": [
+    {
+      "start": "08:20",
+      "end": "09:00",
+      "activity": "醒来后煮茶，先看余额，再刷手机看有没有新的演奏会、短工消息和南溪巷邻居群的闲聊",
+      "location": "南溪巷大宅院",
+      "mood_delta": "清醒",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    },
+    {
+      "start": "12:10",
+      "end": "12:50",
+      "activity": "三菜一汤，慢慢吃完",
+      "location": "附近小店",
+      "mood_delta": "生活感",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    },
+    {
+      "start": "14:00",
+      "end": "17:00",
+      "activity": "沿着南溪巷走到小田地，看稻谷和水面，顺手和谢老头说了几句话",
+      "location": "南溪小田地",
+      "mood_delta": "平静",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    },
+    {
+      "start": "20:30",
+      "end": "22:30",
+      "activity": "夜里又打开目标物的页面，看了几秒就关掉，像把欲望重新压回抽屉",
+      "location": "南溪巷大宅院",
+      "mood_delta": "余韵",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    }
+  ],
+  "mood_state": {
+    "base_mood": "平静",
+    "surface_mood": "余韵",
+    "hidden_mood": "",
+    "dominant_pressure": "",
+    "afterglow": "",
+    "energy": 0.62,
+    "tone_guidance": "回复克制、准确。",
+    "private_thought": "手工红木小提琴还在页面里。关掉。再打开。"
+  },
+  "economy_context": {
+    "balance": 99385.0,
+    "wealth_band": "正常",
+    "financial_security": 0.843,
+    "spending_temperature": 0.42,
+    "work_pressure": 0.005,
+    "spending_hint": "普通生活，偶尔改善饮食或交通，但不连续挥霍。",
+    "today_ledger": [
+      {
+        "id": "2026-06-17_food_breakfast",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "food",
+        "amount": -24.0,
+        "source": "daily_baseline",
+        "description": "咖啡和面包",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_food_dinner",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "food",
+        "amount": -86.0,
+        "source": "daily_baseline",
+        "description": "三菜一汤，慢慢吃完",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_transport",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "transport",
+        "amount": -10.0,
+        "source": "daily_baseline",
+        "description": "地铁和短途公交",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_rain_taxi",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "expense",
+        "amount": -75.0,
+        "source": "event",
+        "description": "雨变大了。她没有继续走，伸手拦了一辆出租车。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_performance_clothes_cleaning",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "expense",
+        "amount": -180.0,
+        "source": "event",
+        "description": "演出服袖口溅了雨水和灰，只好送去清洗。",
+        "mood_hint": "",
+        "metadata": {}
+      }
+    ],
+    "recent_ledger": [
+      {
+        "id": "2026-06-18_food_dinner",
+        "date": "2026-06-18",
+        "type": "expense",
+        "category": "food",
+        "amount": -86.0,
+        "source": "daily_baseline",
+        "description": "三菜一汤",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-18_transport",
+        "date": "2026-06-18",
+        "type": "expense",
+        "category": "transport",
+        "amount": -10.0,
+        "source": "daily_baseline",
+        "description": "地铁和短途公交",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-20_food_breakfast",
+        "date": "2026-06-20",
+        "type": "expense",
+        "category": "food",
+        "amount": -24.0,
+        "source": "daily_baseline",
+        "description": "咖啡和面包",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-20_food_dinner",
+        "date": "2026-06-20",
+        "type": "expense",
+        "category": "food",
+        "amount": -86.0,
+        "source": "daily_baseline",
+        "description": "三菜一汤",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-20_transport",
+        "date": "2026-06-20",
+        "type": "expense",
+        "category": "transport",
+        "amount": -10.0,
+        "source": "daily_baseline",
+        "description": "地铁和短途公交",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_food_breakfast",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "food",
+        "amount": -24.0,
+        "source": "daily_baseline",
+        "description": "咖啡和面包",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_food_dinner",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "food",
+        "amount": -86.0,
+        "source": "daily_baseline",
+        "description": "三菜一汤，慢慢吃完",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_transport",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "transport",
+        "amount": -10.0,
+        "source": "daily_baseline",
+        "description": "地铁和短途公交",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_rain_taxi",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "expense",
+        "amount": -75.0,
+        "source": "event",
+        "description": "雨变大了。她没有继续走，伸手拦了一辆出租车。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_performance_clothes_cleaning",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "expense",
+        "amount": -180.0,
+        "source": "event",
+        "description": "演出服袖口溅了雨水和灰，只好送去清洗。",
+        "mood_hint": "",
+        "metadata": {}
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "fe8fa07abeea0586",
+      "date": "2026-06-17",
+      "kind": "expense",
+      "template_id": "rain_taxi",
+      "description": "雨变大了。她没有继续走，伸手拦了一辆出租车。",
+      "tags": [
+        "transport",
+        "rain",
+        "city"
+      ]
+    },
+    {
+      "id": "6905b868e5a834fd",
+      "date": "2026-06-17",
+      "kind": "expense",
+      "template_id": "performance_clothes_cleaning",
+      "description": "演出服袖口溅了雨水和灰，只好送去清洗。",
+      "tags": [
+        "work",
+        "clothing"
+      ]
+    }
+  ],
+  "money_changes": [
+    {
+      "id": "2026-06-17_food_breakfast",
+      "date": "2026-06-17",
+      "type": "expense",
+      "category": "food",
+      "amount": -24.0,
+      "source": "daily_baseline",
+      "description": "咖啡和面包",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-06-17_food_dinner",
+      "date": "2026-06-17",
+      "type": "expense",
+      "category": "food",
+      "amount": -86.0,
+      "source": "daily_baseline",
+      "description": "三菜一汤，慢慢吃完",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-06-17_transport",
+      "date": "2026-06-17",
+      "type": "expense",
+      "category": "transport",
+      "amount": -10.0,
+      "source": "daily_baseline",
+      "description": "地铁和短途公交",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-06-17_rain_taxi",
+      "date": "2026-06-17",
+      "type": "expense",
+      "category": "expense",
+      "amount": -75.0,
+      "source": "event",
+      "description": "雨变大了。她没有继续走，伸手拦了一辆出租车。",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-06-17_performance_clothes_cleaning",
+      "date": "2026-06-17",
+      "type": "expense",
+      "category": "expense",
+      "amount": -180.0,
+      "source": "event",
+      "description": "演出服袖口溅了雨水和灰，只好送去清洗。",
+      "mood_hint": "",
+      "metadata": {}
+    }
+  ],
+  "goals_in_focus": [
+    {
+      "id": "goal_hongmu_violin",
+      "name": "手工红木小提琴",
+      "price": 100000.0,
+      "kind": "instrument",
+      "desire": 0.82,
+      "rational_resistance": 0.74,
+      "status": "watching",
+      "created_at": "2026-06-18",
+      "expires_at": "",
+      "story_ref": "item_hongmu_violin_story",
+      "progress_note": "太贵了。先记下来，不看第二遍。可她还是会看。",
+      "metadata": {}
+    }
+  ],
+  "npc_impacts": [
+    {
+      "id": "npc_quan",
+      "name": "泉",
+      "role": "熟人 / 能一起吃饭的人",
+      "relationship": 0.58,
+      "trust": 0.54,
+      "pressure": 0.0,
+      "current_state": "最近在城里，偶尔会问弗洛洛要不要一起吃饭。",
+      "recent_story": "知道弗洛洛不擅长主动开口，所以常把邀请说得像顺路。",
+      "next_possible_events": [
+        "约餐厅",
+        "发演出海报",
+        "提醒她别又忘了吃饭"
+      ],
+      "tags": [
+        "friend",
+        "food",
+        "daily",
+        "city"
+      ],
+      "metadata": {
+        "home_area": "澄桥城区",
+        "connection": "温和的消费诱因"
+      }
+    },
+    {
+      "id": "npc_aunt_lin",
+      "name": "林姨",
+      "role": "隔壁婶婶 / 邻里饭桌组织者",
+      "relationship": 0.53,
+      "trust": 0.46,
+      "pressure": 0.08,
+      "current_state": "知道每家锅里今天煮了什么，也总能把聚餐说成顺手多做了几道菜。",
+      "recent_story": "上次晒谷坪长桌吃饭时，林姨边夹菜边笑弗洛洛太会把自己藏起来。",
+      "next_possible_events": [
+        "邻里长桌饭",
+        "送来一碗汤",
+        "打趣她和泉"
+      ],
+      "tags": [
+        "neighbor",
+        "food",
+        "village",
+        "daily"
+      ],
+      "metadata": {
+        "home_area": "南溪巷",
+        "connection": "邻里聚餐和情绪缓冲"
+      }
+    },
+    {
+      "id": "npc_music_hall_chen",
+      "name": "陈理人",
+      "role": "城东小音乐厅负责人",
+      "relationship": 0.31,
+      "trust": 0.34,
+      "pressure": 0.2,
+      "current_state": "常在缺指挥或替班时想起弗洛洛。",
+      "recent_story": "知道她能力很强，也知道她不喜欢被长时间绑定。",
+      "next_possible_events": [
+        "临时替班指挥",
+        "介绍赞助人",
+        "压低报酬引发拒绝"
+      ],
+      "tags": [
+        "work",
+        "concert",
+        "network",
+        "city"
+      ],
+      "metadata": {
+        "home_area": "城东小音乐厅",
+        "connection": "短期专业工作"
+      }
+    },
+    {
+      "id": "npc_teacher_he",
+      "name": "江尽老师",
+      "role": "巷口小学音乐老师",
+      "relationship": 0.28,
+      "trust": 0.3,
+      "pressure": 0.18,
+      "current_state": "学校音乐课器材不多，但她很愿意让孩子们多听一点真的演奏。",
+      "recent_story": "江尽老师问过弗洛洛是否愿意偶尔给孩子们做一节小课，时间可以很短。",
+      "next_possible_events": [
+        "小学音乐小课",
+        "孩子合唱排练",
+        "借用旧谱架"
+      ],
+      "tags": [
+        "school",
+        "children",
+        "teaching",
+        "work",
+        "village"
+      ],
+      "metadata": {
+        "home_area": "巷口小学",
+        "connection": "低压短课和邻里关系"
+      }
+    },
+    {
+      "id": "npc_security_luo",
+      "name": "罗叔",
+      "role": "二十三楼公寓保安",
+      "relationship": 0.22,
+      "trust": 0.3,
+      "pressure": 0.04,
+      "current_state": "记得弗洛洛偶尔很晚回来，会把电梯口那盏灯留得亮一点。",
+      "recent_story": "他说楼下夜市吵归吵，但半夜买热粥很方便。",
+      "next_possible_events": [
+        "提醒快递",
+        "借伞",
+        "说楼下酒吧太吵"
+      ],
+      "tags": [
+        "city",
+        "studio",
+        "night",
+        "daily"
+      ],
+      "metadata": {
+        "home_area": "二十三楼公寓",
+        "connection": "城市小寝室生活细节"
+      }
+    }
+  ],
+  "opportunities": [],
+  "diary_seeds": [
+    "当前余额约 99385 元，财富状态：正常。\n安全感 0.84，消费温度 0.42，工作压力 0.01。\n普通生活，偶尔改善饮食或交通，但不连续挥霍。\n今日流水：-24 咖啡和面包；-86 三菜一汤，慢慢吃完；-10 地铁和短途公交；-75 雨变大了。她没有继续走，伸手拦了一辆出租车。；-180 演出服袖口溅了雨水和灰，只好送去清洗。",
+    "物价基本平稳",
+    "近期目标/欲望：\n- 手工红木小提琴，约 100000 元，状态 watching，欲望 0.82，理性阻力 0.74。太贵了。先记下来，不看第二遍。可她还是会看。",
+    "重要物品：\n- 黑色演出服: 状态 worn/0.72，情感价值 0.46，维修约 900 元。\n- 常用小提琴: 状态 normal/0.78，情感价值 0.94，维修约 6000 元。\n- 旧指挥棒: 状态 normal/0.86，情感价值 0.82，维修约 300 元。",
+    "没有明显余韵。",
+    "醒来后煮茶，先看余额，再刷手机看有没有新的演奏会、短工消息和南溪巷邻居群的闲聊",
+    "三菜一汤，慢慢吃完",
+    "沿着南溪巷走到小田地，看稻谷和水面，顺手和谢老头说了几句话",
+    "夜里又打开目标物的页面，看了几秒就关掉，像把欲望重新压回抽屉",
+    "雨变大了。她没有继续走，伸手拦了一辆出租车。",
+    "演出服袖口溅了雨水和灰，只好送去清洗。"
+  ],
+  "rag_refs": [
+    "[2026-06-01] 手工红木小提琴: 真骨鱼旧琴坊里有一把十万元左右的手工红木小提琴。它用南方旧琴坊最后一批红木料制作，背板内侧刻着短诗，音色像低温下没有熄灭的火。",
+    "[2026-06-01] 邻居学生凉: 凉在准备音乐学院初试。她家里希望她改学更稳定的专业，所以她每次请求加课时都会先说如果麻烦就算了。",
+    "[2026-06-20] 凉的变化: 初试日期近了，练习时更容易卡在同一个小节。 她问能不能把下节课提前，说完又立刻补了一句如果麻烦就算了。",
+    "[2026-06-01] 真骨鱼的旧琴坊: 旧琴坊常有木屑、松香和旧火炉的味道。真骨鱼不太主动招呼客人，只在别人真的听见琴声时才多说几句。",
+    "[2026-06-20] 城东音乐厅的临时名单: 有人说城东小音乐厅下周可能缺一位替班指挥。消息还没正式发出来。"
+  ]
+}

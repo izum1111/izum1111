@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>弗洛洛效果展示控制台</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <h1>弗洛洛效果展示控制台</h1>
+        <p class="subtitle" id="headerStatus">世界状态等待刷新</p>
+      </div>
+      <div class="top-actions">
+        <input id="worldDate" class="date-input" type="date">
+        <button type="button" class="btn ghost" id="btnMaintain" title="维护世界：压缩 RAG、重建索引、刷新摘要，不推进日期">维护</button>
+        <button type="button" class="btn ghost" id="btnTick" title="推进日期：生成目标日期的世界变化、快照和日记素材">推进</button>
+        <button type="button" class="btn primary" id="btnRefresh" title="刷新">刷新</button>
+      </div>
+    </header>
+
+    <nav class="primary-nav" id="primaryNav" role="tablist" aria-label="主导航">
+      <button class="nav-btn active" data-section="monitor" role="tab" aria-selected="true" aria-controls="section-monitor" id="tab-monitor">效果展示控制台</button>
+      <button class="nav-btn" data-section="control" role="tab" aria-selected="false" aria-controls="section-control" id="tab-control">编辑控制台</button>
+      <button class="nav-btn" data-section="search" role="tab" aria-selected="false" aria-controls="section-search" id="tab-search">检索</button>
+      <button class="nav-btn" data-section="tools" role="tab" aria-selected="false" aria-controls="section-tools" id="tab-tools">工具</button>
+    </nav>
+
+    <main>
+      <!-- ════════════════════════════════════════ 监控台 ════════════════════════════════════════ -->
+      <section class="section active" data-section="monitor" id="section-monitor" role="tabpanel" aria-labelledby="tab-monitor">
+        <nav class="subnav" id="monitorSubnav">
+          <button class="sub-btn active" data-monitor="overview">总览</button>
+          <button class="sub-btn" data-monitor="mood">心情与能量</button>
+          <button class="sub-btn" data-monitor="world-state">世界状态</button>
+          <button class="sub-btn" data-monitor="weather">天气与季节</button>
+          <button class="sub-btn" data-monitor="npcs">NPC 档案</button>
+          <button class="sub-btn" data-monitor="map">36 格地图</button>
+          <button class="sub-btn" data-monitor="diary">弗洛洛日记</button>
+          <button class="sub-btn" data-monitor="npcdiary">重要NPC日记</button>
+          <button class="sub-btn" data-monitor="highlights">日记高亮</button>
+          <button class="sub-btn" data-monitor="goals">目标与物品</button>
+          <button class="sub-btn" data-monitor="opportunities">机会与选择</button>
+          <button class="sub-btn" data-monitor="snapshots">快照浏览</button>
+          <button class="sub-btn" data-monitor="narrative">叙事记忆</button>
+          <button class="sub-btn" data-monitor="world-events">世界事件</button>
+          <button class="sub-btn" data-monitor="timeline">时间线</button>
+        </nav>
+
+        <div class="subsection active" data-monitor="overview">
+          <div id="overviewMetrics" class="metric-strip"></div>
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head"><h2>当前状态</h2><span id="currentUpdated" class="subtle"></span></div>
+              <div id="worldCurrent" class="current-grid"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>财富与消费</h2></div>
+              <div id="worldEconomy"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>疲劳与休息</h2></div>
+              <div id="worldFatigue"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>天气与季节</h2></div>
+              <div id="overviewWeather"></div>
+            </section>
+            <section class="panel span-2">
+              <div class="panel-head"><h2>目标生命周期</h2></div>
+              <div id="worldGoals" class="item-grid"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>重要物品</h2></div>
+              <div id="worldAssets" class="item-grid compact"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>近期流水</h2></div>
+              <div id="worldLedger" class="item-grid compact"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-monitor="mood">
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head"><h2>当前情绪条</h2></div>
+              <div id="moodBars"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>疲劳与作息</h2></div>
+              <div id="moodFatigue"></div>
+            </section>
+            <section class="panel span-2">
+              <div class="panel-head"><h2>情绪压力趋势</h2></div>
+              <div id="moodPressure"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-monitor="world-state">
+          <div id="worldStateMetrics" class="metric-strip"></div>
+          <div class="grid grid-2">
+            <section class="panel span-2">
+              <div class="panel-head"><h2>经济流水</h2></div>
+              <div id="stateLedger" class="item-grid compact"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>预算分布</h2></div>
+              <div id="stateBudgets"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>资金安全</h2></div>
+              <div id="stateSecurity"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>曲目库</h2></div>
+              <div id="skillsRep" class="item-grid compact"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>日记风格演化</h2></div>
+              <div id="stylePanel"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-monitor="weather">
+          <div id="weatherCurrent" class="metric-strip"></div>
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head"><h2>未来 7 天</h2></div>
+              <div id="weatherForecast" class="item-grid compact"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>极端天气影响</h2></div>
+              <div id="weatherExtreme"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>季节背景</h2></div>
+              <div id="weatherSeason"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>温度/风力</h2></div>
+              <div id="weatherDetail"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-monitor="npcs">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>重要 NPC 档案</h2>
+              <span class="subtle">点击卡片查看完整档案</span>
+            </div>
+            <div id="importantNpcList" class="item-grid"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head">
+              <h2>普通 NPC 列表</h2>
+              <span class="subtle">普通 NPC 不生成日记</span>
+            </div>
+            <div id="normalNpcList" class="item-grid"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head">
+              <h2>NPC 故事线</h2>
+              <div class="search-row">
+                <input id="npcSearchInput" class="text-input" type="search" placeholder="按 NPC 名称筛选">
+                <button class="btn ghost small" id="btnReloadNpcs">刷新</button>
+              </div>
+            </div>
+            <div id="npcStorylineList" class="item-grid compact"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-monitor="map">
+          <div class="grid grid-2">
+            <section class="panel span-2">
+              <div class="panel-head">
+                <h2>36 格地图</h2>
+                <span class="subtle">点击格子查看详情</span>
+              </div>
+              <div id="mapGrid" class="map-grid"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>格子详情</h2></div>
+              <div id="mapCellDetail" class="note compact-note">点击地图任意格子查看详情</div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-monitor="diary">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>弗洛洛日记</h2>
+              <div class="panel-actions">
+                <button class="btn ghost small" id="btnDiaryToday">今天</button>
+                <button class="btn ghost small" id="btnDiarySearch">搜索</button>
+                <button class="btn primary small" id="btnDiaryGenerateToday">生成/重算今日日记</button>
+                <button class="btn ghost small" id="btnDiaryEdit" style="display:none">编辑</button>
+                <button class="btn ghost small danger" id="btnDiaryDelete" style="display:none">删除</button>
+              </div>
+            </div>
+            <div class="diary-panel-body">
+              <div class="diary-date-list" id="diaryDateList">
+                <div class="empty">加载中…</div>
+              </div>
+              <div class="diary-reader">
+                <div class="diary-nav">
+                  <button class="btn ghost small" id="btnDiaryPrev">← 前一天</button>
+                  <span id="diaryCurrentDate" class="diary-date-label"></span>
+                  <button class="btn ghost small" id="btnDiaryNext">后一天 →</button>
+                </div>
+                <div id="diaryContent" class="note">从左栏点击日期查看日记</div>
+                <div id="diaryGenerateStatus" class="note compact-note" style="display:none;margin-top:10px"></div>
+                <div id="diaryEditArea" class="diary-edit-area" style="display:none">
+                  <textarea id="diaryEditText" class="text-area diary-edit-text"></textarea>
+                  <div class="diary-edit-actions">
+                    <button class="btn primary small" id="btnDiarySave">保存</button>
+                    <button class="btn ghost small" id="btnDiaryCancelEdit">取消</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="subsection" data-monitor="npcdiary">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>重要 NPC 日记</h2>
+              <div class="panel-actions">
+                <button class="btn ghost small" id="btnNpcDiaryToday">今天</button>
+                <button class="btn ghost small" id="btnNpcDiaryEdit" style="display:none">编辑</button>
+                <button class="btn ghost small danger" id="btnNpcDiaryDelete" style="display:none">删除</button>
+              </div>
+            </div>
+            <div class="diary-panel-body">
+              <div class="diary-npc-list" id="npcDiaryNpcList">
+                <div class="empty">加载中…</div>
+              </div>
+              <div class="diary-reader">
+                <div class="diary-nav">
+                  <button class="btn ghost small" id="btnNpcDiaryPrev">← 前一天</button>
+                  <span id="npcDiaryCurrentDate" class="diary-date-label"></span>
+                  <button class="btn ghost small" id="btnNpcDiaryNext">后一天 →</button>
+                </div>
+                <div id="npcDiaryDateList" class="diary-date-list-mini"></div>
+                <div id="npcDiaryContent" class="note">从左栏点击 NPC 查看日记</div>
+                <div id="npcDiaryEditArea" class="diary-edit-area" style="display:none">
+                  <textarea id="npcDiaryEditText" class="text-area diary-edit-text"></textarea>
+                  <div class="diary-edit-actions">
+                    <button class="btn primary small" id="btnNpcDiarySave">保存</button>
+                    <button class="btn ghost small" id="btnNpcDiaryCancelEdit">取消</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="subsection" data-monitor="highlights">
+          <div class="snapshot-layout">
+            <section class="panel">
+              <div class="panel-head">
+                <h2>日记高亮</h2>
+                <div class="panel-actions">
+                  <button class="btn ghost small" id="btnReloadHighlights">刷新</button>
+                  <button class="btn ghost small" id="btnGenerateHighlights">重生成</button>
+                </div>
+              </div>
+              <div id="highlightList" class="item-grid compact"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head">
+                <h2 id="highlightTitle">高亮详情</h2>
+              </div>
+              <div id="highlightDetail" class="snapshot-detail"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-monitor="goals">
+          <div class="grid grid-2">
+            <section class="panel span-2">
+              <div class="panel-head"><h2>高价值目标</h2></div>
+              <div id="goalsList" class="item-grid"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>重要物品</h2></div>
+              <div id="assetsList" class="item-grid compact"></div>
+            </section>
+            <section class="panel span-2">
+              <div class="panel-head"><h2>目标生命周期</h2></div>
+              <div id="goalLifecycle" class="item-grid compact"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-monitor="opportunities">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>限时机会</h2>
+              <div class="segmented" id="opportunityTabs">
+                <button class="seg active" data-status="active">当前</button>
+                <button class="seg" data-status="accepted">已接受</button>
+                <button class="seg" data-status="declined">已放弃</button>
+                <button class="seg" data-status="expired">已过期</button>
+              </div>
+            </div>
+            <div id="worldOpportunities" class="item-grid"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head"><h2>待处理世界选择</h2></div>
+            <div id="worldChoices" class="item-grid"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-monitor="snapshots">
+          <div class="snapshot-layout">
+            <section class="panel">
+              <div class="panel-head">
+                <h2>每日快照列表</h2>
+                <button class="btn ghost small" id="btnReloadSnapshots">刷新</button>
+              </div>
+              <div id="snapshotDates" class="item-grid compact"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head">
+                <h2 id="snapshotTitle">快照详情</h2>
+                <span id="snapshotMeta" class="subtle"></span>
+              </div>
+              <div id="snapshotDetail" class="snapshot-detail"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-monitor="narrative">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>叙事记忆 (RAG) 搜索</h2>
+              <div class="search-row">
+                <input id="ragQuery" class="text-input" type="search" placeholder="输入关键词搜索">
+                <button class="btn ghost small" id="btnRagSearch">搜索</button>
+              </div>
+            </div>
+            <div id="worldRag" class="item-grid"></div>
+          </section>
+          <section class="panel">
+            <div class="panel-head"><h2>世界更新日志</h2></div>
+            <div id="worldUpdateLog" class="item-grid compact"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-monitor="world-events">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>世界事件日志</h2>
+              <div class="panel-actions">
+                <input id="worldEventQuery" class="text-input" placeholder="source= 可选">
+                <button class="btn ghost small" id="btnReloadWorldEvents">刷新</button>
+              </div>
+            </div>
+            <div id="worldEventsList" class="item-grid"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-monitor="timeline">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>自我时间线</h2>
+              <div class="panel-actions">
+                <input id="timelineQuery" class="text-input" placeholder="问她今天做了什么">
+                <button class="btn ghost small" id="btnReloadTimeline">检索</button>
+              </div>
+            </div>
+            <div id="worldTimelineList" class="item-grid"></div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════════════ 控制台 ════════════════════════════════════════ -->
+      <section class="section" data-section="control" id="section-control" role="tabpanel" aria-labelledby="tab-control">
+        <nav class="subnav" id="controlSubnav">
+          <button class="sub-btn active" data-control="important-npc">重要 NPC</button>
+          <button class="sub-btn" data-control="map-build">地图与建筑</button>
+          <button class="sub-btn" data-control="event-lib">NPC 事件库</button>
+          <button class="sub-btn" data-control="activity-lib">日常活动库</button>
+          <button class="sub-btn" data-control="templates">通用模板库</button>
+          <button class="sub-btn" data-control="diary-prompts">日记 Prompt</button>
+          <button class="sub-btn" data-control="npc-diary">NPC 日记</button>
+          <button class="sub-btn" data-control="varlibs">变量库</button>
+          <button class="sub-btn" data-control="calendar">日历日程</button>
+          <button class="sub-btn" data-control="world-tick">世界推进</button>
+          <button class="sub-btn" data-control="op-choices">机会与选择</button>
+          <button class="sub-btn" data-control="nickname">群名片</button>
+        </nav>
+
+        <div class="subsection active" data-control="important-npc">
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head">
+                <h2>添加重要 NPC</h2>
+                <span class="subtle">可手动扩展</span>
+              </div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label"><span>ID（英文）</span><input id="impId" class="text-input" placeholder="npc_xxx"></label>
+                </div>
+                <div class="field">
+                  <label class="field-label"><span>名称</span><input id="impName" class="text-input" placeholder="显示名"></label>
+                </div>
+                <div class="field">
+                  <label class="field-label"><span>角色描述</span><input id="impRole" class="text-input" placeholder="角色"></label>
+                </div>
+                <div class="field">
+                  <label class="field-label"><span>归属格子 (row,col)</span><input id="impGrid" class="text-input" placeholder="0,4"></label>
+                </div>
+                <div class="field">
+                  <label class="field-label"><span>移动类型</span>
+                    <select id="impMove" class="text-input">
+                      <option value="fixed">fixed（固定）</option>
+                      <option value="roaming">roaming（乱晃）</option>
+                      <option value="passive">passive（被动）</option>
+                    </select>
+                  </label>
+                </div>
+              </div>
+              <button class="btn primary" id="btnAddImp">创建重要 NPC</button>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head"><h2>大纲注入</h2></div>
+              <div class="field">
+                <label class="field-label"><span>目标 NPC</span>
+                  <select id="outlineNpcSelect" class="text-input"></select>
+                </label>
+                <label class="field-label"><span>槽位</span>
+                  <select id="outlineSlot" class="text-input">
+                    <option value="today">今日大纲</option>
+                    <option value="tomorrow">明日大纲</option>
+                  </select>
+                </label>
+                <label class="field-label"><span>大纲内容</span>
+                  <textarea id="outlineText" class="text-area" rows="3" placeholder="例如：今天有位大客户来订婚礼用花"></textarea>
+                </label>
+              </div>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnSetOutline">注入大纲</button>
+                <button class="btn ghost" id="btnGetOutline">查看当前</button>
+                <button class="btn danger" id="btnClearOutline">清除大纲</button>
+              </div>
+              <div id="outlineView" class="note" style="margin-top:10px"></div>
+            </section>
+
+            <section class="panel span-2">
+              <div class="panel-head">
+                <h2>联合大纲（多 NPC 联动）</h2>
+                <span class="subtle">所有 NPC 日记围绕同一事件，视角不同</span>
+              </div>
+              <div class="field">
+                <label class="field-label"><span>目标 NPC（逗号分隔名称）</span>
+                  <input id="jointTargets" class="text-input" placeholder="如：薯条上将,整宵安眠">
+                </label>
+                <label class="field-label"><span>共同事件大纲</span>
+                  <textarea id="jointText" class="text-area" rows="2" placeholder="如：明天花卉市场有赛马促销"></textarea>
+                </label>
+              </div>
+              <button class="btn primary" id="btnSetJoint">注入联合大纲</button>
+            </section>
+
+            <section class="panel span-2">
+              <div class="panel-head">
+                <h2>现有重要 NPC</h2>
+                <button class="btn ghost small" id="btnReloadImp">刷新</button>
+              </div>
+              <div id="impList" class="item-grid"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-control="map-build">
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head"><h2>添加建筑</h2></div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label"><span>格子坐标 (row,col)</span>
+                    <input id="addBldCoord" class="text-input" placeholder="0,4">
+                  </label>
+                </div>
+                <div class="field">
+                  <label class="field-label"><span>建筑名</span>
+                    <input id="addBldName" class="text-input" placeholder="建筑名">
+                  </label>
+                </div>
+                <div class="field">
+                  <label class="field-label"><span>用途</span>
+                    <input id="addBldPurpose" class="text-input" placeholder="用途">
+                  </label>
+                </div>
+              </div>
+              <label class="field-label"><span>描述（可选）</span>
+                <textarea id="addBldDesc" class="text-area" rows="2"></textarea>
+              </label>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnAddBld">添加建筑</button>
+                <button class="btn ghost" id="btnReloadMap">刷新地图</button>
+              </div>
+            </section>
+
+            <section class="panel span-2">
+              <div class="panel-head"><h2>36 格地图浏览</h2></div>
+              <div id="mapGridControl" class="map-grid"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-control="event-lib">
+          <div class="grid grid-2 editor-workbench">
+            <section class="panel">
+              <div class="panel-head">
+                <h2>事件库选择</h2>
+              </div>
+              <div class="field">
+                <label class="field-label"><span>目标 NPC</span>
+                  <select id="evtLibNpc" class="text-input"></select>
+                </label>
+                <label class="field-label"><span>分类</span>
+                  <select id="evtLibCat" class="text-input">
+                    <option value="">全部</option>
+                    <option value="workday">工作日</option>
+                    <option value="weekend">周末</option>
+                    <option value="special">特殊</option>
+                  </select>
+                </label>
+              </div>
+              <button class="btn ghost small" id="btnReloadEvtLib">加载事件</button>
+              <div id="evtLibList" class="item-grid compact" style="margin-top:8px"></div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head">
+                <h2>新增/编辑事件模板</h2>
+              </div>
+              <div class="field">
+                <label class="field-label"><span>模板 ID（编辑时填）</span>
+                  <input id="evtTplId" class="text-input" placeholder="留空=新增">
+                </label>
+                <label class="field-label"><span>分类</span>
+                  <select id="evtTplCat" class="text-input">
+                    <option value="workday">workday</option>
+                    <option value="weekend">weekend</option>
+                    <option value="special">special</option>
+                  </select>
+                </label>
+                <label class="field-label"><span>名称</span>
+                  <input id="evtTplName" class="text-input" placeholder="事件名">
+                </label>
+                <label class="field-label"><span>故事块 JSON</span>
+                  <textarea id="evtTplJson" class="text-area code-editor" rows="8"></textarea>
+                </label>
+              </div>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnSaveEvtTpl">保存</button>
+                <button class="btn danger" id="btnDeleteEvtTpl">删除</button>
+                <button class="btn ghost" id="btnClearEvtTpl">清空</button>
+              </div>
+              <div id="evtLibStatus" class="note" style="margin-top:8px"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-control="activity-lib">
+          <div class="grid grid-2 editor-workbench">
+            <section class="panel">
+              <div class="panel-head">
+                <h2>日常活动库（共享）</h2>
+              </div>
+              <div class="field">
+                <label class="field-label"><span>分类</span>
+                  <select id="actLibCat" class="text-input">
+                    <option value="weekday">工作日 (weekday)</option>
+                    <option value="weekend">周末 (weekend)</option>
+                  </select>
+                </label>
+              </div>
+              <button class="btn ghost small" id="btnReloadActLib">加载模板</button>
+              <div id="actLibList" class="item-grid compact" style="margin-top:8px"></div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head"><h2>新增/编辑活动模板</h2></div>
+              <div class="field">
+                <label class="field-label"><span>模板 ID（编辑时填）</span>
+                  <input id="actTplId" class="text-input" placeholder="留空=新增">
+                </label>
+                <label class="field-label"><span>名称</span>
+                  <input id="actTplName" class="text-input" placeholder="模板名">
+                </label>
+                <label class="field-label"><span>权重</span>
+                  <input id="actTplWeight" class="text-input" type="number" step="0.1" value="1.0">
+                </label>
+                <label class="field-label"><span>故事块 JSON</span>
+                  <textarea id="actTplJson" class="text-area code-editor" rows="8"></textarea>
+                </label>
+              </div>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnSaveActTpl">保存</button>
+                <button class="btn danger" id="btnDeleteActTpl">删除</button>
+              </div>
+              <div id="actLibStatus" class="note" style="margin-top:8px"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-control="templates">
+          <div class="library-layout library-workbench">
+            <section class="panel library-list-panel">
+              <div class="panel-head">
+                <div>
+                  <h2>每日事件模板</h2>
+                  <span class="subtle">v3 世界事件</span>
+                </div>
+                <button class="btn ghost small" data-action="new-template" data-kind="event">新增</button>
+              </div>
+              <div id="dailyEventTemplates" class="item-grid compact"></div>
+            </section>
+            <section class="panel library-list-panel">
+              <div class="panel-head">
+                <div>
+                  <h2>工作机会模板</h2>
+                  <span class="subtle">短期工作</span>
+                </div>
+                <button class="btn ghost small" data-action="new-template" data-kind="work">新增</button>
+              </div>
+              <div id="workTemplates" class="item-grid compact"></div>
+            </section>
+            <section class="panel library-list-panel library-goals">
+              <div class="panel-head">
+                <div>
+                  <h2>高价值目标模板</h2>
+                  <span class="subtle">长期目标</span>
+                </div>
+                <button class="btn ghost small" data-action="new-template" data-kind="goal">新增</button>
+              </div>
+              <div id="goalTemplates" class="item-grid compact"></div>
+            </section>
+            <section class="panel library-editor-panel">
+              <div class="panel-head">
+                <div>
+                  <h2>模板编辑器</h2>
+                  <span id="libraryEditorStatus" class="subtle">选择一条模板开始编辑。</span>
+                </div>
+                <button class="btn primary small" data-action="save-template">保存</button>
+              </div>
+              <textarea id="libraryEditor" class="text-area code-editor" spellcheck="false"></textarea>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-control="npc-diary">
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head"><h2>生成指定 NPC 的日记</h2></div>
+              <div class="field">
+                <label class="field-label"><span>目标 NPC</span>
+                  <select id="npcDiaryGenSelect" class="text-input"></select>
+                </label>
+                <label class="field-label"><span>日期</span>
+                  <input id="npcDiaryGenDate" class="text-input date-input" type="date">
+                </label>
+              </div>
+              <button class="btn primary" id="btnGenNpcDiary">生成日记</button>
+              <div id="npcDiaryGenStatus" class="note" style="margin-top:8px"></div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head"><h2>批量生成</h2></div>
+              <p class="subtle">为今日所有重要 NPC 生成日记（已生成的会跳过）</p>
+              <button class="btn primary" id="btnGenAllNpcDiaries">批量生成今日 NPC 日记</button>
+              <div id="batchDiaryStatus" class="note" style="margin-top:8px"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-control="diary-prompts">
+          <div class="grid grid-2 editor-workbench">
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <h2>弗洛洛日记 Prompt</h2>
+                  <span class="subtle">主日记由这些文本拼装生成</span>
+                </div>
+                <button class="btn ghost small" id="btnLoadPhrolovaPrompt">加载</button>
+              </div>
+              <div class="field">
+                <label class="field-label"><span>Prompt 文件</span>
+                  <select id="phrolovaPromptFile" class="text-input">
+                    <option value="writer">写作任务 diary_writer.txt</option>
+                    <option value="core">核心人设 phrolova_core.txt</option>
+                    <option value="phrases">好句参考 phrases_reference.txt</option>
+                  </select>
+                </label>
+                <label class="field-label"><span>内容</span>
+                  <textarea id="phrolovaPromptEditor" class="text-area code-editor" rows="16" spellcheck="false"></textarea>
+                </label>
+              </div>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnSavePhrolovaPrompt">保存弗洛洛 Prompt</button>
+              </div>
+              <div id="phrolovaPromptStatus" class="note" style="margin-top:8px"></div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head">
+                <div>
+                  <h2>重要 NPC 日记 Prompt</h2>
+                  <span class="subtle">保存到 prompts/npc/{npc_id}_diary.txt</span>
+                </div>
+                <button class="btn ghost small" id="btnLoadNpcPrompt">加载</button>
+              </div>
+              <div class="field">
+                <label class="field-label"><span>目标 NPC</span>
+                  <select id="promptNpcSelect" class="text-input"></select>
+                </label>
+                <label class="field-label"><span>内容</span>
+                  <textarea id="npcPromptEditor" class="text-area code-editor" rows="16" spellcheck="false"></textarea>
+                </label>
+              </div>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnSaveNpcPrompt">保存 NPC Prompt</button>
+              </div>
+              <div id="npcPromptStatus" class="note" style="margin-top:8px"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-control="varlibs">
+          <section class="panel">
+            <div class="panel-head"><h2>变量库</h2></div>
+            <div id="varlibsList" class="item-grid compact library-index-grid"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-control="calendar">
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head"><h2>添加日历事件</h2></div>
+              <div class="field-row">
+                <div class="field">
+                  <label class="field-label"><span>日期</span>
+                    <input id="calDate" class="text-input date-input" type="date">
+                  </label>
+                </div>
+                <div class="field">
+                  <label class="field-label"><span>事件名</span>
+                    <input id="calName" class="text-input" placeholder="事件名">
+                  </label>
+                </div>
+                <div class="field">
+                  <label class="field-label"><span>类型</span>
+                    <input id="calType" class="text-input" placeholder="custom / 巡演 / 演出...">
+                  </label>
+                </div>
+              </div>
+              <label class="field-label"><span>描述</span>
+                <textarea id="calDesc" class="text-area" rows="2"></textarea>
+              </label>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnAddCal">添加事件</button>
+                <button class="btn danger" id="btnOpenCalendarDelete">批量删除</button>
+              </div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head"><h2>本月日历</h2></div>
+              <div id="calendarView" class="item-grid"></div>
+            </section>
+
+            <section class="panel span-2">
+              <div class="panel-head"><h2>日程列表</h2></div>
+              <div id="scheduleList" class="item-grid"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-control="world-tick">
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head"><h2>世界推进</h2></div>
+              <div class="note compact-note" style="margin-bottom:10px">
+                推进会把世界走到目标日期：非 LLM 模式使用确定性规则，LLM 模式会调用模型生成世界变化；强制覆盖会重跑已推进日期。维护世界不会推进日期，只做 RAG 压缩、索引重建、摘要刷新等整理工作。
+              </div>
+              <div class="field">
+                <label class="field-label"><span>目标日期</span>
+                  <input id="tickDate" class="text-input date-input" type="date">
+                </label>
+                <label class="field-label"><span>模式</span>
+                  <select id="tickMode" class="text-input">
+                    <option value="non-llm">非 LLM 推进</option>
+                    <option value="llm">LLM 推进</option>
+                  </select>
+                </label>
+                <label class="field-label"><span>是否覆盖</span>
+                  <input id="tickForce" type="checkbox"> 强制覆盖
+                </label>
+              </div>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnRunTick">推进</button>
+                <button class="btn ghost" id="btnRunMaintain">维护世界</button>
+              </div>
+              <div id="tickStatus" class="note" style="margin-top:8px"></div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head"><h2>自动 LLM 推进</h2></div>
+              <div class="note compact-note" style="margin-bottom:10px">
+                开启后，插件启动或自动任务触发时会尝试每天用 LLM 推进一次世界。前期建议关闭，先手动推进几天，确认世界观和 RAG 隔离稳定后再打开。
+              </div>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnAutoLlmOn">开启</button>
+                <button class="btn danger" id="btnAutoLlmOff">关闭</button>
+                <button class="btn ghost" id="btnAutoLlmStatus">查看状态</button>
+              </div>
+              <div id="autoLlmStatus" class="note" style="margin-top:8px"></div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head"><h2>手动重算 v3 日记</h2></div>
+              <p class="subtle">按当前快照重生成今天的日记（覆盖旧版本）。</p>
+              <button class="btn primary" id="btnRegenDiary">重算今日日记</button>
+              <div id="regenDiaryStatus" class="note" style="margin-top:8px"></div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head"><h2>思考时间</h2></div>
+              <p class="subtle">启动弗洛洛的复盘流程：读取近日日记、世界状态和日程，自动调整后续安排。</p>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnRunThinking">开始思考</button>
+                <button class="btn ghost" id="btnThinkingStatus">查看状态</button>
+              </div>
+              <div id="thinkingStatus" class="note" style="margin-top:8px"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-control="op-choices">
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head">
+                <h2>限时机会</h2>
+                <div class="segmented" id="controlOppTabs">
+                  <button class="seg active" data-status="active">当前</button>
+                  <button class="seg" data-status="accepted">已接受</button>
+                  <button class="seg" data-status="declined">已放弃</button>
+                  <button class="seg" data-status="expired">已过期</button>
+                </div>
+              </div>
+              <div id="controlOpportunities" class="item-grid"></div>
+            </section>
+
+            <section class="panel">
+              <div class="panel-head"><h2>待处理世界选择</h2></div>
+              <div id="controlChoices" class="item-grid"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-control="nickname">
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head">
+                <h2>修改群名片</h2>
+                <button class="btn ghost small" id="nicknameReloadBtn" type="button">刷新状态</button>
+              </div>
+              <div class="field-row">
+                <label class="field field-label">
+                  <span>目标群号</span>
+                  <input class="text-input" id="nicknameGroupId" inputmode="numeric" placeholder="例如 562065857">
+                </label>
+                <label class="field field-label">
+                  <span>平台实例</span>
+                  <select class="text-input" id="nicknamePlatformId"></select>
+                </label>
+              </div>
+              <label class="field field-label">
+                <span>当前推荐名片</span>
+                <input class="text-input" id="nicknameRecommended" readonly>
+              </label>
+              <label class="field field-label">
+                <span>手动名片</span>
+                <input class="text-input" id="nicknameManual" maxlength="60" placeholder="输入要设置的群名片">
+              </label>
+              <div class="item-actions">
+                <button class="btn primary" id="nicknameApplyManualBtn" type="button">立即应用手动名片</button>
+                <button class="btn" id="nicknameApplyRecommendedBtn" type="button">应用推荐名片</button>
+              </div>
+              <div id="nicknameStatus" class="note">正在加载群名片状态...</div>
+              <div class="nickname-candidates-head">
+                <span>今日候选</span>
+                <button class="btn ghost small" id="nicknameRefreshCandidatesBtn" type="button">刷新候选</button>
+              </div>
+              <div id="nicknameCandidates" class="item-grid compact"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>群名片历史</h2></div>
+              <div id="nicknameList" class="item-grid"></div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════════════ 检索 ════════════════════════════════════════ -->
+      <section class="section" data-section="search" id="section-search" role="tabpanel" aria-labelledby="tab-search">
+        <nav class="subnav" id="searchSubnav">
+          <button class="sub-btn active" data-search="diary">日记搜索</button>
+          <button class="sub-btn" data-search="rag">RAG 搜索</button>
+          <button class="sub-btn" data-search="npc-storyline">NPC 故事线</button>
+          <button class="sub-btn" data-search="snapshots">快照浏览</button>
+          <button class="sub-btn" data-search="ledger">流水查询</button>
+          <button class="sub-btn" data-search="snapshots-compare">快照对比</button>
+        </nav>
+
+        <div class="subsection active" data-search="diary">
+          <section class="panel">
+            <div class="panel-head"><h2>弗洛洛日记搜索</h2></div>
+            <div class="search-row">
+              <input id="searchDiaryQ" class="text-input" type="search" placeholder="输入关键词">
+              <button class="btn primary" id="btnSearchDiaryRun">搜索</button>
+            </div>
+            <div id="searchDiaryResults" class="item-grid" style="margin-top:10px"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-search="rag">
+          <section class="panel">
+            <div class="panel-head"><h2>叙事记忆搜索</h2></div>
+            <div class="search-row">
+              <input id="searchRagQ" class="text-input" type="search" placeholder="输入关键词">
+              <button class="btn primary" id="btnSearchRagRun">搜索</button>
+            </div>
+            <div id="searchRagResults" class="item-grid" style="margin-top:10px"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-search="npc-storyline">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>NPC 故事线</h2>
+              <div class="search-row">
+                <select id="searchNpcSelect" class="text-input"></select>
+                <button class="btn primary" id="btnSearchStoryline">查看故事线</button>
+              </div>
+            </div>
+            <div id="searchStorylineResults" class="item-grid" style="margin-top:10px"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-search="snapshots">
+          <div class="grid grid-2">
+            <section class="panel">
+              <div class="panel-head"><h2>快照日期列表</h2><button class="btn ghost small" id="btnReloadSnapSearch">刷新</button></div>
+              <div id="snapSearchList" class="item-grid compact"></div>
+            </section>
+            <section class="panel">
+              <div class="panel-head"><h2>快照详情</h2><span id="snapSearchMeta" class="subtle"></span></div>
+              <div id="snapSearchDetail" class="snapshot-detail"></div>
+            </section>
+          </div>
+        </div>
+
+        <div class="subsection" data-search="ledger">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>财富流水查询</h2>
+              <div class="search-row">
+                <input id="searchLedgerDate" class="text-input date-input" type="date">
+                <button class="btn primary" id="btnSearchLedger">查询</button>
+              </div>
+            </div>
+            <div id="searchLedgerResults" class="item-grid" style="margin-top:10px"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-search="snapshots-compare">
+          <section class="panel">
+            <div class="panel-head"><h2>两个日期快照对比</h2></div>
+            <div class="field-row">
+              <div class="field">
+                <label class="field-label"><span>日期 A</span>
+                  <input id="compareDateA" class="text-input date-input" type="date">
+                </label>
+              </div>
+              <div class="field">
+                <label class="field-label"><span>日期 B</span>
+                  <input id="compareDateB" class="text-input date-input" type="date">
+                </label>
+              </div>
+            </div>
+            <button class="btn primary" id="btnCompareSnap">对比</button>
+            <div id="compareSnapResult" class="item-grid" style="margin-top:10px"></div>
+          </section>
+        </div>
+      </section>
+
+      <!-- ════════════════════════════════════════ 工具 ════════════════════════════════════════ -->
+      <section class="section" data-section="tools" id="section-tools" role="tabpanel" aria-labelledby="tab-tools">
+        <nav class="subnav" id="toolsSubnav">
+          <button class="sub-btn active" data-tools="cmd">命令行</button>
+          <button class="sub-btn" data-tools="health">健康检查</button>
+          <button class="sub-btn" data-tools="backups">备份管理</button>
+          <button class="sub-btn" data-tools="proactivity">主动性</button>
+          <button class="sub-btn" data-tools="tokens">Token</button>
+          <button class="sub-btn" data-tools="diag">诊断信息</button>
+          <button class="sub-btn" data-tools="diary-style">日记风格测试</button>
+          <button class="sub-btn" data-tools="settings">运行设置</button>
+        </nav>
+
+        <div class="subsection active" data-tools="cmd">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>命令行执行</h2>
+              <span class="subtle">在此输入聊天命令（如：地图 0,4 / NPC档案 薯条上将）</span>
+            </div>
+            <div class="search-row">
+              <input id="cmdInput" class="text-input" type="text" placeholder="输入命令后回车" autocomplete="off">
+              <button class="btn primary" id="btnCmdRun">执行</button>
+            </div>
+            <div id="cmdOutput" class="note" style="margin-top:10px;min-height:80px;max-height:360px;overflow:auto;font-family:ui-monospace,Consolas,monospace;font-size:12px;white-space:pre-wrap"></div>
+            <div class="subtle" style="margin-top:8px">命令列表：地图 / 地图格子 / 重要NPC列表 / 添加重要NPC / NPC档案 / NPC日记 / 注入大纲 / 注入明日大纲 / 注入联合大纲 / 查看大纲 / 清除大纲 / 活动库 / 事件库 / 今天去找 / 世界状态 / 当前状态 / 世界日记生成 / 世界推进 / 财富状态 / 机会列表</div>
+          </section>
+        </div>
+
+        <div class="subsection" data-tools="health">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>世界健康检查</h2>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnRunHealth">重新检查</button>
+                <button class="btn danger" id="btnRepairHealth">修复</button>
+                <button class="btn ghost" id="btnCreateBackup">创建备份</button>
+              </div>
+            </div>
+            <div class="note compact-note" style="margin-bottom:10px">
+              检查世界数据是否完整，例如 NPC、地图、事件库、RAG、快照和备份状态。修复会尽量补默认数据、重建索引或整理损坏结构；重要操作前建议先创建备份。
+            </div>
+            <div id="healthSummary" class="metric-strip"></div>
+            <div class="health-layout">
+              <section><h3 class="section-title">内容库规模</h3><div id="healthCounts" class="item-grid compact"></div></section>
+              <section><h3 class="section-title">问题列表</h3><div id="healthIssues" class="item-grid compact"></div></section>
+              <section class="span-2"><h3 class="section-title">修复与备份</h3><div id="healthRepairs" class="item-grid compact"></div></section>
+              <section class="span-2"><h3 class="section-title">备份列表</h3><div id="healthBackups" class="item-grid compact"></div></section>
+            </div>
+          </section>
+        </div>
+
+        <div class="subsection" data-tools="backups">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>备份管理</h2>
+              <div class="panel-actions">
+                <button class="btn primary" id="btnCreateBackup2">创建备份</button>
+                <button class="btn ghost" id="btnReloadBackups">刷新列表</button>
+              </div>
+            </div>
+            <div id="backupsList" class="item-grid"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-tools="proactivity">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>主动性心跳</h2>
+              <div class="panel-actions">
+                <button class="btn primary small" id="btnProactivityTick" type="button">立即心跳</button>
+                <button class="btn ghost small" id="btnProactivityToggle" type="button">切换启停</button>
+                <button class="btn ghost small" id="btnReloadProactivity" type="button">刷新</button>
+              </div>
+            </div>
+            <div class="note compact-note" style="margin-bottom:10px">
+              心跳会扫描近期世界事件、日记、候选和静默时段，生成“可能该主动说点什么”的候选。它不会绕过审核直接发消息；真正发送仍取决于主动消息桥接和你的配置。
+            </div>
+            <div id="proactivitySummary" class="metric-strip"></div>
+            <div class="grid grid-2" style="margin-top:12px">
+              <section class="subpanel">
+                <div class="panel-head"><h2>最近驱动</h2></div>
+                <div id="proactivityDrives" class="item-grid compact"></div>
+              </section>
+              <section class="subpanel">
+                <div class="panel-head"><h2>通知日志</h2></div>
+                <div id="proactivityNotifications" class="item-grid compact"></div>
+              </section>
+              <section class="subpanel">
+                <div class="panel-head"><h2>主动候选</h2></div>
+                <div id="proactivityCandidates" class="item-grid compact"></div>
+              </section>
+              <section class="subpanel">
+                <div class="panel-head"><h2>审计日志</h2></div>
+                <div id="proactivityAudit" class="item-grid compact"></div>
+              </section>
+            </div>
+          </section>
+        </div>
+
+        <div class="subsection" data-tools="tokens">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>Token 成本统计</h2>
+              <button class="btn ghost small" id="btnReloadTokens">刷新</button>
+            </div>
+            <div id="tokenSummary" class="metric-strip"></div>
+            <div class="grid grid-2" style="margin-top:12px">
+              <section class="subpanel">
+                <div class="panel-head"><h2>按任务</h2></div>
+                <div id="tokenByTask" class="item-grid compact"></div>
+              </section>
+              <section class="subpanel">
+                <div class="panel-head"><h2>最近调用</h2></div>
+                <div id="tokenRecent" class="item-grid compact"></div>
+              </section>
+            </div>
+          </section>
+        </div>
+
+        <div class="subsection" data-tools="settings">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>运行设置</h2>
+              <button class="btn primary" id="btnSaveSettings">保存</button>
+            </div>
+            <div id="settingsStatus" class="note compact-note">读取当前插件配置中</div>
+            <form id="settingsForm" class="settings-grid"></form>
+          </section>
+        </div>
+
+        <div class="subsection" data-tools="diag">
+          <section class="panel">
+            <div class="panel-head"><h2>诊断信息</h2></div>
+            <div id="diagInfo" class="item-grid"></div>
+          </section>
+        </div>
+
+        <div class="subsection" data-tools="diary-style">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>NPC 日记风格测试</h2>
+              <span class="subtle">12 道题，了解你对日记语言、题材、氛围的偏好，结果将用于定制各 NPC 日记 Prompt</span>
+            </div>
+            <div id="questionnaireIntro" class="note" style="margin-bottom:14px">
+              这套问卷没有任何标准答案。每个选项都是对的——只是在找「哪种最适合你想象中的这座城」。做完 12 题后会自动生成你的日记风格画像。
+            </div>
+            <div id="questionnaireBody"></div>
+            <div id="questionnaireResult" class="note" style="display:none;margin-top:14px"></div>
+            <div class="panel-actions" style="margin-top:10px">
+              <button class="btn primary" id="btnSubmitQuestionnaire" style="display:none">提交结果</button>
+              <button class="btn ghost" id="btnRetakeQuestionnaire" style="display:none">重做</button>
+            </div>
+            <div id="questionnaireStatus" class="note" style="margin-top:8px;display:none"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 浮动的命令面板 -->
+  <div class="cmd-panel collapsed" id="cmdPanel">
+    <div class="cmd-panel-head" id="cmdPanelHead">
+      <h4>💬 命令面板</h4>
+      <span class="badge gold">ESC 关闭</span>
+    </div>
+    <div class="cmd-body">
+      <div class="cmd-history" id="cmdHistory"></div>
+      <div class="cmd-input-row">
+        <input id="cmdPanelInput" type="text" placeholder="输入命令..." autocomplete="off">
+        <button class="btn primary small" id="btnCmdPanelRun">执行</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 通用模态：NPC档案 -->
+  <div id="npcProfileModal" class="modal-backdrop" hidden>
+    <div class="modal-card wide-modal">
+      <div class="modal-head">
+        <h2 id="npcProfileTitle">NPC 档案</h2>
+        <button class="btn ghost small" data-action="close-npc-profile">关闭</button>
+      </div>
+      <div class="modal-body">
+        <div id="npcProfileContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 通用模态：NPC改名 -->
+  <div id="npcRenameModal" class="modal-backdrop" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2>修改 NPC 姓名</h2>
+        <button class="btn ghost small" data-action="close-npc-rename">关闭</button>
+      </div>
+      <div class="modal-body">
+        <label class="field-label"><span>新的姓名</span>
+          <input id="npcRenameInput" class="text-input" type="text" maxlength="40" autocomplete="off">
+        </label>
+        <div id="npcRenameError" class="modal-error"></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn ghost" data-action="close-npc-rename">取消</button>
+        <button class="btn primary" data-action="submit-npc-rename">保存</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 通用模态：日记删除 -->
+  <div id="diaryDeleteModal" class="modal-backdrop" hidden>
+    <div class="modal-card wide-modal">
+      <div class="modal-head">
+        <h2>选择删除日记</h2>
+        <button class="btn ghost small" data-action="close-diary-delete">关闭</button>
+      </div>
+      <div class="modal-body">
+        <div class="diary-delete-layout">
+          <section>
+            <label class="field-label"><span>日记日期</span>
+              <input id="diaryDeletePicker" class="text-input date-input" type="date">
+            </label>
+            <div class="selection-tools">
+              <button class="btn ghost small" data-action="select-all-delete-dates">全选</button>
+              <button class="btn ghost small" data-action="clear-delete-dates">清空选择</button>
+            </div>
+            <div id="diaryDeleteDates" class="item-grid compact"></div>
+          </section>
+          <section>
+            <h3 class="section-title">预览</h3>
+            <div id="deleteSelectionSummary" class="delete-summary"></div>
+            <div id="diaryDeletePreview" class="item-grid compact"></div>
+          </section>
+        </div>
+        <div id="diaryDeleteError" class="modal-error"></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn ghost" data-action="close-diary-delete">取消</button>
+        <button class="btn danger" id="deleteSubmitButton" data-action="submit-diary-delete">删除所选</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 通用模态：日历删除 -->
+  <div id="calendarDeleteModal" class="modal-backdrop" hidden role="dialog" aria-modal="false" aria-labelledby="calendarDeleteTitle">
+    <div class="modal-card wide-modal">
+      <div class="modal-head">
+        <h2 id="calendarDeleteTitle">批量删除日历日期</h2>
+        <button class="btn ghost small" data-action="close-calendar-delete">关闭</button>
+      </div>
+      <div class="modal-body">
+        <div class="diary-delete-layout">
+          <section>
+            <label class="field-label"><span>日期</span>
+              <input id="calendarDeletePicker" class="text-input date-input" type="month">
+            </label>
+            <div id="calendarDeleteDates" class="item-grid compact"></div>
+          </section>
+          <section>
+            <h3 class="section-title">预览</h3>
+            <div id="calendarDeletePreview" class="item-grid compact"></div>
+          </section>
+        </div>
+        <div id="calendarDeleteError" class="modal-error"></div>
+      </div>
+      <div class="modal-actions">
+        <button class="btn ghost" data-action="close-calendar-delete">取消</button>
+        <button class="btn danger" data-action="submit-calendar-delete">删除所选</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 日程详情模态 -->
+  <div id="scheduleDetailModal" class="modal-backdrop" hidden role="dialog" aria-modal="false" aria-labelledby="scheduleDetailTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 class="schedule-detail-name" id="scheduleDetailTitle">日程详情</h2>
+        <button class="btn ghost small" data-action="close-sched-detail">关闭</button>
+      </div>
+      <div class="modal-body">
+        <p class="schedule-detail-meta subtle"></p>
+        <div class="schedule-detail-plans" style="max-height:400px;overflow-y:auto"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 变量库详情模态 -->
+  <div id="varlibDetailModal" class="modal-backdrop" hidden role="dialog" aria-modal="false" aria-labelledby="varlibDetailTitle">
+    <div class="modal-card wide-modal">
+      <div class="modal-head">
+        <h2 id="varlibDetailTitle">变量库内容</h2>
+        <button class="btn ghost small" data-action="close-varlib-detail">关闭</button>
+      </div>
+      <div class="modal-body">
+        <div class="varlib-detail-content" style="max-height:min(72vh,720px);overflow-y:auto"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="jsDiag" style="position:fixed;top:0;left:0;z-index:9999;background:#222;color:#0f0;font:11px monospace;padding:4px 8px;max-width:100%;overflow-x:auto;white-space:nowrap;" hidden></div>
+  <script>var _d=document.getElementById('jsDiag');var _debugMode=new URLSearchParams(location.search).get('debug')==='1';if(_debugMode){_d.hidden=false;}window._L=function(m){console.debug('[diag]',m);if(_debugMode){_d.textContent=(_d.textContent||'')+'\n'+m;}};if(_debugMode){window._L('JS START');}</script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

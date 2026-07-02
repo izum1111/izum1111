@@ -1,0 +1,3308 @@
+{
+  "2026-07-01": [
+    {
+      "id": "8c25735cfe81549e70",
+      "date": "2026-07-01",
+      "start_time": "00:00",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "生成每日生活快照",
+      "summary": "生成 2026-07-01 的生活快照，包含 5 个时间块。",
+      "evidence_event_ids": [
+        "730284e943620f153242"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "生成每日生活快照 生成 2026-07-01 的生活快照，包含 5 个时间块。 snapshot daily"
+    },
+    {
+      "id": "8c132db9cfadc11b46",
+      "date": "2026-07-01",
+      "start_time": "08:20",
+      "end_time": "9:20",
+      "kind": "activity",
+      "source": "daily_snapshot",
+      "title": "醒来后烧水泡茶，翻了翻手机消息",
+      "summary": "南溪巷大宅院；清醒",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "醒来后烧水泡茶，翻了翻手机消息 南溪巷大宅院 清醒"
+    },
+    {
+      "id": "291320782ddc112c2c",
+      "date": "2026-07-01",
+      "start_time": "09:00",
+      "end_time": "11:00",
+      "kind": "creative",
+      "source": "daily_snapshot",
+      "title": "练了巴赫的B小调第一无伴奏组曲 BWV 1002，已经很熟了，可以闭着眼睛拉",
+      "summary": "南溪巷大宅院；专注",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "练了巴赫的B小调第一无伴奏组曲 BWV 1002，已经很熟了，可以闭着眼睛拉 南溪巷大宅院 专注"
+    },
+    {
+      "id": "1d2aa24fb1a59ba472",
+      "date": "2026-07-01",
+      "start_time": "09:22",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "ambient",
+      "summary": "不知道谁家在放一首老歌旋律从巷子那头飘过来。她听了一会儿没想起来歌名。",
+      "evidence_event_ids": [
+        "5c39f47f211a27ffc411"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "ambient 不知道谁家在放一首老歌旋律从巷子那头飘过来。她听了一会儿没想起来歌名。 daily_event ambient"
+    },
+    {
+      "id": "e77576c47168a3f3bb",
+      "date": "2026-07-01",
+      "start_time": "09:22",
+      "end_time": "",
+      "kind": "event",
+      "source": "simulator",
+      "title": "deferred_opportunity",
+      "summary": "弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。",
+      "evidence_event_ids": [
+        "b5bd5f1ae0fee58d4d2a"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "deferred_opportunity 弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。 daily_event deferred_opportunity"
+    },
+    {
+      "id": "f106760ef218f631bd",
+      "date": "2026-07-01",
+      "start_time": "09:22",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "ambient",
+      "summary": "巷口有一只猫蹲在墙头看过来。她站了一会儿猫先走了。",
+      "evidence_event_ids": [
+        "44ebef2c8f58c7fdbde3"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "ambient 巷口有一只猫蹲在墙头看过来。她站了一会儿猫先走了。 daily_event ambient"
+    },
+    {
+      "id": "a05461505996bf70de",
+      "date": "2026-07-01",
+      "start_time": "12:00",
+      "end_time": "12:50",
+      "kind": "activity",
+      "source": "daily_snapshot",
+      "title": "简单对付了一顿，想着晚上不能再凑合。",
+      "summary": "附近小店；生活感",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "简单对付了一顿，想着晚上不能再凑合。 附近小店 生活感"
+    },
+    {
+      "id": "f086c8f2cc3991964e",
+      "date": "2026-07-01",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "kind": "activity",
+      "source": "daily_snapshot",
+      "title": "沿着南溪巷走了一圈，和谢老头说了几句话",
+      "summary": "南溪小田地；平静",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "沿着南溪巷走了一圈，和谢老头说了几句话 南溪小田地 平静"
+    },
+    {
+      "id": "bd753638ece1fa8300",
+      "date": "2026-07-01",
+      "start_time": "18:30",
+      "end_time": "22:30",
+      "kind": "interaction",
+      "source": "daily_snapshot",
+      "title": "晒谷坪长桌边有人喊她吃点东西，邻居们又开始拿她和泉打趣",
+      "summary": "晒谷坪长桌；微暖",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "晒谷坪长桌边有人喊她吃点东西，邻居们又开始拿她和泉打趣 晒谷坪长桌 微暖"
+    }
+  ],
+  "2026-07-02": [
+    {
+      "id": "e1ce9b200f9d999886",
+      "date": "2026-07-02",
+      "start_time": "00:00",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "生成每日生活快照",
+      "summary": "生成 2026-07-02 的生活快照，包含 6 个时间块。",
+      "evidence_event_ids": [
+        "c3ee64d54bce3bed8a46"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "生成每日生活快照 生成 2026-07-02 的生活快照，包含 6 个时间块。 snapshot daily"
+    },
+    {
+      "id": "fc9624b449e4d0fe1e",
+      "date": "2026-07-02",
+      "start_time": "08:20",
+      "end_time": "9:20",
+      "kind": "activity",
+      "source": "daily_snapshot",
+      "title": "醒来后烧水泡茶，翻了翻手机消息",
+      "summary": "南溪巷大宅院；清醒",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "醒来后烧水泡茶，翻了翻手机消息 南溪巷大宅院 清醒"
+    },
+    {
+      "id": "0335d71c107d412574",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "goal",
+      "source": "goal",
+      "title": "目标变化：四重奏谱台灯",
+      "summary": "不是一个人能决定的事。她在等合适的人。",
+      "evidence_event_ids": [
+        "21dbf2d3a790cb8f3ecd"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "目标变化：四重奏谱台灯 不是一个人能决定的事。她在等合适的人。 goal instrument"
+    },
+    {
+      "id": "03561ed25cba5b839b",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "陆伯 的日常片段",
+      "summary": "旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。 旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。",
+      "evidence_event_ids": [
+        "91c4969b44d65594cd51"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "陆伯 的日常片段 旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。 旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。 score book city daily npc goal"
+    },
+    {
+      "id": "09e7032edd599154bb",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "江尽老师 的日常片段",
+      "summary": "江尽老师今天在巷口小学排孩子合唱，旧谱架又坏了一个。 她问弗洛洛能不能下周来做一节很短的小提琴示范课，孩子们会很安静地听。",
+      "evidence_event_ids": [
+        "4548d5dbf0d9046fa9c4"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "江尽老师 的日常片段 江尽老师今天在巷口小学排孩子合唱，旧谱架又坏了一个。 她问弗洛洛能不能下周来做一节很短的小提琴示范课，孩子们会很安静地听。 school children work teaching daily npc village"
+    },
+    {
+      "id": "0c44c0c4fc7c39c409",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "罗叔 的日常片段",
+      "summary": "罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。 二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+      "evidence_event_ids": [
+        "cd37a018f1ffd65d0a6a"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "罗叔 的日常片段 罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。 二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。 city night daily npc studio"
+    },
+    {
+      "id": "0cb1dc8ea831993f58",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "瑶瑶 的状态变化",
+      "summary": "瑶瑶在商场兼职时听见剧院那边要换新海报。 她把消息发给弗洛洛，顺手问晚上要不要下楼吃夜市。",
+      "evidence_event_ids": [
+        "7752253e45114c9abafb"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "瑶瑶 的状态变化 瑶瑶在商场兼职时听见剧院那边要换新海报。 她把消息发给弗洛洛，顺手问晚上要不要下楼吃夜市。 npc relationship"
+    },
+    {
+      "id": "125fbc17030a7cdd28",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "谢老头 的日常片段",
+      "summary": "谢老头今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。 稻谷快了。",
+      "evidence_event_ids": [
+        "4fd828fdc6ab813d23ba"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "谢老头 的日常片段 谢老头今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。 稻谷快了。 field neighbor pond daily npc rest village"
+    },
+    {
+      "id": "1661a67f26443d21e9",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "陈理人 的日常片段",
+      "summary": "陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。 城东小音乐厅换了新的排练时间表，他在名单边上留了一个很浅的问号。",
+      "evidence_event_ids": [
+        "cfd648c82be46fcf2703"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "陈理人 的日常片段 陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。 城东小音乐厅换了新的排练时间表，他在名单边上留了一个很浅的问号。 city concert work network daily npc"
+    },
+    {
+      "id": "1c6cf65cc7c08b3080",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "凉 的日常片段",
+      "summary": "今天不知道晃到哪个区域去了。有人说在花田看见了她，有人说在牌坊大道。 凉今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "3b6664e05037fe6f3879"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "凉 的日常片段 今天不知道晃到哪个区域去了。有人说在花田看见了她，有人说在牌坊大道。 凉今天也在自己的生活里轻微移动了一步。 elephant roaming important auspicious daily free npc"
+    },
+    {
+      "id": "2529d101a6480ca48c",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "整宵安眠 的日常片段",
+      "summary": "神鬼二象性中——看昨晚睡得好不好。今天暂时还是神状态。 整宵安眠今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "6bfe1d29ef8285002864"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "整宵安眠 的日常片段 神鬼二象性中——看昨晚睡得好不好。今天暂时还是神状态。 整宵安眠今天也在自己的生活里轻微移动了一步。 horse racetrack important daily npc uma_musume racer"
+    },
+    {
+      "id": "29af3ae5b18f8194da",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "鱼 的日常片段",
+      "summary": "在博物馆储藏室的旧标本柜里安静地待着，通风口偶尔有风穿过。 鱼今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "01d4b547aa7310f2aba8"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "鱼 的日常片段 在博物馆储藏室的旧标本柜里安静地待着，通风口偶尔有风穿过。 鱼今天也在自己的生活里轻微移动了一步。 quiet museum important daily specimen npc fish"
+    },
+    {
+      "id": "2a8249ad7c5d1616e8",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "段宏 的日常片段",
+      "summary": "段宏在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。 把弓换了试试。",
+      "evidence_event_ids": [
+        "58a567bc827fcb442e33"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "段宏 的日常片段 段宏在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。 把弓换了试试。 instrument shop daily violin npc goal"
+    },
+    {
+      "id": "2fa5a076ea335898c4",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "event",
+      "source": "simulator",
+      "title": "deferred_opportunity",
+      "summary": "弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。",
+      "evidence_event_ids": [
+        "10ff890feecb1b3edf9e"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "deferred_opportunity 弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。 daily_event deferred_opportunity"
+    },
+    {
+      "id": "331d5c25a783d54ef3",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "activity",
+      "source": "world_tick",
+      "title": "南溪巷晒谷坪长桌饭",
+      "summary": "林姨说这周要在晒谷坪摆长桌，理由还没定，但邻居们已经开始问谁带鱼谁带汤。",
+      "evidence_event_ids": [
+        "477ac10908457e31c04c"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": true,
+        "owner": true,
+        "friend": true,
+        "group": true,
+        "private": false
+      },
+      "sensitivity": "public",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "南溪巷晒谷坪长桌饭 林姨说这周要在晒谷坪摆长桌，理由还没定，但邻居们已经开始问谁带鱼谁带汤。 rumor"
+    },
+    {
+      "id": "3ca0f01af34455e07c",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "羽墨 的日常片段",
+      "summary": "蹲在某个屋顶上，尾巴慢慢地甩着，看下面的世界。 羽墨今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "ca69737f6ac472e2493a"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "羽墨 的日常片段 蹲在某个屋顶上，尾巴慢慢地甩着，看下面的世界。 羽墨今天也在自己的生活里轻微移动了一步。 roaming cat important daily fighter npc observer"
+    },
+    {
+      "id": "42b41fd4cd468b5cce",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "孟岚 的日常片段",
+      "summary": "孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。 弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。",
+      "evidence_event_ids": [
+        "bfeb12fd78f8d5547c83"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "孟岚 的日常片段 孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。 弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。 study city concert patron network daily npc"
+    },
+    {
+      "id": "5f13344a19c890ef3c",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "林姨 的日常片段",
+      "summary": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "evidence_event_ids": [
+        "6874a483a7659cea9fa7"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "林姨 的日常片段 林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。 neighbor daily npc food village"
+    },
+    {
+      "id": "5fb981908ba84574d0",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：和孟岚谈一次短期大师课资助",
+      "summary": "只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。",
+      "evidence_event_ids": [
+        "d4dfa6a5a2df7fb69dff"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：和孟岚谈一次短期大师课资助 只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。 opportunity study"
+    },
+    {
+      "id": "698dede17c36af0bb0",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "小满和小雨 的日常片段",
+      "summary": "小满和小雨今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+      "evidence_event_ids": [
+        "5d7a50073d0ceac86846"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "小满和小雨 的日常片段 小满和小雨今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。 school children pond daily npc woods village"
+    },
+    {
+      "id": "6fe669d8396c6a8101",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "event",
+      "source": "work",
+      "title": "休息恢复",
+      "summary": "自然恢复",
+      "evidence_event_ids": [
+        "1ee4f4291d2f5b243860"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "休息恢复 自然恢复 rest fatigue"
+    },
+    {
+      "id": "7314ef1f7bd1ee9b51",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "马叔 的日常片段",
+      "summary": "马叔在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。 要不要搭车？今天去城里。",
+      "evidence_event_ids": [
+        "7d64baf53afa844d8541"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "马叔 的日常片段 马叔在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。 要不要搭车？今天去城里。 transport neighbor shop daily npc lottery village"
+    },
+    {
+      "id": "7f7ff05a3b8831d2bb",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "柳絮 的日常片段",
+      "summary": "在古镇上空一圈圈盘旋，偶尔落在某家屋顶上歪头看下面的人。 柳絮今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "30ecc9ce5e311cace71e"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "柳絮 的日常片段 在古镇上空一圈圈盘旋，偶尔落在某家屋顶上歪头看下面的人。 柳絮今天也在自己的生活里轻微移动了一步。 roaming bird pigeon mischief important daily npc sky"
+    },
+    {
+      "id": "8239637b27e7eb29cf",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "expense",
+      "summary": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+      "evidence_event_ids": [
+        "f45c74987fd3429c43cb"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "expense 演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。 daily_event expense"
+    },
+    {
+      "id": "8a0e78d75d6f2565f2",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "软软 的状态变化",
+      "summary": "软软在酒吧歇场时收到陈理人的消息。 陈理人问软软认不认识能临时替一场的小提琴手。软软说有，但不一定叫得动。",
+      "evidence_event_ids": [
+        "dadab1dbfbdae9079372"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "软软 的状态变化 软软在酒吧歇场时收到陈理人的消息。 陈理人问软软认不认识能临时替一场的小提琴手。软软说有，但不一定叫得动。 npc relationship"
+    },
+    {
+      "id": "8c768b1f3e997e2e7e",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "余医生 的日常片段",
+      "summary": "南溪社区诊所医生，见过弗洛洛疲劳到手冷的时候还说自己没事。 社区诊所今天不忙，余医生把常备药盒重新贴了标签。",
+      "evidence_event_ids": [
+        "328e8819103bc9e9a1f1"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "余医生 的日常片段 南溪社区诊所医生，见过弗洛洛疲劳到手冷的时候还说自己没事。 社区诊所今天不忙，余医生把常备药盒重新贴了标签。 neighbor clinic daily npc rest village"
+    },
+    {
+      "id": "97d1f120d17febfb3e",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：送修南溪巷旧钢琴",
+      "summary": "南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。",
+      "evidence_event_ids": [
+        "dd5453d4e4b2bf6f0877"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：送修南溪巷旧钢琴 南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。 opportunity instrument_repair"
+    },
+    {
+      "id": "9ccc7f475f73cf475f",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：去小田地和荷塘边透一口气",
+      "summary": "不用花什么钱，只是从工作、账本和城市噪声里退出来一会儿。",
+      "evidence_event_ids": [
+        "eda98ffcd28d7b865e57"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：去小田地和荷塘边透一口气 不用花什么钱，只是从工作、账本和城市噪声里退出来一会儿。 opportunity rest"
+    },
+    {
+      "id": "a18898a168457cb88c",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "郝师傅 的日常片段",
+      "summary": "郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "evidence_event_ids": [
+        "bf8dc5b97b7c88a0cea9"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "郝师傅 的日常片段 郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。 city mall comfort daily npc food"
+    },
+    {
+      "id": "a38560f45f1f232ae8",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "activity",
+      "source": "consequence",
+      "title": "余韵：boundary_pressure",
+      "summary": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+      "evidence_event_ids": [
+        "4cb8c10b90bd1af9dff7"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "余韵：boundary_pressure 好的机会和不清楚的边界同时出现，让她需要多留一点心。 consequence patron boundary"
+    },
+    {
+      "id": "a9aad7b7a02234fa63",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "event",
+      "source": "economy",
+      "title": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+      "summary": "金额 -210，分类 expense。",
+      "evidence_event_ids": [
+        "3c78d42c82c34cd4e835"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以表达钱带来的感受，不要主动报精确数字，除非对方明确问。",
+      "keywords": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。 金额 -210，分类 expense。 money expense"
+    },
+    {
+      "id": "a9cc21e14baedd1faf",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：巷口小学短小提琴示范课",
+      "summary": "时间短，收入不高，但会让南溪巷的孩子们记住一次真正的演奏。",
+      "evidence_event_ids": [
+        "3b7c4f18419f6acac594"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：巷口小学短小提琴示范课 时间短，收入不高，但会让南溪巷的孩子们记住一次真正的演奏。 opportunity teaching"
+    },
+    {
+      "id": "abc3a01822fcb1a5ac",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "林姨 的状态变化",
+      "summary": "林姨在巷口遇到谢老头，聊了几句天气和田里的事。 她顺便提了一句弗洛洛最近好像瘦了。谢老头说年轻人忙，正常。林姨说不正常，忙也要吃饭。",
+      "evidence_event_ids": [
+        "876710251d55e4556d6d"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "林姨 的状态变化 林姨在巷口遇到谢老头，聊了几句天气和田里的事。 她顺便提了一句弗洛洛最近好像瘦了。谢老头说年轻人忙，正常。林姨说不正常，忙也要吃饭。 npc relationship"
+    },
+    {
+      "id": "b0afeb914900883e26",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：和瑶瑶顺路吃点好的",
+      "summary": "小额舒适消费，不是必须，但会让日子更像自己的。",
+      "evidence_event_ids": [
+        "b9e0f6d96269a9aab637"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：和瑶瑶顺路吃点好的 小额舒适消费，不是必须，但会让日子更像自己的。 opportunity comfort_meal"
+    },
+    {
+      "id": "b4b9b04cd4990379cb",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "薯条上将 的日常片段",
+      "summary": "薯条上将在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+      "evidence_event_ids": [
+        "f911c67de3ba66d01f38"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "薯条上将 的日常片段 薯条上将在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。 flower market nature important shop daily npc"
+    },
+    {
+      "id": "b7d5f3bdc68715e7c2",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "大雪",
+      "summary": "今天是大雪，外面的安排会被天气压住。",
+      "evidence_event_ids": [
+        "30a1f599bbb8afe5"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": true
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "大雪 今天是大雪，外面的安排会被天气压住。 deferred"
+    },
+    {
+      "id": "bafc60040aacd49095",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "邱姐 的日常片段",
+      "summary": "邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。 复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。",
+      "evidence_event_ids": [
+        "9e86c62562bc18a3be65"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "邱姐 的日常片段 邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。 复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。 score city work shop daily npc"
+    },
+    {
+      "id": "c512ca92a52a36c50c",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "瑶瑶 的日常片段",
+      "summary": "瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "evidence_event_ids": [
+        "857d6c2d4cf4af912f40"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "瑶瑶 的日常片段 瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。 city mall night neighbor daily npc food"
+    },
+    {
+      "id": "d8cd4e1fe71f378e1d",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "goal",
+      "source": "goal",
+      "title": "目标变化：手工红木小提琴",
+      "summary": "它仍然很想要，但这份想要正在限制今天的消费。",
+      "evidence_event_ids": [
+        "f6f05d579bca64decf95"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "目标变化：手工红木小提琴 它仍然很想要，但这份想要正在限制今天的消费。 goal instrument"
+    },
+    {
+      "id": "db2ed6897075509065",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "软软 的日常片段",
+      "summary": "软软今晚在城里的灯光、人声和夜市味道里出现了一次。 二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+      "evidence_event_ids": [
+        "0bac3fe654aaaa19c6de"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "软软 的日常片段 软软今晚在城里的灯光、人声和夜市味道里出现了一次。 二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。 bar city night work daily music npc"
+    },
+    {
+      "id": "dcfdeab7b52e8f7004",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "泉 的日常片段",
+      "summary": "泉今天也在城里，傍晚问她要不要顺路吃点东西。 泉发来一张新的演出海报，没有催她，只说也许她会想看。",
+      "evidence_event_ids": [
+        "259e0b96251e82cc6b79"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "泉 的日常片段 泉今天也在城里，傍晚问她要不要顺路吃点东西。 泉发来一张新的演出海报，没有催她，只说也许她会想看。 friend city quan childhood_friend important daily music npc food"
+    },
+    {
+      "id": "e18daf94dafe092575",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "范师傅 的日常片段",
+      "summary": "常开南溪巷到澄桥城区那班车，知道弗洛洛有时宁愿走路也不想挤车。 公交从澄桥城区开回南溪巷时，车窗上晃过去一片商场灯和水田黑影。",
+      "evidence_event_ids": [
+        "17ae7532ccf0ebb4deae"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "范师傅 的日常片段 常开南溪巷到澄桥城区那班车，知道弗洛洛有时宁愿走路也不想挤车。 公交从澄桥城区开回南溪巷时，车窗上晃过去一片商场灯和水田黑影。 transport city daily npc village"
+    },
+    {
+      "id": "ecb74a7614d8b3b064",
+      "date": "2026-07-02",
+      "start_time": "09:13",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "南希 的日常片段",
+      "summary": "凉的初试越来越近，练习时开始在同一个小节反复停住。 南希今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "68ec392e40843fd5f0e2"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "南希 的日常片段 凉的初试越来越近，练习时开始在同一个小节反复停住。 南希今天也在自己的生活里轻微移动了一步。 school work neighbor piano daily student npc"
+    },
+    {
+      "id": "cc8bf280591aa8b05c",
+      "date": "2026-07-02",
+      "start_time": "09:43",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "江尽老师 的日常片段",
+      "summary": "今天身边人那边有点变化：江尽老师 的日常片段。",
+      "evidence_event_ids": [
+        "4548d5dbf0d9046fa9c4"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "江尽老师 的日常片段 今天身边人那边有点变化：江尽老师 的日常片段。 queued"
+    },
+    {
+      "id": "f3c2b2a6c3aa91ea06",
+      "date": "2026-07-02",
+      "start_time": "10:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "泉 的日常片段",
+      "summary": "今天身边人那边有点变化：泉 的日常片段。",
+      "evidence_event_ids": [
+        "259e0b96251e82cc6b79"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "泉 的日常片段 今天身边人那边有点变化：泉 的日常片段。 quota_blocked"
+    },
+    {
+      "id": "82957962a902b73fb6",
+      "date": "2026-07-02",
+      "start_time": "10:43",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "泉 的日常片段",
+      "summary": "今天身边人那边有点变化：泉 的日常片段。",
+      "evidence_event_ids": [
+        "259e0b96251e82cc6b79"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "泉 的日常片段 今天身边人那边有点变化：泉 的日常片段。 quota_blocked"
+    },
+    {
+      "id": "444dcd7f174d5c94bb",
+      "date": "2026-07-02",
+      "start_time": "11:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "泉 的日常片段",
+      "summary": "今天身边人那边有点变化：泉 的日常片段。",
+      "evidence_event_ids": [
+        "259e0b96251e82cc6b79"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "泉 的日常片段 今天身边人那边有点变化：泉 的日常片段。 quota_blocked"
+    },
+    {
+      "id": "afc9a18214969aab4a",
+      "date": "2026-07-02",
+      "start_time": "11:43",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "泉 的日常片段",
+      "summary": "今天身边人那边有点变化：泉 的日常片段。",
+      "evidence_event_ids": [
+        "259e0b96251e82cc6b79"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "泉 的日常片段 今天身边人那边有点变化：泉 的日常片段。 quota_blocked"
+    },
+    {
+      "id": "6dbcfb8b9425c4b937",
+      "date": "2026-07-02",
+      "start_time": "12:00",
+      "end_time": "12:50",
+      "kind": "activity",
+      "source": "daily_snapshot",
+      "title": "林姨端过来的时候碗底压了一片薄荷叶。汤还是热的。",
+      "summary": "南溪巷；生活感",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "林姨端过来的时候碗底压了一片薄荷叶。汤还是热的。 南溪巷 生活感"
+    },
+    {
+      "id": "fd32f7fcb7944f53b8",
+      "date": "2026-07-02",
+      "start_time": "12:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "泉 的日常片段",
+      "summary": "今天身边人那边有点变化：泉 的日常片段。",
+      "evidence_event_ids": [
+        "259e0b96251e82cc6b79"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "泉 的日常片段 今天身边人那边有点变化：泉 的日常片段。 quota_blocked"
+    },
+    {
+      "id": "3f004ac2efe56a9555",
+      "date": "2026-07-02",
+      "start_time": "12:43",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "泉 的日常片段",
+      "summary": "今天身边人那边有点变化：泉 的日常片段。",
+      "evidence_event_ids": [
+        "259e0b96251e82cc6b79"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "泉 的日常片段 今天身边人那边有点变化：泉 的日常片段。 queued"
+    },
+    {
+      "id": "55da700684d5ba7d13",
+      "date": "2026-07-02",
+      "start_time": "13:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "郝师傅 的日常片段",
+      "summary": "今天身边人那边有点变化：郝师傅 的日常片段。",
+      "evidence_event_ids": [
+        "bf8dc5b97b7c88a0cea9"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "郝师傅 的日常片段 今天身边人那边有点变化：郝师傅 的日常片段。 quota_blocked"
+    },
+    {
+      "id": "1dd7d7beeab9f6b331",
+      "date": "2026-07-02",
+      "start_time": "13:43",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "evidence_event_ids": [
+        "ffb53f07acdb67765c34"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "ambient 楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。 daily_event ambient"
+    },
+    {
+      "id": "40872dc42b069aadbe",
+      "date": "2026-07-02",
+      "start_time": "13:43",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "evidence_event_ids": [
+        "ffb53f07acdb67765c34"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "ambient 楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。 quota_blocked"
+    },
+    {
+      "id": "6af7724f89ffaf0e94",
+      "date": "2026-07-02",
+      "start_time": "13:43",
+      "end_time": "",
+      "kind": "event",
+      "source": "economy",
+      "title": "凉临时加了一节课，下课时把课费转了过来。",
+      "summary": "金额 +600，分类 income。",
+      "evidence_event_ids": [
+        "eec8db72cd9d1cae8776"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以表达钱带来的感受，不要主动报精确数字，除非对方明确问。",
+      "keywords": "凉临时加了一节课，下课时把课费转了过来。 金额 +600，分类 income。 money income"
+    },
+    {
+      "id": "8bb8ff203c5325129e",
+      "date": "2026-07-02",
+      "start_time": "13:43",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "income",
+      "summary": "凉临时加了一节课，下课时把课费转了过来。",
+      "evidence_event_ids": [
+        "169a01d41a9080f62ace"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "income 凉临时加了一节课，下课时把课费转了过来。 daily_event income"
+    },
+    {
+      "id": "51fa2363434d382afb",
+      "date": "2026-07-02",
+      "start_time": "14:00",
+      "end_time": "16:30",
+      "kind": "creative",
+      "source": "daily_snapshot",
+      "title": "送修南溪巷旧钢琴",
+      "summary": "南溪巷大宅院；微暖",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "送修南溪巷旧钢琴 南溪巷大宅院 微暖"
+    },
+    {
+      "id": "c5337140322035caa4",
+      "date": "2026-07-02",
+      "start_time": "14:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "evidence_event_ids": [
+        "ffb53f07acdb67765c34"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "ambient 楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。 quota_blocked"
+    },
+    {
+      "id": "1d427bb33c021060fb",
+      "date": "2026-07-02",
+      "start_time": "14:43",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "evidence_event_ids": [
+        "ffb53f07acdb67765c34"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "ambient 楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。 quota_blocked"
+    },
+    {
+      "id": "2d0b916f13c0fa8b9e",
+      "date": "2026-07-02",
+      "start_time": "15:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "evidence_event_ids": [
+        "ffb53f07acdb67765c34"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "ambient 楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。 quota_blocked"
+    },
+    {
+      "id": "3a44305d187b341ec1",
+      "date": "2026-07-02",
+      "start_time": "15:43",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "evidence_event_ids": [
+        "ffb53f07acdb67765c34"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "ambient 楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。 quota_blocked"
+    },
+    {
+      "id": "047da3b6602c3f7f76",
+      "date": "2026-07-02",
+      "start_time": "16:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "evidence_event_ids": [
+        "ffb53f07acdb67765c34"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "ambient 楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。 quota_blocked"
+    },
+    {
+      "id": "6b76f0ed1c61cb5af7",
+      "date": "2026-07-02",
+      "start_time": "16:43",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "evidence_event_ids": [
+        "ffb53f07acdb67765c34"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "ambient 楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。 quota_blocked"
+    },
+    {
+      "id": "b78c62977b35220b4b",
+      "date": "2026-07-02",
+      "start_time": "17:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "evidence_event_ids": [
+        "ffb53f07acdb67765c34"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "ambient 楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。 quota_blocked"
+    },
+    {
+      "id": "7c67864ca14bd3b2b7",
+      "date": "2026-07-02",
+      "start_time": "17:30",
+      "end_time": "18:10",
+      "kind": "activity",
+      "source": "daily_snapshot",
+      "title": "傍晚，雪从早上开始下，到下午已经积了半尺厚",
+      "summary": "南溪巷大宅院；平静",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "傍晚，雪从早上开始下，到下午已经积了半尺厚 南溪巷大宅院 平静"
+    },
+    {
+      "id": "e4819598a3f4d2b209",
+      "date": "2026-07-02",
+      "start_time": "17:43",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "evidence_event_ids": [
+        "ffb53f07acdb67765c34"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "ambient 楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。 quota_blocked"
+    },
+    {
+      "id": "1e8de9e4ba4d34bb3d",
+      "date": "2026-07-02",
+      "start_time": "17:58",
+      "end_time": "",
+      "kind": "event",
+      "source": "economy",
+      "title": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+      "summary": "金额 +1800，分类 income。",
+      "evidence_event_ids": [
+        "98e1c63ebce58ad5c6a5"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以表达钱带来的感受，不要主动报精确数字，除非对方明确问。",
+      "keywords": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。 金额 +1800，分类 income。 money income"
+    },
+    {
+      "id": "37e1a0ee718eec10a8",
+      "date": "2026-07-02",
+      "start_time": "17:58",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "social",
+      "summary": "睡前刷手机刷到一个乐队的现场视频又刷到一个讲怎么省钱的帖子又刷到一只狗。最后忘了为什么要打开手机。",
+      "evidence_event_ids": [
+        "94f8853f87306d8e8383"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "social 睡前刷手机刷到一个乐队的现场视频又刷到一个讲怎么省钱的帖子又刷到一只狗。最后忘了为什么要打开手机。 daily_event social"
+    },
+    {
+      "id": "47207d394038b2afae",
+      "date": "2026-07-02",
+      "start_time": "17:58",
+      "end_time": "",
+      "kind": "event",
+      "source": "economy",
+      "title": "送修南溪巷旧钢琴",
+      "summary": "金额 -3500，分类 instrument_repair。",
+      "evidence_event_ids": [
+        "e8472d5855195b48faf0"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": false,
+        "group": false,
+        "private": true
+      },
+      "sensitivity": "private",
+      "reply_hint": "可以表达钱带来的感受，不要主动报精确数字，除非对方明确问。",
+      "keywords": "送修南溪巷旧钢琴 金额 -3500，分类 instrument_repair。 money instrument_repair"
+    },
+    {
+      "id": "73131c9e58ad929bcd",
+      "date": "2026-07-02",
+      "start_time": "17:58",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "income",
+      "summary": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+      "evidence_event_ids": [
+        "d4a77133e21f644ff947"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": false,
+        "group": false,
+        "private": true
+      },
+      "sensitivity": "private",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "income 私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。 daily_event income"
+    },
+    {
+      "id": "9bb03176e20e79c83c",
+      "date": "2026-07-02",
+      "start_time": "17:58",
+      "end_time": "",
+      "kind": "event",
+      "source": "economy",
+      "title": "泉转了一笔钱过来，备注写'上次说好的演出分成'，其实没有分成这回事。",
+      "summary": "金额 +600，分类 income。",
+      "evidence_event_ids": [
+        "fc4d1bea1add0106ec24"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以表达钱带来的感受，不要主动报精确数字，除非对方明确问。",
+      "keywords": "泉转了一笔钱过来，备注写'上次说好的演出分成'，其实没有分成这回事。 金额 +600，分类 income。 money income"
+    },
+    {
+      "id": "eed0d76c9f9f24e79d",
+      "date": "2026-07-02",
+      "start_time": "17:58",
+      "end_time": "",
+      "kind": "event",
+      "source": "simulator",
+      "title": "accepted_opportunity",
+      "summary": "弗洛洛主动接受了「送修南溪巷旧钢琴」。这件事对关系或后续安排有压力，她决定先接住一次。",
+      "evidence_event_ids": [
+        "ecab18fbb3c92ee42406"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "accepted_opportunity 弗洛洛主动接受了「送修南溪巷旧钢琴」。这件事对关系或后续安排有压力，她决定先接住一次。 daily_event accepted_opportunity"
+    },
+    {
+      "id": "00b862bf7868c0ee8b",
+      "date": "2026-07-02",
+      "start_time": "18:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "送修南溪巷旧钢琴",
+      "summary": "她接下了「送修南溪巷旧钢琴」。",
+      "evidence_event_ids": [
+        "97f1eafee878fab0"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": true
+      },
+      "sensitivity": "normal",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "送修南溪巷旧钢琴 她接下了「送修南溪巷旧钢琴」。 quota_blocked"
+    },
+    {
+      "id": "d09def05d71d9e5c4d",
+      "date": "2026-07-02",
+      "start_time": "18:13",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "送修南溪巷旧钢琴",
+      "summary": "今天账本有点动静：送修南溪巷旧钢琴。",
+      "evidence_event_ids": [
+        "e8472d5855195b48faf0"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": false,
+        "group": false,
+        "private": true
+      },
+      "sensitivity": "private",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "送修南溪巷旧钢琴 今天账本有点动静：送修南溪巷旧钢琴。 quota_blocked"
+    },
+    {
+      "id": "198d3cf1dc96d1aced",
+      "date": "2026-07-02",
+      "start_time": "18:20",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "ambient",
+      "summary": "天气还好，她没有进地铁，沿着河边慢慢走回南溪巷方向。",
+      "evidence_event_ids": [
+        "d72ae8aa6ebf47da56f1"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "ambient 天气还好，她没有进地铁，沿着河边慢慢走回南溪巷方向。 daily_event ambient"
+    },
+    {
+      "id": "1b17ee6a719cefc508",
+      "date": "2026-07-02",
+      "start_time": "18:20",
+      "end_time": "",
+      "kind": "goal",
+      "source": "simulator",
+      "title": "goal_seed",
+      "summary": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。",
+      "evidence_event_ids": [
+        "dbb811ed30bcb9491d0a"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "goal_seed 旧书摊翻到一叠没人要的手写谱，她还是买了下来。 daily_event goal_seed"
+    },
+    {
+      "id": "5d84b1c8cdc493d13b",
+      "date": "2026-07-02",
+      "start_time": "18:20",
+      "end_time": "",
+      "kind": "event",
+      "source": "simulator",
+      "title": "deferred_opportunity",
+      "summary": "弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-05，她还可以再想一晚。",
+      "evidence_event_ids": [
+        "7ab96d3c1af663c4611f"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "deferred_opportunity 弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-05，她还可以再想一晚。 daily_event deferred_opportunity"
+    },
+    {
+      "id": "ee55759d1075a5b3ee",
+      "date": "2026-07-02",
+      "start_time": "18:20",
+      "end_time": "",
+      "kind": "event",
+      "source": "economy",
+      "title": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。",
+      "summary": "金额 -120，分类 art_material。",
+      "evidence_event_ids": [
+        "5d4a441489fd4f66877b"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以表达钱带来的感受，不要主动报精确数字，除非对方明确问。",
+      "keywords": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。 金额 -120，分类 art_material。 money art_material"
+    },
+    {
+      "id": "1ff82d853f33dd35e5",
+      "date": "2026-07-02",
+      "start_time": "18:21",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "ambient",
+      "summary": "手机相册推送了一张去年的照片。她看了一下日期原来已经过了一年了。",
+      "evidence_event_ids": [
+        "a14850bbccfedf575d89"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "ambient 手机相册推送了一张去年的照片。她看了一下日期原来已经过了一年了。 daily_event ambient"
+    },
+    {
+      "id": "2f9defa94033f0d344",
+      "date": "2026-07-02",
+      "start_time": "18:21",
+      "end_time": "",
+      "kind": "diary",
+      "source": "diary",
+      "title": "写下今天的日记",
+      "summary": "????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+      "evidence_event_ids": [
+        "7ef6fbe70bcd427996ed"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": false,
+        "group": false,
+        "private": true
+      },
+      "sensitivity": "private",
+      "reply_hint": "这是日记表达，不要把日记扩写成新的事实。",
+      "keywords": "写下今天的日记 ???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????? diary self_timeline"
+    },
+    {
+      "id": "db9cef5e48c21e91a6",
+      "date": "2026-07-02",
+      "start_time": "18:21",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "ambient",
+      "summary": "路过社区阅览室时里面很安静她站在门口看了一眼就走了进去翻了翻旧杂志。",
+      "evidence_event_ids": [
+        "9bdbb9955256234e7c26"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "ambient 路过社区阅览室时里面很安静她站在门口看了一眼就走了进去翻了翻旧杂志。 daily_event ambient"
+    },
+    {
+      "id": "632329c272a319588a",
+      "date": "2026-07-02",
+      "start_time": "18:30",
+      "end_time": "22:30",
+      "kind": "activity",
+      "source": "daily_snapshot",
+      "title": "下班太晚，懒得赶回南溪巷，就在二十三楼小寝室过夜，看楼下夜市和酒吧街亮到很晚",
+      "summary": "城里二十三楼小寝室；怀念",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "下班太晚，懒得赶回南溪巷，就在二十三楼小寝室过夜，看楼下夜市和酒吧街亮到很晚 城里二十三楼小寝室 怀念"
+    },
+    {
+      "id": "069c229c34230166cc",
+      "date": "2026-07-02",
+      "start_time": "18:43",
+      "end_time": "",
+      "kind": "interaction",
+      "source": "proactive_audit",
+      "title": "写下今天的日记",
+      "summary": "刚写完日记，里面有一小段我还想留在嘴边：????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+      "evidence_event_ids": [
+        "7ef6fbe70bcd427996ed"
+      ],
+      "confidence": 0.86,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": false,
+        "group": false,
+        "private": true
+      },
+      "sensitivity": "private",
+      "reply_hint": "如果被问为什么主动说起，可以引用候选来源和审核结果。",
+      "keywords": "写下今天的日记 刚写完日记，里面有一小段我还想留在嘴边：???????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????? quota_blocked"
+    },
+    {
+      "id": "971e20632c97ff5485",
+      "date": "2026-07-02",
+      "start_time": "18:47",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "expense",
+      "summary": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。",
+      "evidence_event_ids": [
+        "10baaf8ba5c47b82c6a2"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "expense 下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。 daily_event expense"
+    },
+    {
+      "id": "bbafa4de712ad1896d",
+      "date": "2026-07-02",
+      "start_time": "18:47",
+      "end_time": "",
+      "kind": "event",
+      "source": "economy",
+      "title": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。",
+      "summary": "金额 -68，分类 expense。",
+      "evidence_event_ids": [
+        "0ff622d1c46c72633e10"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以表达钱带来的感受，不要主动报精确数字，除非对方明确问。",
+      "keywords": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。 金额 -68，分类 expense。 money expense"
+    },
+    {
+      "id": "7324d1cf68140d2541",
+      "date": "2026-07-02",
+      "start_time": "18:50",
+      "end_time": "",
+      "kind": "diary",
+      "source": "diary",
+      "title": "写下今天的日记",
+      "summary": "雪走到傍晚才停。窗台上那盆彼岸花的叶子被雪压着，我没去扫。 今天做了个决定。那台旧钢琴——林姨说过好几次，说放在那里也是占地方，不如修一修。我不是舍不得修。我是怕修完发现有些东西回不来了。但下午还是打了电话，叫人来搬走。琴箱抬出门的时候，中音区有几个键响了一下，声音比我记忆里还要闷。 林姨中午端过来的汤碗压在杯垫上，我忘了洗。碗底那片薄荷叶已经干在瓷面上，抠了一下，没起来。 下午翻到一叠手写谱。陆伯把防雨布压得很低，他是从柜子底下抽出来的。纸页边角有点潮，铅笔划痕还在——有人",
+      "evidence_event_ids": [
+        "f6e95e13170f6786e767"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": false,
+        "group": false,
+        "private": true
+      },
+      "sensitivity": "private",
+      "reply_hint": "这是日记表达，不要把日记扩写成新的事实。",
+      "keywords": "写下今天的日记 雪走到傍晚才停。窗台上那盆彼岸花的叶子被雪压着，我没去扫。 今天做了个决定。那台旧钢琴——林姨说过好几次，说放在那里也是占地方，不如修一修。我不是舍不得修。我是怕修完发现有些东西回不来了。但下午还是打了电话，叫人来搬走。琴箱抬出门的时候，中音区有几个键响了一下，声音比我记忆里还要闷。 林姨中午端过来的汤碗压在杯垫上，我忘了洗。碗底那片薄荷叶已经干在瓷面上，抠了一下，没起来。 下午翻到一叠手写谱。陆伯把防雨布压得很低，他是从柜子底下抽出来的。纸页边角有点潮，铅笔划痕还在——有人 diary self_timeline"
+    }
+  ],
+  "2026-07-03": [
+    {
+      "id": "8749eda340f975488d",
+      "date": "2026-07-03",
+      "start_time": "00:00",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "生成每日生活快照",
+      "summary": "生成 2026-07-03 的生活快照，包含 4 个时间块。",
+      "evidence_event_ids": [
+        "63905951937cc800074e"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "生成每日生活快照 生成 2026-07-03 的生活快照，包含 4 个时间块。 snapshot daily"
+    },
+    {
+      "id": "055da435fba8b2047a",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：和郝师傅顺路吃点好的",
+      "summary": "小额舒适消费，不是必须，但会让日子更像自己的。",
+      "evidence_event_ids": [
+        "4b24fb246fd8f0db8c41"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：和郝师傅顺路吃点好的 小额舒适消费，不是必须，但会让日子更像自己的。 opportunity comfort_meal"
+    },
+    {
+      "id": "06a23e64277099ee38",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "南希 的日常片段",
+      "summary": "凉的初试越来越近，练习时开始在同一个小节反复停住。 南希今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "0396ecba35261896bcb1"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "南希 的日常片段 凉的初试越来越近，练习时开始在同一个小节反复停住。 南希今天也在自己的生活里轻微移动了一步。 piano neighbor daily student school npc work"
+    },
+    {
+      "id": "06e5d1c934f102c466",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "event",
+      "source": "simulator",
+      "title": "deferred_opportunity",
+      "summary": "弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-06，她还可以再想一晚。",
+      "evidence_event_ids": [
+        "51795df55351630f14ff"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "deferred_opportunity 弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-06，她还可以再想一晚。 daily_event deferred_opportunity"
+    },
+    {
+      "id": "14c6a374b307c0a4f8",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "范师傅 的日常片段",
+      "summary": "范师傅说晚班车今晚可能提前收，去城里最好别拖到太晚。 这不是大事，却会影响她今天是走路、省钱，还是直接打车回南溪巷。",
+      "evidence_event_ids": [
+        "0387fcf9bde0860334ec"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "范师傅 的日常片段 范师傅说晚班车今晚可能提前收，去城里最好别拖到太晚。 这不是大事，却会影响她今天是走路、省钱，还是直接打车回南溪巷。 transport daily village city npc"
+    },
+    {
+      "id": "1850e6174720944ee5",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "瑶瑶 的日常片段",
+      "summary": "瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "evidence_event_ids": [
+        "2bb885713f87fa82c3bb"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "瑶瑶 的日常片段 瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。 mall night neighbor food daily npc city"
+    },
+    {
+      "id": "2c7a349373ccfef940",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "event",
+      "source": "work",
+      "title": "休息恢复",
+      "summary": "自然恢复",
+      "evidence_event_ids": [
+        "a4dfdafb3df3b08d56f4"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "休息恢复 自然恢复 rest fatigue"
+    },
+    {
+      "id": "2cb808f7fef38bf336",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "陈理人 的日常片段",
+      "summary": "陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。 他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。",
+      "evidence_event_ids": [
+        "3b4595dbbaba3fe4a983"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "陈理人 的日常片段 陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。 他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。 daily network city npc concert work"
+    },
+    {
+      "id": "2dc446e4a2a9ed1aa7",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：和林姨顺路吃点好的",
+      "summary": "小额舒适消费，不是必须，但会让日子更像自己的。",
+      "evidence_event_ids": [
+        "555b07af42e10c1d3499"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：和林姨顺路吃点好的 小额舒适消费，不是必须，但会让日子更像自己的。 opportunity comfort_meal"
+    },
+    {
+      "id": "3ad27a3ae5f93f924c",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "马叔 的日常片段",
+      "summary": "马叔在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。 你上次的彩票没中。",
+      "evidence_event_ids": [
+        "8dc22cf48f1d1263765c"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "马叔 的日常片段 马叔在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。 你上次的彩票没中。 lottery shop neighbor transport daily village npc"
+    },
+    {
+      "id": "4374ca0c6102c5c1c3",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "谢老头 的日常片段",
+      "summary": "谢老头今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+      "evidence_event_ids": [
+        "6a6e4109d8c2dc0d51e3"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "谢老头 的日常片段 谢老头今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。 field neighbor daily village npc pond rest"
+    },
+    {
+      "id": "4c45f1444510af5818",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "薯条上将 的日常片段",
+      "summary": "薯条上将在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+      "evidence_event_ids": [
+        "d7b2519d32bee2d7e647"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "薯条上将 的日常片段 薯条上将在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。 shop daily market nature important npc flower"
+    },
+    {
+      "id": "4dbcf58407dc721261",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "邱姐 的日常片段",
+      "summary": "邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。 复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。",
+      "evidence_event_ids": [
+        "6a46200a7d51df69e213"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "邱姐 的日常片段 邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。 复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。 score shop daily city npc work"
+    },
+    {
+      "id": "55afb36dffb6ecb6fd",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "activity",
+      "source": "consequence",
+      "title": "余韵：boundary_pressure",
+      "summary": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+      "evidence_event_ids": [
+        "ef6d52ec0495b3c1101f"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "余韵：boundary_pressure 好的机会和不清楚的边界同时出现，让她需要多留一点心。 consequence patron boundary"
+    },
+    {
+      "id": "5972fe891ad0fad183",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "林姨 的日常片段",
+      "summary": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "evidence_event_ids": [
+        "7a6671bc0da9103573b6"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "林姨 的日常片段 林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。 neighbor food daily village npc"
+    },
+    {
+      "id": "5da7153e7fad5ab0ea",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "罗叔 的日常片段",
+      "summary": "罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。 二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+      "evidence_event_ids": [
+        "55688f557d2c5e2853a2"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "罗叔 的日常片段 罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。 二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。 studio night daily city npc"
+    },
+    {
+      "id": "6eb05299a4b1ed67e7",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "孟岚 的日常片段",
+      "summary": "孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。 弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。",
+      "evidence_event_ids": [
+        "ff487e38367bfcfca391"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "孟岚 的日常片段 孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。 弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。 daily network study npc concert city patron"
+    },
+    {
+      "id": "78bf08831d6b22ecd1",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：城东小音乐厅替班指挥",
+      "summary": "短期、专业、可拒绝。报酬不错，但会消耗一整个晚上的精神。",
+      "evidence_event_ids": [
+        "4699dbe3b5485d5c3b33"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：城东小音乐厅替班指挥 短期、专业、可拒绝。报酬不错，但会消耗一整个晚上的精神。 opportunity conducting"
+    },
+    {
+      "id": "7d87a27d00b15ffceb",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "凉 的日常片段",
+      "summary": "今天不知道晃到哪个区域去了。有人说在花田看见了她，有人说在牌坊大道。 凉今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "f10574e6285fc1610634"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "凉 的日常片段 今天不知道晃到哪个区域去了。有人说在花田看见了她，有人说在牌坊大道。 凉今天也在自己的生活里轻微移动了一步。 elephant daily roaming important free npc auspicious"
+    },
+    {
+      "id": "82d827bcafcb5a3b14",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "江尽老师 的状态变化",
+      "summary": "江尽老师在巷口小学碰见马叔来送快递。 马叔说城里商场在招周末小提琴手，问江尽老师有没有合适的人推荐。江尽老师想到了弗洛洛但没有立刻说。",
+      "evidence_event_ids": [
+        "fef8f8a0aa499ae1ad29"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "江尽老师 的状态变化 江尽老师在巷口小学碰见马叔来送快递。 马叔说城里商场在招周末小提琴手，问江尽老师有没有合适的人推荐。江尽老师想到了弗洛洛但没有立刻说。 npc relationship"
+    },
+    {
+      "id": "844877b97fed5d25d0",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "陈理人 的状态变化",
+      "summary": "陈理人和孟岚在剧院碰了个头。 孟岚问最近有没有看到好的年轻演奏者。陈理人想了想，提了弗洛洛的名字，但说她不一定会接。",
+      "evidence_event_ids": [
+        "295447b412d922313731"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "陈理人 的状态变化 陈理人和孟岚在剧院碰了个头。 孟岚问最近有没有看到好的年轻演奏者。陈理人想了想，提了弗洛洛的名字，但说她不一定会接。 npc relationship"
+    },
+    {
+      "id": "9034cfe4e77d04086c",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "余医生 的日常片段",
+      "summary": "南溪社区诊所医生，见过弗洛洛疲劳到手冷的时候还说自己没事。 社区诊所今天不忙，余医生把常备药盒重新贴了标签。",
+      "evidence_event_ids": [
+        "830ef9bff66fa4835452"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "余医生 的日常片段 南溪社区诊所医生，见过弗洛洛疲劳到手冷的时候还说自己没事。 社区诊所今天不忙，余医生把常备药盒重新贴了标签。 neighbor daily village npc clinic rest"
+    },
+    {
+      "id": "96c7ba54e564b91509",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "goal",
+      "source": "goal",
+      "title": "目标状态：四重奏谱台灯",
+      "summary": "watching -> considering。她不再只是看见《四重奏谱台灯》，而是开始认真比较价格、声音和自己还能不能承担。",
+      "evidence_event_ids": [
+        "2f6d223bc67363a00d24"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "目标状态：四重奏谱台灯 watching -> considering。她不再只是看见《四重奏谱台灯》，而是开始认真比较价格、声音和自己还能不能承担。 goal lifecycle considering"
+    },
+    {
+      "id": "9c0f14b8bd2d33391b",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "泉 的日常片段",
+      "summary": "泉今天也在城里，傍晚问她要不要顺路吃点东西。 他说得很轻，好像只是刚好路过，但其实把餐厅、雨停的时间和回南溪巷的车都看好了。",
+      "evidence_event_ids": [
+        "30726d0f0a49322abca1"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "泉 的日常片段 泉今天也在城里，傍晚问她要不要顺路吃点东西。 他说得很轻，好像只是刚好路过，但其实把餐厅、雨停的时间和回南溪巷的车都看好了。 quan music food daily childhood_friend important npc city friend"
+    },
+    {
+      "id": "a565c6fff8e33c36e9",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "郝师傅 的日常片段",
+      "summary": "郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "evidence_event_ids": [
+        "3abf7ae1419231acff67"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "郝师傅 的日常片段 郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。 mall food daily comfort npc city"
+    },
+    {
+      "id": "b4ade58159ffde7d35",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "整宵安眠 的日常片段",
+      "summary": "神鬼二象性中——看昨晚睡得好不好。今天暂时还是神状态。 整宵安眠今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "4a14f1fbe29db0700917"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "整宵安眠 的日常片段 神鬼二象性中——看昨晚睡得好不好。今天暂时还是神状态。 整宵安眠今天也在自己的生活里轻微移动了一步。 uma_musume racetrack daily horse important racer npc"
+    },
+    {
+      "id": "b996d6cab688765bef",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "activity",
+      "source": "consequence",
+      "title": "余韵：goal_lifecycle",
+      "summary": "她不再只是看见《四重奏谱台灯》，而是开始认真比较价格、声音和自己还能不能承担。",
+      "evidence_event_ids": [
+        "3ed54ba27e1f572a8e3a"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "余韵：goal_lifecycle 她不再只是看见《四重奏谱台灯》，而是开始认真比较价格、声音和自己还能不能承担。 consequence goal considering"
+    },
+    {
+      "id": "bd4b989b98c8c34965",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "鱼 的日常片段",
+      "summary": "在博物馆储藏室的旧标本柜里安静地待着，通风口偶尔有风穿过。 鱼今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "bcb27a0fb740dbc8f1b4"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "鱼 的日常片段 在博物馆储藏室的旧标本柜里安静地待着，通风口偶尔有风穿过。 鱼今天也在自己的生活里轻微移动了一步。 museum specimen daily quiet fish important npc"
+    },
+    {
+      "id": "be262cf84a625db6fb",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "柳絮 的日常片段",
+      "summary": "在古镇上空一圈圈盘旋，偶尔落在某家屋顶上歪头看下面的人。 柳絮今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "cdb7c1fdc9bbef531139"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "柳絮 的日常片段 在古镇上空一圈圈盘旋，偶尔落在某家屋顶上歪头看下面的人。 柳絮今天也在自己的生活里轻微移动了一步。 mischief sky daily bird pigeon roaming important npc"
+    },
+    {
+      "id": "bfa4f2b47014025a39",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "羽墨 的日常片段",
+      "summary": "蹲在某个屋顶上，尾巴慢慢地甩着，看下面的世界。 羽墨今天也在自己的生活里轻微移动了一步。",
+      "evidence_event_ids": [
+        "2bdc05354ade323cb7a3"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "羽墨 的日常片段 蹲在某个屋顶上，尾巴慢慢地甩着，看下面的世界。 羽墨今天也在自己的生活里轻微移动了一步。 observer cat daily roaming important npc fighter"
+    },
+    {
+      "id": "c4dc0f2e0f28b1f1b1",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：和泉吃一顿像样的晚饭",
+      "summary": "不是必须的安排，但会让今天从账本里稍微抬起头。",
+      "evidence_event_ids": [
+        "0ae17ee89cb82680f2db"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：和泉吃一顿像样的晚饭 不是必须的安排，但会让今天从账本里稍微抬起头。 opportunity comfort_meal"
+    },
+    {
+      "id": "cbcf100f7e119c737c",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "activity",
+      "source": "simulator",
+      "title": "ambient",
+      "summary": "二十三楼下的夜市和酒吧街一直到很晚都没安静，年轻人互相勾着肩从灯里走过。",
+      "evidence_event_ids": [
+        "4bd3a37ac1f12fbd0f28"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "ambient 二十三楼下的夜市和酒吧街一直到很晚都没安静，年轻人互相勾着肩从灯里走过。 daily_event ambient"
+    },
+    {
+      "id": "cc7e01950558955e4c",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "软软 的日常片段",
+      "summary": "软软今晚在城里的灯光、人声和夜市味道里出现了一次。 二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+      "evidence_event_ids": [
+        "ddf9b93d528c58c75e46"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "软软 的日常片段 软软今晚在城里的灯光、人声和夜市味道里出现了一次。 二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。 night music bar daily npc city work"
+    },
+    {
+      "id": "d32644609fcc6cfdfa",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "江尽老师 的日常片段",
+      "summary": "江尽老师今天又把后山小林说成一张秘密地图。 孩子们认真商量要不要去旧洞口探险，还给弗洛洛留了一个临时总指挥的位置。",
+      "evidence_event_ids": [
+        "ace102728c01ddb4072b"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "江尽老师 的日常片段 江尽老师今天又把后山小林说成一张秘密地图。 孩子们认真商量要不要去旧洞口探险，还给弗洛洛留了一个临时总指挥的位置。 teaching children daily school village npc work"
+    },
+    {
+      "id": "d3bd9787eb95b51fd9",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "瑶瑶 的状态变化",
+      "summary": "瑶瑶在商场兼职时听见剧院那边要换新海报。 她把消息发给弗洛洛，顺手问晚上要不要下楼吃夜市。",
+      "evidence_event_ids": [
+        "1f674718b176df76b6e8"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "瑶瑶 的状态变化 瑶瑶在商场兼职时听见剧院那边要换新海报。 她把消息发给弗洛洛，顺手问晚上要不要下楼吃夜市。 npc relationship"
+    },
+    {
+      "id": "e198562ca170010eef",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "小满和小雨 的日常片段",
+      "summary": "小满和小雨今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+      "evidence_event_ids": [
+        "d0eb3354b4d18fe85420"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "小满和小雨 的日常片段 小满和小雨今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。 woods children daily school village npc pond"
+    },
+    {
+      "id": "e1b707786365fe7e95",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "段宏 的日常片段",
+      "summary": "段宏在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+      "evidence_event_ids": [
+        "ffecc6149e8e4a03a23c"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "段宏 的日常片段 段宏在巷口听到一点城里的消息。 澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。 instrument violin shop daily npc goal"
+    },
+    {
+      "id": "e7c56008653214f483",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：去小田地和荷塘边透一口气",
+      "summary": "不用花什么钱，只是从工作、账本和城市噪声里退出来一会儿。",
+      "evidence_event_ids": [
+        "fe1f4292feb8af2cbeaf"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：去小田地和荷塘边透一口气 不用花什么钱，只是从工作、账本和城市噪声里退出来一会儿。 opportunity rest"
+    },
+    {
+      "id": "ec6a9e06b646157010",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "activity",
+      "source": "consequence",
+      "title": "余韵：friend_afterglow",
+      "summary": "有人把邀请说得像顺路，反而让她更容易答应。",
+      "evidence_event_ids": [
+        "8475746e4abb63529088"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "余韵：friend_afterglow 有人把邀请说得像顺路，反而让她更容易答应。 consequence friend food"
+    },
+    {
+      "id": "ed4a11dbd633b108ec",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "npc",
+      "source": "npc",
+      "title": "陆伯 的日常片段",
+      "summary": "旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。 旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。",
+      "evidence_event_ids": [
+        "f31896346d5289cfdd6d"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "陆伯 的日常片段 旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。 旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。 score daily goal city npc book"
+    },
+    {
+      "id": "fda6a1fe1a8ba7f955",
+      "date": "2026-07-03",
+      "start_time": "00:43",
+      "end_time": "",
+      "kind": "event",
+      "source": "opportunity",
+      "title": "出现机会：和孟岚谈一次短期大师课资助",
+      "summary": "只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。",
+      "evidence_event_ids": [
+        "8620c186e84a2b27893c"
+      ],
+      "confidence": 0.9,
+      "visibility": {
+        "public": false,
+        "owner": true,
+        "friend": true,
+        "group": false,
+        "private": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "可以作为事实依据简短引用，不要夸张。",
+      "keywords": "出现机会：和孟岚谈一次短期大师课资助 只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。 opportunity study"
+    },
+    {
+      "id": "9e3a8363bc827958b1",
+      "date": "2026-07-03",
+      "start_time": "08:20",
+      "end_time": "9:20",
+      "kind": "activity",
+      "source": "daily_snapshot",
+      "title": "醒来后烧水泡茶，翻了翻手机消息",
+      "summary": "南溪巷大宅院；清醒",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "醒来后烧水泡茶，翻了翻手机消息 南溪巷大宅院 清醒"
+    },
+    {
+      "id": "39c56ef297c9cbb40e",
+      "date": "2026-07-03",
+      "start_time": "12:00",
+      "end_time": "12:50",
+      "kind": "activity",
+      "source": "daily_snapshot",
+      "title": "最不会出错的一顿饭。吃完把碗洗了，站在水池边发了一会儿呆。",
+      "summary": "附近小店；生活感",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "最不会出错的一顿饭。吃完把碗洗了，站在水池边发了一会儿呆。 附近小店 生活感"
+    },
+    {
+      "id": "41ce9944f0be44771f",
+      "date": "2026-07-03",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "kind": "work",
+      "source": "daily_snapshot",
+      "title": "问了城南琴房今天是否还缺一节课，确认自己可以拒绝",
+      "summary": "城南琴房；专注",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "问了城南琴房今天是否还缺一节课，确认自己可以拒绝 城南琴房 专注"
+    },
+    {
+      "id": "2c8bc24cac5dbb4aaa",
+      "date": "2026-07-03",
+      "start_time": "18:30",
+      "end_time": "22:30",
+      "kind": "activity",
+      "source": "daily_snapshot",
+      "title": "下班太晚，懒得赶回南溪巷，就在二十三楼小寝室过夜，看楼下夜市和酒吧街亮到很晚",
+      "summary": "城里二十三楼小寝室；怀念",
+      "evidence_event_ids": [],
+      "confidence": 0.78,
+      "visibility": {
+        "owner": true,
+        "friend": true,
+        "group": false
+      },
+      "sensitivity": "normal",
+      "reply_hint": "这是每日快照推导出的活动，不要扩写成未记录的具体细节。",
+      "keywords": "下班太晚，懒得赶回南溪巷，就在二十三楼小寝室过夜，看楼下夜市和酒吧街亮到很晚 城里二十三楼小寝室 怀念"
+    }
+  ]
+}

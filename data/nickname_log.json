@@ -1,0 +1,535 @@
+{
+  "entries": [
+    {
+      "updated_at": "2026-07-03T00:43:37",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛✦下班太晚",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-02T20:24:07",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "[弗洛洛] 状态不明",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-02T19:03:36",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "低温の弗洛洛",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-02T18:50:59",
+      "ok": true,
+      "nickname": "青藍の弗洛洛",
+      "group_id": "562065857",
+      "user_id": "1549303966",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      },
+      "verify": {
+        "checked": true,
+        "verified": true,
+        "card": "青藍の弗洛洛",
+        "nickname": "Phrolova"
+      },
+      "message": "群名片已提交到 OneBot set_group_card"
+    },
+    {
+      "updated_at": "2026-07-02T09:13:46",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛✦支线任务中",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-01T22:44:39",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛✦轻拍可掉落一句话",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-01T19:53:58",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "水面の弗洛洛",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-01T17:46:40",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛(临时存档版)",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-01T17:01:54",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛✦领取今日沉默",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-01T15:03:04",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛(情绪补丁版)",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-01T14:45:52",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛✦正在被生活表扬",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-01T14:20:37",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "静寂の弗洛洛",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-01T09:32:44",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛(明天再说版)",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-01T08:56:50",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛(灵魂待机版)",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-07-01T08:20:03",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "雨夜の弗洛洛",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-30T17:06:52",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "残響の弗洛洛",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-30T11:13:47",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛✦被生活排班",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-30T10:44:20",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛·灵魂待机",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-30T10:06:17",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛 v2.0·已存档",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-30T09:53:15",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛(旧梦版)",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-30T09:36:51",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛 | 灵魂缓冲中",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-30T09:17:08",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛(被生活排班版)",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-30T09:00:08",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛✦购买一点勇气",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-30T08:29:33",
+      "ok": true,
+      "nickname": "窓辺の弗洛洛",
+      "group_id": "562065857",
+      "user_id": "1549303966",
+      "source": "manual",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      },
+      "verify": {
+        "checked": true,
+        "verified": true,
+        "card": "窓辺の弗洛洛",
+        "nickname": "Phrolova"
+      },
+      "message": "群名片已提交到 OneBot set_group_card"
+    },
+    {
+      "updated_at": "2026-06-30T08:29:18",
+      "ok": true,
+      "nickname": "弗洛洛 - 今日低功耗",
+      "group_id": "562065857",
+      "user_id": "1549303966",
+      "source": "manual",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      },
+      "verify": {
+        "checked": true,
+        "verified": true,
+        "card": "弗洛洛 - 今日低功耗",
+        "nickname": "Phrolova"
+      },
+      "message": "群名片已提交到 OneBot set_group_card"
+    },
+    {
+      "updated_at": "2026-06-30T08:26:13",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛✦假装稳定",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-29T21:55:43",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-29T21:39:35",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-29T19:52:32",
+      "ok": true,
+      "nickname": "弗洛洛-即将复活版",
+      "group_id": "876922885",
+      "user_id": "1549303966",
+      "source": "manual",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      },
+      "verify": {
+        "checked": true,
+        "verified": true,
+        "card": "弗洛洛-即将复活版",
+        "nickname": "Phrolova"
+      },
+      "message": "群名片已提交到 OneBot set_group_card"
+    },
+    {
+      "updated_at": "2026-06-29T19:51:35",
+      "ok": true,
+      "nickname": "弗洛洛可爱捏",
+      "group_id": "562065857",
+      "user_id": "1549303966",
+      "source": "manual",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      },
+      "verify": {
+        "checked": true,
+        "verified": true,
+        "card": "弗洛洛可爱捏",
+        "nickname": "Phrolova"
+      },
+      "message": "群名片已提交到 OneBot set_group_card"
+    },
+    {
+      "updated_at": "2026-06-29T19:51:20",
+      "ok": true,
+      "nickname": "弗洛洛",
+      "group_id": "562065857",
+      "user_id": "1549303966",
+      "source": "manual",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      },
+      "verify": {
+        "checked": true,
+        "verified": true,
+        "card": "弗洛洛",
+        "nickname": "Phrolova"
+      },
+      "message": "群名片已提交到 OneBot set_group_card"
+    },
+    {
+      "updated_at": "2026-06-29T19:45:29",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    },
+    {
+      "updated_at": "2026-06-29T19:39:44",
+      "ok": false,
+      "error": "set_group_card_failed",
+      "message": "ApiNotAvailable",
+      "nickname": "弗洛洛",
+      "group_id": "562065857",
+      "source": "auto",
+      "platform": {
+        "id": "Phrolova",
+        "name": "aiocqhttp",
+        "class": "AiocqhttpAdapter",
+        "aiocqhttp": true
+      }
+    }
+  ]
+}

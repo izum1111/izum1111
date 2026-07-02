@@ -1,0 +1,380 @@
+[
+  {
+    "id": "ef5367a81202bd0c",
+    "title": "送修南溪巷旧钢琴",
+    "kind": "instrument_repair",
+    "starts_at": "2026-07-01",
+    "expires_at": "2026-07-06",
+    "cost": 3500.0,
+    "income": 0.0,
+    "fatigue": 0.08,
+    "desire": 0.6275,
+    "pressure": 0.555,
+    "source": "planner_asset_maintenance",
+    "status": "active",
+    "description": "南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。",
+    "metadata": {
+      "asset_id": "asset_old_piano",
+      "repair_condition_delta": 0.18
+    }
+  },
+  {
+    "id": "6f25f9ec3a2c524f",
+    "title": "和泉吃一顿像样的晚饭",
+    "kind": "comfort_meal",
+    "starts_at": "2026-07-01",
+    "expires_at": "2026-07-03",
+    "cost": 150.0,
+    "income": 0.0,
+    "fatigue": -0.02,
+    "desire": 0.64,
+    "pressure": 0.08,
+    "source": "npc:npc_quan",
+    "status": "active",
+    "description": "不是必须的安排，但会让今天从账本里稍微抬起头。",
+    "metadata": {
+      "source_actor": "npc:npc_quan"
+    }
+  },
+  {
+    "id": "1912f4a3570c06f8",
+    "title": "城东小音乐厅替班指挥",
+    "kind": "conducting",
+    "starts_at": "2026-07-01",
+    "expires_at": "2026-07-04",
+    "cost": 0.0,
+    "income": 3600.0,
+    "fatigue": 0.32,
+    "desire": 0.42,
+    "pressure": 0.36,
+    "source": "npc:npc_music_hall_chen",
+    "status": "active",
+    "description": "短期、专业、可拒绝。报酬不错，但会消耗一整个晚上的精神。",
+    "metadata": {
+      "source_actor": "npc:npc_music_hall_chen"
+    }
+  },
+  {
+    "id": "409d5999d6271c3d",
+    "title": "和瑶瑶顺路吃点好的",
+    "kind": "comfort_meal",
+    "starts_at": "2026-07-01",
+    "expires_at": "2026-07-03",
+    "cost": 90.0,
+    "income": 0.0,
+    "fatigue": -0.02,
+    "desire": 0.46,
+    "pressure": 0.08,
+    "source": "npc:npc_cousin_yaoyao",
+    "status": "active",
+    "description": "小额舒适消费，不是必须，但会让日子更像自己的。",
+    "metadata": {
+      "source_actor": "npc:npc_cousin_yaoyao"
+    }
+  },
+  {
+    "id": "bc41c03812590bb8",
+    "title": "和孟岚谈一次短期大师课资助",
+    "kind": "study",
+    "starts_at": "2026-07-01",
+    "expires_at": "2026-07-08",
+    "cost": 0.0,
+    "income": 0.0,
+    "fatigue": 0.16,
+    "desire": 0.54,
+    "pressure": 0.46,
+    "source": "npc:npc_patron_meng",
+    "status": "active",
+    "description": "只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。",
+    "metadata": {
+      "source_actor": "npc:npc_patron_meng"
+    }
+  },
+  {
+    "id": "617cc8ed8f269bff",
+    "title": "帮邱姐校对几页手写谱",
+    "kind": "score",
+    "starts_at": "2026-07-01",
+    "expires_at": "2026-07-03",
+    "cost": 0.0,
+    "income": 950.0,
+    "fatigue": 0.15,
+    "desire": 0.32,
+    "pressure": 0.24,
+    "source": "npc:npc_copyshop_qiu",
+    "status": "active",
+    "description": "短页总谱校对，只做几页，不会演变成长时间工作。",
+    "metadata": {
+      "source_actor": "npc:npc_copyshop_qiu"
+    }
+  },
+  {
+    "id": "0bcaf3f322a79e6c",
+    "title": "南溪巷晚饭邀约",
+    "kind": "social",
+    "starts_at": "2026-07-01",
+    "expires_at": "2026-07-03",
+    "cost": 80.0,
+    "income": 0.0,
+    "fatigue": 0.05,
+    "desire": 0.7,
+    "pressure": 0.15,
+    "source": "user_interaction_trigger",
+    "status": "active",
+    "description": "熟人顺口问她要不要一起吃点东西，不是正式社交。",
+    "metadata": {
+      "trigger_text": "吃饭 出去"
+    }
+  },
+  {
+    "id": "fd15195b07cf24ad",
+    "title": "送修南溪巷旧钢琴",
+    "kind": "instrument_repair",
+    "starts_at": "2026-07-02",
+    "expires_at": "2026-07-07",
+    "cost": 3500.0,
+    "income": 0.0,
+    "fatigue": 0.08,
+    "desire": 0.6275,
+    "pressure": 0.555,
+    "source": "planner_asset_maintenance",
+    "status": "active",
+    "description": "南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。",
+    "metadata": {
+      "asset_id": "asset_old_piano",
+      "repair_condition_delta": 0.18
+    }
+  },
+  {
+    "id": "b5959d4a5572ddfa",
+    "title": "去小田地和荷塘边透一口气",
+    "kind": "rest",
+    "starts_at": "2026-07-02",
+    "expires_at": "2026-07-04",
+    "cost": 0.0,
+    "income": 0.0,
+    "fatigue": -0.1,
+    "desire": 0.62,
+    "pressure": 0.04,
+    "source": "npc:npc_twins_xiaoman_xiaoyu",
+    "status": "active",
+    "description": "不用花什么钱，只是从工作、账本和城市噪声里退出来一会儿。",
+    "metadata": {
+      "source_actor": "npc:npc_twins_xiaoman_xiaoyu"
+    }
+  },
+  {
+    "id": "df247be84dafe5cf",
+    "title": "巷口小学短小提琴示范课",
+    "kind": "teaching",
+    "starts_at": "2026-07-02",
+    "expires_at": "2026-07-06",
+    "cost": 0.0,
+    "income": 450.0,
+    "fatigue": 0.1,
+    "desire": 0.4,
+    "pressure": 0.18,
+    "source": "npc:npc_teacher_he",
+    "status": "active",
+    "description": "时间短，收入不高，但会让南溪巷的孩子们记住一次真正的演奏。",
+    "metadata": {
+      "source_actor": "npc:npc_teacher_he"
+    }
+  },
+  {
+    "id": "5b86ebc4edc44f17",
+    "title": "和瑶瑶顺路吃点好的",
+    "kind": "comfort_meal",
+    "starts_at": "2026-07-02",
+    "expires_at": "2026-07-04",
+    "cost": 90.0,
+    "income": 0.0,
+    "fatigue": -0.02,
+    "desire": 0.46,
+    "pressure": 0.08,
+    "source": "npc:npc_cousin_yaoyao",
+    "status": "active",
+    "description": "小额舒适消费，不是必须，但会让日子更像自己的。",
+    "metadata": {
+      "source_actor": "npc:npc_cousin_yaoyao"
+    }
+  },
+  {
+    "id": "4d8e5d836de10cd2",
+    "title": "和孟岚谈一次短期大师课资助",
+    "kind": "study",
+    "starts_at": "2026-07-02",
+    "expires_at": "2026-07-09",
+    "cost": 0.0,
+    "income": 0.0,
+    "fatigue": 0.16,
+    "desire": 0.54,
+    "pressure": 0.46,
+    "source": "npc:npc_patron_meng",
+    "status": "active",
+    "description": "只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。",
+    "metadata": {
+      "source_actor": "npc:npc_patron_meng"
+    }
+  },
+  {
+    "id": "93e504e06ce80a0b",
+    "title": "去旧琴坊看一眼",
+    "kind": "instrument",
+    "starts_at": "2026-07-02",
+    "expires_at": "2026-07-04",
+    "cost": 0.0,
+    "income": 0.0,
+    "fatigue": 0.08,
+    "desire": 0.7,
+    "pressure": 0.15,
+    "source": "user_interaction_trigger",
+    "status": "active",
+    "description": "不一定买，只是去听听那把琴的声音。",
+    "metadata": {
+      "trigger_text": "旧琴 琴坊 买琴"
+    }
+  },
+  {
+    "id": "1698c161cb61db5f",
+    "title": "和泉吃一顿像样的晚饭",
+    "kind": "comfort_meal",
+    "starts_at": "2026-07-03",
+    "expires_at": "2026-07-05",
+    "cost": 150.0,
+    "income": 0.0,
+    "fatigue": -0.02,
+    "desire": 0.64,
+    "pressure": 0.08,
+    "source": "npc:npc_quan",
+    "status": "active",
+    "description": "不是必须的安排，但会让今天从账本里稍微抬起头。",
+    "metadata": {
+      "source_actor": "npc:npc_quan"
+    }
+  },
+  {
+    "id": "142cec04d0d6d84e",
+    "title": "城东小音乐厅替班指挥",
+    "kind": "conducting",
+    "starts_at": "2026-07-03",
+    "expires_at": "2026-07-06",
+    "cost": 0.0,
+    "income": 3600.0,
+    "fatigue": 0.32,
+    "desire": 0.42,
+    "pressure": 0.36,
+    "source": "npc:npc_music_hall_chen",
+    "status": "active",
+    "description": "短期、专业、可拒绝。报酬不错，但会消耗一整个晚上的精神。",
+    "metadata": {
+      "source_actor": "npc:npc_music_hall_chen"
+    }
+  },
+  {
+    "id": "c281c4608307db00",
+    "title": "和林姨顺路吃点好的",
+    "kind": "comfort_meal",
+    "starts_at": "2026-07-03",
+    "expires_at": "2026-07-05",
+    "cost": 90.0,
+    "income": 0.0,
+    "fatigue": -0.02,
+    "desire": 0.46,
+    "pressure": 0.08,
+    "source": "npc:npc_aunt_lin",
+    "status": "active",
+    "description": "小额舒适消费，不是必须，但会让日子更像自己的。",
+    "metadata": {
+      "source_actor": "npc:npc_aunt_lin"
+    }
+  },
+  {
+    "id": "e04e457f9300a25a",
+    "title": "去小田地和荷塘边透一口气",
+    "kind": "rest",
+    "starts_at": "2026-07-03",
+    "expires_at": "2026-07-05",
+    "cost": 0.0,
+    "income": 0.0,
+    "fatigue": -0.1,
+    "desire": 0.62,
+    "pressure": 0.04,
+    "source": "npc:npc_grandpa_zhao",
+    "status": "active",
+    "description": "不用花什么钱，只是从工作、账本和城市噪声里退出来一会儿。",
+    "metadata": {
+      "source_actor": "npc:npc_grandpa_zhao"
+    }
+  },
+  {
+    "id": "b9a23b946d8317aa",
+    "title": "和郝师傅顺路吃点好的",
+    "kind": "comfort_meal",
+    "starts_at": "2026-07-03",
+    "expires_at": "2026-07-05",
+    "cost": 90.0,
+    "income": 0.0,
+    "fatigue": -0.02,
+    "desire": 0.46,
+    "pressure": 0.08,
+    "source": "npc:npc_chef_hao",
+    "status": "active",
+    "description": "小额舒适消费，不是必须，但会让日子更像自己的。",
+    "metadata": {
+      "source_actor": "npc:npc_chef_hao"
+    }
+  },
+  {
+    "id": "9b719092187abb76",
+    "title": "和孟岚谈一次短期大师课资助",
+    "kind": "study",
+    "starts_at": "2026-07-03",
+    "expires_at": "2026-07-10",
+    "cost": 0.0,
+    "income": 0.0,
+    "fatigue": 0.16,
+    "desire": 0.54,
+    "pressure": 0.46,
+    "source": "npc:npc_patron_meng",
+    "status": "active",
+    "description": "只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。",
+    "metadata": {
+      "source_actor": "npc:npc_patron_meng"
+    }
+  },
+  {
+    "id": "92810de8c7d506c3",
+    "title": "去旧琴坊看一眼",
+    "kind": "instrument",
+    "starts_at": "2026-07-03",
+    "expires_at": "2026-07-05",
+    "cost": 0.0,
+    "income": 0.0,
+    "fatigue": 0.08,
+    "desire": 0.7,
+    "pressure": 0.15,
+    "source": "user_interaction_trigger",
+    "status": "active",
+    "description": "不一定买，只是去听听那把琴的声音。",
+    "metadata": {
+      "trigger_text": "旧琴 琴坊 买琴"
+    }
+  },
+  {
+    "id": "c68e7174c4d6be5a",
+    "title": "退休中心音乐欣赏课",
+    "kind": "teaching",
+    "starts_at": "2026-07-03",
+    "expires_at": "2026-07-03",
+    "cost": 0.0,
+    "income": 620.0,
+    "fatigue": 0.06,
+    "desire": 0.518,
+    "pressure": 0.159,
+    "source": "work_manager",
+    "status": "active",
+    "description": "在退休中心讲一节课，放一些录音，讲讲作曲家的故事，最后拉了首短的。老人们鼓掌很认真。",
+    "metadata": {}
+  }
+]

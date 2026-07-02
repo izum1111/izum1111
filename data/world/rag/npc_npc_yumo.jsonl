@@ -1,0 +1,1 @@
+{"id": "2fc4426fd2ebe5a4", "date": "2026-07-03", "kind": "npc_daily_story", "title": "羽墨 的日常变化", "text": "蹲在某个屋顶上，尾巴慢慢地甩着，看下面的世界。 羽墨今天也在自己的生活里轻微移动了一步。", "tags": ["observer", "cat", "daily", "roaming", "important", "npc", "fighter"], "refs": {"npc_id": "npc_yumo"}, "importance": 0.32, "scope": "npc:npc_yumo"}

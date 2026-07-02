@@ -1,0 +1,1 @@
+{"id": "e1d71255247ac2fb", "date": "2026-07-03", "kind": "npc_daily_story", "title": "柳絮 的日常变化", "text": "在古镇上空一圈圈盘旋，偶尔落在某家屋顶上歪头看下面的人。 柳絮今天也在自己的生活里轻微移动了一步。", "tags": ["mischief", "sky", "daily", "bird", "pigeon", "roaming", "important", "npc"], "refs": {"npc_id": "npc_pigeon_liuxu"}, "importance": 0.32, "scope": "npc:npc_pigeon_liuxu"}

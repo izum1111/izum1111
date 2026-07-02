@@ -1,0 +1,125 @@
+[
+  {
+    "id": "asset_main_violin",
+    "name": "常用小提琴",
+    "kind": "instrument",
+    "condition": 0.78,
+    "emotional_value": 0.94,
+    "repair_cost_estimate": 6000,
+    "status": "normal",
+    "story_ref": "asset_main_violin_memory",
+    "metadata": {
+      "acquired_date": "2019-09",
+      "acquired_from": "老师推荐的一把旧琴，价格不算贵但音色干净，适合室内乐",
+      "story_note": "跟了好几年，背板有一道细小的划痕，是某次演出后台被人挤了一下留下的。她没修也不想修。",
+      "associated_npc": "npc_luthier_shen",
+      "maintenance_log": [
+        {
+          "date": "2026-05",
+          "action": "换弦",
+          "cost": 320,
+          "shop": "真骨鱼旧琴坊"
+        }
+      ]
+    }
+  },
+  {
+    "id": "asset_baton",
+    "name": "旧指挥棒",
+    "kind": "tool",
+    "condition": 0.86,
+    "emotional_value": 0.82,
+    "repair_cost_estimate": 300,
+    "status": "normal",
+    "story_ref": "",
+    "metadata": {
+      "acquired_date": "2023-03",
+      "acquired_from": "第一次指挥课后在琴行顺手买的，白桦木，不贵但握着顺手",
+      "story_note": "第一次正式上台指挥时用的就是它。会后有人夸她手势清楚，她只说棒子好用。",
+      "associated_npc": "",
+      "maintenance_log": []
+    }
+  },
+  {
+    "id": "asset_performance_clothes",
+    "name": "黑色演出服",
+    "kind": "clothing",
+    "condition": 0.72,
+    "emotional_value": 0.46,
+    "repair_cost_estimate": 900,
+    "status": "worn",
+    "story_ref": "",
+    "metadata": {
+      "acquired_date": "2022-10",
+      "acquired_from": "城东商场试了三四件，最后选了最简单的那条",
+      "story_note": "袖口内侧有一小块缝补，是她自己用同色线修的。远看看不出，但她知道。",
+      "associated_npc": "",
+      "maintenance_log": [
+        {
+          "date": "2025-12",
+          "action": "缝补袖口",
+          "cost": 0,
+          "note": "自己动手补的"
+        }
+      ]
+    }
+  },
+  {
+    "id": "asset_plants",
+    "name": "窗台植物和彼岸花",
+    "kind": "living",
+    "condition": 0.85,
+    "emotional_value": 0.72,
+    "repair_cost_estimate": 50,
+    "status": "normal",
+    "story_ref": "asset_plants_memory",
+    "metadata": {
+      "acquired_date": "2024-04",
+      "acquired_from": "路过花市顺手买的，彼岸花是秋天单独带回来的",
+      "story_note": "窗台上几盆植物，有一盆彼岸花。别人问为什么喜欢，她只说好看。秋天开花时她会多看几眼，但不拍照不发朋友圈。",
+      "associated_npc": "",
+      "maintenance_log": [
+        {
+          "date": "2026-06",
+          "action": "浇水换土",
+          "cost": 0,
+          "note": "彼岸花过了花期，叶子还在"
+        }
+      ]
+    }
+  },
+  {
+    "id": "asset_old_piano",
+    "name": "南溪巷旧钢琴",
+    "kind": "instrument",
+    "condition": 0.98,
+    "emotional_value": 0.88,
+    "repair_cost_estimate": 3500.0,
+    "status": "normal",
+    "story_ref": "asset_old_piano_memory",
+    "metadata": {
+      "acquired_date": "2018-12",
+      "acquired_from": "搬家时房东留下的旧琴，音不太准但还能弹",
+      "story_note": "中音区有一个键弹起来有细微的沙声。她知道很久了，没有找人调——留着就留着吧，像生活里的一点杂音。",
+      "associated_npc": "",
+      "maintenance_log": []
+    }
+  },
+  {
+    "id": "asset_scores_collection",
+    "name": "总谱和乐谱收藏",
+    "kind": "collection",
+    "condition": 0.9,
+    "emotional_value": 0.79,
+    "repair_cost_estimate": 200,
+    "status": "normal",
+    "story_ref": "",
+    "metadata": {
+      "acquired_date": "ongoing",
+      "acquired_from": "陆伯的旧书摊、排练发的谱子、朋友送的",
+      "story_note": "不算多，但每份都翻过。有几份带手写批注的旧总谱是陆伯特意留给她的。",
+      "associated_npc": "npc_bookstall_old_lu",
+      "maintenance_log": []
+    }
+  }
+]

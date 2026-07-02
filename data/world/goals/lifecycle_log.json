@@ -1,0 +1,41 @@
+[
+  {
+    "id": "a82ebf54e8f6c2f1",
+    "date": "2026-06-21",
+    "goal_id": "goal_hongmu_violin",
+    "name": "手工红木小提琴",
+    "from": "watching",
+    "to": "considering",
+    "note": "她不再只是看见《手工红木小提琴》，而是开始认真比较价格、声音和自己还能不能承担。",
+    "price": 100000.0,
+    "purchase_amount": 0.0,
+    "restraint_level": 0.275,
+    "importance": 0.54725
+  },
+  {
+    "id": "0984d9cb3964989d",
+    "date": "2026-07-01",
+    "goal_id": "goal_hongmu_violin",
+    "name": "手工红木小提琴",
+    "from": "considering",
+    "to": "saving",
+    "note": "《手工红木小提琴》进入存钱和限制消费状态。她会少一点随手花钱，把欲望压进预算里。",
+    "price": 100000.0,
+    "purchase_amount": 0.0,
+    "restraint_level": 0.278,
+    "importance": 0.5483
+  },
+  {
+    "id": "322de7e0c9a517b6",
+    "date": "2026-07-03",
+    "goal_id": "goal_quartet_music_stand",
+    "name": "四重奏谱台灯",
+    "from": "watching",
+    "to": "considering",
+    "note": "她不再只是看见《四重奏谱台灯》，而是开始认真比较价格、声音和自己还能不能承担。",
+    "price": 2800.0,
+    "purchase_amount": 0.0,
+    "restraint_level": 0.033,
+    "importance": 0.45
+  }
+]

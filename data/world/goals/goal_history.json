@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1e9380dbb49e139a",
+    "date": "2026-06-21",
+    "action": "lifecycle:considering",
+    "goal_id": "goal_hongmu_violin",
+    "name": "手工红木小提琴",
+    "note": "她不再只是看见《手工红木小提琴》，而是开始认真比较价格、声音和自己还能不能承担。"
+  },
+  {
+    "id": "3aa9062b42b6843a",
+    "date": "2026-07-01",
+    "action": "lifecycle:saving",
+    "goal_id": "goal_hongmu_violin",
+    "name": "手工红木小提琴",
+    "note": "《手工红木小提琴》进入存钱和限制消费状态。她会少一点随手花钱，把欲望压进预算里。"
+  },
+  {
+    "id": "7d2384dd675a1d51",
+    "date": "2026-07-02",
+    "action": "add",
+    "goal_id": "goal_quartet_music_stand",
+    "name": "四重奏谱台灯",
+    "note": "不是一个人能决定的事。她在等合适的人。"
+  },
+  {
+    "id": "32e63a3867c26995",
+    "date": "2026-07-02",
+    "action": "review",
+    "goal_id": "goal_hongmu_violin",
+    "name": "手工红木小提琴",
+    "note": "它仍然很想要，但这份想要正在限制今天的消费。"
+  },
+  {
+    "id": "2b59c352968aea8a",
+    "date": "2026-07-03",
+    "action": "lifecycle:considering",
+    "goal_id": "goal_quartet_music_stand",
+    "name": "四重奏谱台灯",
+    "note": "她不再只是看见《四重奏谱台灯》，而是开始认真比较价格、声音和自己还能不能承担。"
+  }
+]

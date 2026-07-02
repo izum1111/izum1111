@@ -1,0 +1,130 @@
+{
+  "running": true,
+  "interval_minutes": 30,
+  "quota_date": "2026-07-03",
+  "llm_calls_today": 0,
+  "last_tick_at": "2026-07-03T01:13:44",
+  "seen_notification_ids": [
+    "bcd5a7b403c3ff0f",
+    "30a1f599bbb8afe5",
+    "7e9150446794ae9c",
+    "97f1eafee878fab0",
+    "bb163af24cc66dff",
+    "07339e1526821577",
+    "8533651fd69efa7f"
+  ],
+  "pending_notifications": [
+    {
+      "id": "07339e1526821577",
+      "date": "2026-07-01",
+      "type": "extreme_weather",
+      "title": "雷暴",
+      "message": "今天是雷暴，外面的安排会被天气压住。",
+      "refs": {},
+      "severity": "important",
+      "created_at": "2026-07-01T09:24:07"
+    },
+    {
+      "id": "7e9150446794ae9c",
+      "date": "2026-07-01",
+      "type": "extreme_weather",
+      "title": "大雪",
+      "message": "今天是大雪，外面的安排会被天气压住。",
+      "refs": {},
+      "severity": "important",
+      "created_at": "2026-07-01T14:20:39"
+    },
+    {
+      "id": "30a1f599bbb8afe5",
+      "date": "2026-07-02",
+      "type": "extreme_weather",
+      "title": "大雪",
+      "message": "今天是大雪，外面的安排会被天气压住。",
+      "refs": {},
+      "severity": "important",
+      "created_at": "2026-07-02T09:13:52"
+    },
+    {
+      "id": "97f1eafee878fab0",
+      "date": "2026-07-02",
+      "type": "opportunity_accepted",
+      "title": "送修南溪巷旧钢琴",
+      "message": "她接下了「送修南溪巷旧钢琴」。",
+      "refs": {
+        "opportunity_id": "3b141b0a43e671c5"
+      },
+      "severity": "normal",
+      "created_at": "2026-07-02T18:13:56"
+    },
+    {
+      "id": "bcd5a7b403c3ff0f",
+      "date": "2026-07-02",
+      "type": "opportunity_accepted",
+      "title": "送修南溪巷旧钢琴",
+      "message": "她接下了「送修南溪巷旧钢琴」。",
+      "refs": {
+        "opportunity_id": "32968fea33f6dc44"
+      },
+      "severity": "normal",
+      "created_at": "2026-07-02T19:03:38"
+    },
+    {
+      "id": "8533651fd69efa7f",
+      "date": "2026-07-03",
+      "type": "goal_transition",
+      "title": "四重奏谱台灯",
+      "message": "她开始认真考虑「四重奏谱台灯」。",
+      "refs": {
+        "goal_id": "goal_quartet_music_stand"
+      },
+      "severity": "normal",
+      "created_at": "2026-07-03T00:43:44"
+    }
+  ],
+  "last_daily_share": "2026-07-02",
+  "last_tick_result": {
+    "date": "2026-07-03",
+    "world_tick": {
+      "ran": false,
+      "reason": "already_ticked",
+      "last_world_tick": "2026-07-03"
+    },
+    "drives": [
+      {
+        "name": "visit_luthier",
+        "reason": "longing 很高，且余额足够安全，可以去旧琴坊看一眼",
+        "urgency": 0.92,
+        "action_type": "trigger_event",
+        "action_data": {
+          "text": "旧琴 琴坊 买琴"
+        }
+      },
+      {
+        "name": "earn_money",
+        "reason": "目标「手工红木小提琴」接近可推进，需要更主动找短工",
+        "urgency": 0.734,
+        "action_type": "opportunity_inject",
+        "action_data": {
+          "kind": "work",
+          "source": "goal_pressure"
+        }
+      }
+    ],
+    "executed": [],
+    "notifications": [],
+    "daily_share": {
+      "queued": false,
+      "reason": "quiet_hours"
+    },
+    "proactive_candidate": {
+      "queued": false,
+      "reason": "no_recent_session"
+    },
+    "auto_thinking": {
+      "ran": false,
+      "reason": "interval_not_reached",
+      "last": "2026-07-01"
+    }
+  },
+  "last_auto_thinking": "2026-07-01"
+}

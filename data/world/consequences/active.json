@@ -1,0 +1,255 @@
+[
+  {
+    "id": "4e224a5f8b50ecfa",
+    "date": "2026-07-01",
+    "kind": "boundary_pressure",
+    "intensity": 0.42,
+    "text": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+    "expires_at": "2026-07-03",
+    "tags": [
+      "patron",
+      "boundary"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "bb336814383e0b74",
+    "date": "2026-07-01",
+    "kind": "goal_lifecycle",
+    "intensity": 0.5483,
+    "text": "《手工红木小提琴》进入存钱和限制消费状态。她会少一点随手花钱，把欲望压进预算里。",
+    "expires_at": "2026-07-03",
+    "tags": [
+      "goal",
+      "saving"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "d11ac2f886acee56",
+    "date": "2026-07-02",
+    "kind": "boundary_pressure",
+    "intensity": 0.42,
+    "text": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "patron",
+      "boundary"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "b34dd32351766e20",
+    "date": "2026-07-02",
+    "kind": "expense",
+    "intensity": 0.45,
+    "text": "她讨厌这种被小东西逼着消费的感觉。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "work",
+      "performance",
+      "mall",
+      "expense"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "14c6e1c9630d34a1",
+    "date": "2026-07-02",
+    "kind": "deferred_opportunity",
+    "intensity": 0.2517,
+    "text": "她暂时没有决定「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。",
+    "expires_at": "2026-07-03",
+    "tags": [
+      "opportunity",
+      "auto_choice",
+      "deferred",
+      "instrument_repair"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "ae4936f17a32089d",
+    "date": "2026-07-02",
+    "kind": "income",
+    "intensity": 0.45,
+    "text": "钱到账很轻，但肩颈沉了一点。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "work",
+      "teaching",
+      "student"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "4740578866f30290",
+    "date": "2026-07-02",
+    "kind": "income",
+    "intensity": 0.45,
+    "text": "她想退回去，但手指停在屏幕上很久，最后按了收款。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "friend",
+      "money",
+      "gift",
+      "bailout"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "ed75174849ae9e45",
+    "date": "2026-07-02",
+    "kind": "income",
+    "intensity": 0.45,
+    "text": "她不太喜欢被感谢，但钱放进包里时没有拒绝。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "work",
+      "salon",
+      "money"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "392a686a9c067824",
+    "date": "2026-07-02",
+    "kind": "accepted_opportunity",
+    "intensity": 0.41812499999999997,
+    "text": "她安排了「送修南溪巷旧钢琴」。钱少了一些，但这件事确实让今天更像自己的生活。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "opportunity",
+      "auto_choice",
+      "instrument_repair"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "3bc7fc2cdb9bec25",
+    "date": "2026-07-02",
+    "kind": "ambient",
+    "intensity": 0.45,
+    "text": "省下的钱很少，但她需要这一段不被任何人安排的路。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "city",
+      "transport",
+      "rest",
+      "frugal"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "a279977ae9149d82",
+    "date": "2026-07-02",
+    "kind": "deferred_opportunity",
+    "intensity": 0.2517,
+    "text": "她暂时没有决定「送修南溪巷旧钢琴」。截止到 2026-07-05，她还可以再想一晚。",
+    "expires_at": "2026-07-03",
+    "tags": [
+      "opportunity",
+      "auto_choice",
+      "deferred",
+      "instrument_repair"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "e7a42ebb7022d9c4",
+    "date": "2026-07-02",
+    "kind": "expense",
+    "intensity": 0.45,
+    "text": "窗外车流和楼下夜市都很亮，她站在窗边看了一会儿。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "city",
+      "studio",
+      "night"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "16638dccd2cab249",
+    "date": "2026-07-02",
+    "kind": "income",
+    "intensity": 0.45,
+    "text": "鱼还活着，在塑料袋里偶尔摆一下尾巴。她觉得自己和这条鱼有点像。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "village",
+      "neighbor",
+      "gift",
+      "bailout"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "13200cac43196c35",
+    "date": "2026-07-03",
+    "kind": "friend_afterglow",
+    "intensity": 0.34,
+    "text": "有人把邀请说得像顺路，反而让她更容易答应。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "friend",
+      "food"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "08ddd1a0a86383f6",
+    "date": "2026-07-03",
+    "kind": "boundary_pressure",
+    "intensity": 0.42,
+    "text": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+    "expires_at": "2026-07-05",
+    "tags": [
+      "patron",
+      "boundary"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "332f46140786f195",
+    "date": "2026-07-03",
+    "kind": "goal_lifecycle",
+    "intensity": 0.45,
+    "text": "她不再只是看见《四重奏谱台灯》，而是开始认真比较价格、声音和自己还能不能承担。",
+    "expires_at": "2026-07-05",
+    "tags": [
+      "goal",
+      "considering"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "673fbb4436ebc959",
+    "date": "2026-07-03",
+    "kind": "ambient",
+    "intensity": 0.45,
+    "text": "她隔着玻璃看了一会儿，觉得热闹离自己很近，又没有真的碰到她。",
+    "expires_at": "2026-07-05",
+    "tags": [
+      "city",
+      "night",
+      "studio"
+    ],
+    "metadata": {}
+  },
+  {
+    "id": "7fbcb0f2a96d6260",
+    "date": "2026-07-03",
+    "kind": "deferred_opportunity",
+    "intensity": 0.2517,
+    "text": "她暂时没有决定「送修南溪巷旧钢琴」。截止到 2026-07-06，她还可以再想一晚。",
+    "expires_at": "2026-07-04",
+    "tags": [
+      "opportunity",
+      "auto_choice",
+      "deferred",
+      "instrument_repair"
+    ],
+    "metadata": {}
+  }
+]

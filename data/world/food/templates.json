@@ -1,0 +1,228 @@
+[
+  {
+    "id": "food_breakfast_porridge",
+    "name": "白粥配酱菜",
+    "cost": 8.0,
+    "weather": [
+      "阴",
+      "小雨"
+    ],
+    "season": "spring",
+    "mood": "平静",
+    "desc": "水烧开的时候发了会儿呆，粥好了才回过神来。"
+  },
+  {
+    "id": "food_breakfast_toast",
+    "name": "烤吐司和煎蛋",
+    "cost": 10.0,
+    "weather": [
+      "晴"
+    ],
+    "season": "",
+    "mood": "微暖",
+    "desc": "蛋黄没有煎破，今天的运气不错。"
+  },
+  {
+    "id": "food_breakfast_noodles",
+    "name": "清汤面",
+    "cost": 12.0,
+    "weather": [
+      "多云"
+    ],
+    "season": "winter",
+    "mood": "平静",
+    "desc": "热汤下肚之后才觉得自己真的醒了。"
+  },
+  {
+    "id": "food_lunch_bento",
+    "name": "便利店便当",
+    "cost": 25.0,
+    "weather": [
+      "晴",
+      "多云"
+    ],
+    "season": "",
+    "mood": "日常",
+    "desc": "随便挑了一个，站在店门口吃完的。"
+  },
+  {
+    "id": "food_lunch_rice_veggies",
+    "name": "米饭和两个炒菜",
+    "cost": 35.0,
+    "weather": [
+      "晴",
+      "多云"
+    ],
+    "season": "",
+    "mood": "日常",
+    "desc": "好好吃了一顿，没有看手机。"
+  },
+  {
+    "id": "food_lunch_noodle_soup",
+    "name": "巷口面馆热汤面",
+    "cost": 28.0,
+    "weather": [
+      "阴",
+      "小雨",
+      "中雨"
+    ],
+    "season": "",
+    "mood": "微暖",
+    "desc": "面馆老板认识她，今天多给了两片肉。"
+  },
+  {
+    "id": "food_lunch_budget",
+    "name": "泡面加个蛋",
+    "cost": 12.0,
+    "weather": [],
+    "season": "",
+    "mood": "日常",
+    "desc": "简单对付了一顿，想着晚上不能再凑合。"
+  },
+  {
+    "id": "food_lunch_sandwich",
+    "name": "三明治和酸奶",
+    "cost": 22.0,
+    "weather": [
+      "晴"
+    ],
+    "season": "summer",
+    "mood": "平静",
+    "desc": "天热不想吃热的。"
+  },
+  {
+    "id": "food_dinner_good",
+    "name": "三菜一汤",
+    "cost": 65.0,
+    "weather": [
+      "晴",
+      "多云"
+    ],
+    "season": "",
+    "mood": "微暖",
+    "desc": "慢慢做了一顿饭。吃饭的时候外面天还没有完全黑。"
+  },
+  {
+    "id": "food_dinner_out",
+    "name": "商场餐厅一顿饭",
+    "cost": 120.0,
+    "weather": [
+      "晴",
+      "多云"
+    ],
+    "season": "",
+    "mood": "满足",
+    "desc": "点菜的时候没有看价格。结账的时候想了一下，但没有后悔。"
+  },
+  {
+    "id": "food_dinner_delivery",
+    "name": "外卖",
+    "cost": 40.0,
+    "weather": [
+      "大雨",
+      "暴雨"
+    ],
+    "season": "",
+    "mood": "平静",
+    "desc": "雨太大不想出门。外卖比预想中来得快。"
+  },
+  {
+    "id": "food_dinner_invite",
+    "name": "和泉一起吃的晚饭",
+    "cost": 180.0,
+    "weather": [],
+    "season": "",
+    "mood": "温暖",
+    "desc": "他付了钱。她说下次她来。两个人都知道没有下次，但还是会这么说。"
+  },
+  {
+    "id": "food_dinner_street",
+    "name": "夜市小吃一路走一路吃",
+    "cost": 45.0,
+    "weather": [
+      "晴",
+      "多云"
+    ],
+    "season": "summer",
+    "mood": "满足",
+    "desc": "从街头吃到街尾。最后一串烤鱿鱼是瑶瑶推荐的，确实好吃。"
+  },
+  {
+    "id": "food_snack_ice_cream",
+    "name": "冰淇淋",
+    "cost": 18.0,
+    "weather": [
+      "晴"
+    ],
+    "season": "summer",
+    "mood": "微暖",
+    "desc": "天热，路过便利店的时候没忍住。"
+  },
+  {
+    "id": "food_snack_roasted_sweet_potato",
+    "name": "烤红薯",
+    "cost": 12.0,
+    "weather": [
+      "阴",
+      "多云"
+    ],
+    "season": "autumn",
+    "mood": "微暖",
+    "desc": "巷口有人在卖。她买了一个，边走边吃，烫得换了好几次手。"
+  },
+  {
+    "id": "food_dinner_lin_soup",
+    "name": "林姨送来的汤和饭",
+    "cost": 0.0,
+    "weather": [],
+    "season": "",
+    "mood": "温暖",
+    "desc": "林姨端过来的时候碗底压了一片薄荷叶。汤还是热的。"
+  },
+  {
+    "id": "food_dinner_simple",
+    "name": "随便煮了点东西",
+    "cost": 15.0,
+    "weather": [
+      "阴",
+      "小雨",
+      "阴"
+    ],
+    "season": "",
+    "mood": "平静",
+    "desc": "冰箱里有什么就煮了什么。味道一般但吃饱了。"
+  },
+  {
+    "id": "food_dinner_noodles_self",
+    "name": "自己下的西红柿鸡蛋面",
+    "cost": 18.0,
+    "weather": [],
+    "season": "",
+    "mood": "平静",
+    "desc": "最不会出错的一顿饭。吃完把碗洗了，站在水池边发了一会儿呆。"
+  },
+  {
+    "id": "food_lunch_canteen",
+    "name": "琴房附近快餐店",
+    "cost": 30.0,
+    "weather": [
+      "晴",
+      "多云"
+    ],
+    "season": "",
+    "mood": "日常",
+    "desc": "练完琴懒得走远，就近吃了。"
+  },
+  {
+    "id": "food_dinner_yard_feast",
+    "name": "晒谷坪长桌饭",
+    "cost": 0.0,
+    "weather": [
+      "晴",
+      "多云"
+    ],
+    "season": "summer",
+    "mood": "温暖",
+    "desc": "邻居们端了各自的菜出来。她被塞了好几样，最后碗里堆成了小山。"
+  }
+]

@@ -1,0 +1,1976 @@
+[
+  {
+    "id": "01cda9d4b3ee7719cb8f",
+    "created_at": "2026-07-01T09:22:14",
+    "date": "2026-07-01",
+    "source": "simulator",
+    "source_ids": [
+      "b5bd5f1ae0fee58d4d2a"
+    ],
+    "target_user_id": "",
+    "target_session_id": "test_session",
+    "title": "deferred_opportunity",
+    "message_seed": "弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "approved",
+    "review": {
+      "decision": "send",
+      "score": 0.587,
+      "risk": 0.28,
+      "reason": "valuable_world_fact",
+      "rewrite_hint": "可以短一点，像自然想起的一句话，不要报告系统机制。",
+      "best_time_hint": "",
+      "local_score": 0.584
+    },
+    "event_preview": {
+      "title": "deferred_opportunity",
+      "summary": "弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。",
+      "source": "simulator",
+      "type": "deferred_opportunity"
+    },
+    "updated_at": "2026-07-01T12:32:48",
+    "status_reason": "valuable_world_fact"
+  },
+  {
+    "id": "b81334affd1b8f797b37",
+    "created_at": "2026-07-01T09:22:14",
+    "date": "2026-07-01",
+    "source": "simulator",
+    "source_ids": [
+      "5c39f47f211a27ffc411"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "ambient",
+    "message_seed": "不知道谁家在放一首老歌旋律从巷子那头飘过来。她听了一会儿没想起来歌名。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "deferred",
+    "review": {
+      "decision": "send",
+      "score": 0.587,
+      "risk": 0.28,
+      "reason": "valuable_world_fact",
+      "rewrite_hint": "可以短一点，像自然想起的一句话，不要报告系统机制。",
+      "best_time_hint": "",
+      "local_score": 0.584
+    },
+    "event_preview": {
+      "title": "ambient",
+      "summary": "不知道谁家在放一首老歌旋律从巷子那头飘过来。她听了一会儿没想起来歌名。",
+      "source": "simulator",
+      "type": "ambient"
+    },
+    "updated_at": "2026-07-01T21:54:03",
+    "status_reason": "daily_quota_exhausted"
+  },
+  {
+    "id": "d510796106f74aa4e354",
+    "created_at": "2026-07-01T09:22:14",
+    "date": "2026-07-01",
+    "source": "simulator",
+    "source_ids": [
+      "44ebef2c8f58c7fdbde3"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "ambient",
+    "message_seed": "巷口有一只猫蹲在墙头看过来。她站了一会儿猫先走了。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "ambient",
+      "summary": "巷口有一只猫蹲在墙头看过来。她站了一会儿猫先走了。",
+      "source": "simulator",
+      "type": "ambient"
+    }
+  },
+  {
+    "id": "eacb4f856a51d944c067",
+    "created_at": "2026-07-02T09:13:52",
+    "date": "2026-07-02",
+    "source": "opportunity",
+    "source_ids": [
+      "dd5453d4e4b2bf6f0877"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "出现机会：送修南溪巷旧钢琴",
+    "message_seed": "今天有个安排让我想了一会儿：出现机会：送修南溪巷旧钢琴。",
+    "intent": "share",
+    "importance": 0.695,
+    "urgency": 0.313,
+    "emotional_value": 0.695,
+    "disturbance_risk": 0.18,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.728,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "出现机会：送修南溪巷旧钢琴",
+      "summary": "南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。",
+      "source": "opportunity",
+      "type": "opportunity_created"
+    }
+  },
+  {
+    "id": "5beb7bbcf990dccb9c67",
+    "created_at": "2026-07-02T09:13:52",
+    "date": "2026-07-02",
+    "source": "opportunity",
+    "source_ids": [
+      "d4dfa6a5a2df7fb69dff"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "出现机会：和孟岚谈一次短期大师课资助",
+    "message_seed": "今天有个安排让我想了一会儿：出现机会：和孟岚谈一次短期大师课资助。",
+    "intent": "share",
+    "importance": 0.627,
+    "urgency": 0.282,
+    "emotional_value": 0.627,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.663,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "出现机会：和孟岚谈一次短期大师课资助",
+      "summary": "只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。",
+      "source": "opportunity",
+      "type": "opportunity_created"
+    }
+  },
+  {
+    "id": "ba2209bc15e7dcf7df46",
+    "created_at": "2026-07-02T09:13:52",
+    "date": "2026-07-02",
+    "source": "goal",
+    "source_ids": [
+      "f6f05d579bca64decf95"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "目标变化：手工红木小提琴",
+    "message_seed": "我今天又认真想了一下「手工红木小提琴」。",
+    "intent": "share",
+    "importance": 0.62,
+    "urgency": 0.279,
+    "emotional_value": 0.92,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.754,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "目标变化：手工红木小提琴",
+      "summary": "它仍然很想要，但这份想要正在限制今天的消费。",
+      "source": "goal",
+      "type": "goal_updated"
+    }
+  },
+  {
+    "id": "43f16de704ee8853e3da",
+    "created_at": "2026-07-02T09:13:52",
+    "date": "2026-07-02",
+    "source": "goal",
+    "source_ids": [
+      "21dbf2d3a790cb8f3ecd"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "目标变化：四重奏谱台灯",
+    "message_seed": "我今天又认真想了一下「四重奏谱台灯」。",
+    "intent": "share",
+    "importance": 0.62,
+    "urgency": 0.279,
+    "emotional_value": 0.92,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.754,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "目标变化：四重奏谱台灯",
+      "summary": "不是一个人能决定的事。她在等合适的人。",
+      "source": "goal",
+      "type": "goal_updated"
+    }
+  },
+  {
+    "id": "170516a2d07885bcfcca",
+    "created_at": "2026-07-02T09:13:52",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "bfeb12fd78f8d5547c83"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "孟岚 的日常片段",
+    "message_seed": "今天身边人那边有点变化：孟岚 的日常片段。",
+    "intent": "share",
+    "importance": 0.6,
+    "urgency": 0.27,
+    "emotional_value": 0.9,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.739,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "孟岚 的日常片段",
+      "summary": "孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。 弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    }
+  },
+  {
+    "id": "beb95fced294fed720c5",
+    "created_at": "2026-07-02T09:13:52",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "dadab1dbfbdae9079372"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "软软 的状态变化",
+    "message_seed": "今天身边人那边有点变化：软软 的状态变化。",
+    "intent": "share",
+    "importance": 0.58,
+    "urgency": 0.261,
+    "emotional_value": 0.88,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.724,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "软软 的状态变化",
+      "summary": "软软在酒吧歇场时收到陈理人的消息。 陈理人问软软认不认识能临时替一场的小提琴手。软软说有，但不一定叫得动。",
+      "source": "npc",
+      "type": "npc_updated"
+    }
+  },
+  {
+    "id": "521cb7161be2638d100d",
+    "created_at": "2026-07-02T09:13:52",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "876710251d55e4556d6d"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "林姨 的状态变化",
+    "message_seed": "今天身边人那边有点变化：林姨 的状态变化。",
+    "intent": "share",
+    "importance": 0.58,
+    "urgency": 0.261,
+    "emotional_value": 0.88,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.724,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "林姨 的状态变化",
+      "summary": "林姨在巷口遇到谢老头，聊了几句天气和田里的事。 她顺便提了一句弗洛洛最近好像瘦了。谢老头说年轻人忙，正常。林姨说不正常，忙也要吃饭。",
+      "source": "npc",
+      "type": "npc_updated"
+    }
+  },
+  {
+    "id": "edbbbff9e62dc970aab5",
+    "created_at": "2026-07-02T09:13:52",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "7752253e45114c9abafb"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "瑶瑶 的状态变化",
+    "message_seed": "今天身边人那边有点变化：瑶瑶 的状态变化。",
+    "intent": "share",
+    "importance": 0.58,
+    "urgency": 0.261,
+    "emotional_value": 0.88,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.724,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "瑶瑶 的状态变化",
+      "summary": "瑶瑶在商场兼职时听见剧院那边要换新海报。 她把消息发给弗洛洛，顺手问晚上要不要下楼吃夜市。",
+      "source": "npc",
+      "type": "npc_updated"
+    }
+  },
+  {
+    "id": "9a88d5bbb379506bdf3c",
+    "created_at": "2026-07-02T09:43:53",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "4548d5dbf0d9046fa9c4"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "江尽老师 的日常片段",
+    "message_seed": "今天身边人那边有点变化：江尽老师 的日常片段。",
+    "intent": "share",
+    "importance": 0.56,
+    "urgency": 0.252,
+    "emotional_value": 0.86,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "approved",
+    "review": {
+      "decision": "send",
+      "score": 0.719,
+      "risk": 0.28,
+      "reason": "valuable_world_fact",
+      "rewrite_hint": "可以短一点，像自然想起的一句话，不要报告系统机制。",
+      "best_time_hint": "",
+      "local_score": 0.71
+    },
+    "event_preview": {
+      "title": "江尽老师 的日常片段",
+      "summary": "江尽老师今天在巷口小学排孩子合唱，旧谱架又坏了一个。 她问弗洛洛能不能下周来做一节很短的小提琴示范课，孩子们会很安静地听。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    },
+    "updated_at": "2026-07-02T09:43:53",
+    "status_reason": "valuable_world_fact"
+  },
+  {
+    "id": "63252fb77d81897cda7e",
+    "created_at": "2026-07-02T09:43:53",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "f45c74987fd3429c43cb"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "expense",
+    "message_seed": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "expense",
+      "summary": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+      "source": "simulator",
+      "type": "expense"
+    }
+  },
+  {
+    "id": "f677149ef21de8bd6bd2",
+    "created_at": "2026-07-02T09:43:53",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "10ff890feecb1b3edf9e"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "deferred_opportunity",
+    "message_seed": "弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "deferred_opportunity",
+      "summary": "弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。",
+      "source": "simulator",
+      "type": "deferred_opportunity"
+    }
+  },
+  {
+    "id": "f00ff759069e444ed15d",
+    "created_at": "2026-07-02T09:43:53",
+    "date": "2026-07-02",
+    "source": "opportunity",
+    "source_ids": [
+      "eda98ffcd28d7b865e57"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "出现机会：去小田地和荷塘边透一口气",
+    "message_seed": "今天有个安排让我想了一会儿：出现机会：去小田地和荷塘边透一口气。",
+    "intent": "report",
+    "importance": 0.512,
+    "urgency": 0.23,
+    "emotional_value": 0.632,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.616,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "出现机会：去小田地和荷塘边透一口气",
+      "summary": "不用花什么钱，只是从工作、账本和城市噪声里退出来一会儿。",
+      "source": "opportunity",
+      "type": "opportunity_created"
+    }
+  },
+  {
+    "id": "f472e8415bbfac3ad626",
+    "created_at": "2026-07-02T09:43:53",
+    "date": "2026-07-02",
+    "source": "opportunity",
+    "source_ids": [
+      "3b7c4f18419f6acac594"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "出现机会：巷口小学短小提琴示范课",
+    "message_seed": "今天有个安排让我想了一会儿：出现机会：巷口小学短小提琴示范课。",
+    "intent": "share",
+    "importance": 0.473,
+    "urgency": 0.213,
+    "emotional_value": 0.473,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.549,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "出现机会：巷口小学短小提琴示范课",
+      "summary": "时间短，收入不高，但会让南溪巷的孩子们记住一次真正的演奏。",
+      "source": "opportunity",
+      "type": "opportunity_created"
+    }
+  },
+  {
+    "id": "9f8ab9fb3915701de6d8",
+    "created_at": "2026-07-02T09:43:53",
+    "date": "2026-07-02",
+    "source": "opportunity",
+    "source_ids": [
+      "b9e0f6d96269a9aab637"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "出现机会：和瑶瑶顺路吃点好的",
+    "message_seed": "今天有个安排让我想了一会儿：出现机会：和瑶瑶顺路吃点好的。",
+    "intent": "share",
+    "importance": 0.462,
+    "urgency": 0.208,
+    "emotional_value": 0.462,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.541,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "出现机会：和瑶瑶顺路吃点好的",
+      "summary": "小额舒适消费，不是必须，但会让日子更像自己的。",
+      "source": "opportunity",
+      "type": "opportunity_created"
+    }
+  },
+  {
+    "id": "6b2c85999dd314738c34",
+    "created_at": "2026-07-02T09:43:53",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "5d7a50073d0ceac86846"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "小满和小雨 的日常片段",
+    "message_seed": "今天身边人那边有点变化：小满和小雨 的日常片段。",
+    "intent": "share",
+    "importance": 0.44,
+    "urgency": 0.198,
+    "emotional_value": 0.74,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.621,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "小满和小雨 的日常片段",
+      "summary": "小满和小雨今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    }
+  },
+  {
+    "id": "e246be3da7b153e7dfc5",
+    "created_at": "2026-07-02T09:43:53",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "4fd828fdc6ab813d23ba"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "谢老头 的日常片段",
+    "message_seed": "今天身边人那边有点变化：谢老头 的日常片段。",
+    "intent": "report",
+    "importance": 0.44,
+    "urgency": 0.198,
+    "emotional_value": 0.74,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.621,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "谢老头 的日常片段",
+      "summary": "谢老头今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。 稻谷快了。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    }
+  },
+  {
+    "id": "a0add850311ebaa8c8ee",
+    "created_at": "2026-07-02T10:13:53",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "259e0b96251e82cc6b79"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "泉 的日常片段",
+    "message_seed": "今天身边人那边有点变化：泉 的日常片段。",
+    "intent": "share",
+    "importance": 0.44,
+    "urgency": 0.198,
+    "emotional_value": 0.74,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "approved",
+    "review": {
+      "decision": "send",
+      "score": 0.612,
+      "risk": 0.28,
+      "reason": "valuable_world_fact",
+      "rewrite_hint": "可以短一点，像自然想起的一句话，不要报告系统机制。",
+      "best_time_hint": "",
+      "local_score": 0.621
+    },
+    "event_preview": {
+      "title": "泉 的日常片段",
+      "summary": "泉今天也在城里，傍晚问她要不要顺路吃点东西。 泉发来一张新的演出海报，没有催她，只说也许她会想看。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    },
+    "updated_at": "2026-07-02T12:43:54",
+    "status_reason": "valuable_world_fact"
+  },
+  {
+    "id": "345bf538087619f746f5",
+    "created_at": "2026-07-02T10:13:53",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "bf8dc5b97b7c88a0cea9"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "郝师傅 的日常片段",
+    "message_seed": "今天身边人那边有点变化：郝师傅 的日常片段。",
+    "intent": "share",
+    "importance": 0.43,
+    "urgency": 0.194,
+    "emotional_value": 0.73,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "deferred",
+    "review": {
+      "decision": "send",
+      "score": 0.603,
+      "risk": 0.28,
+      "reason": "valuable_world_fact",
+      "rewrite_hint": "可以短一点，像自然想起的一句话，不要报告系统机制。",
+      "best_time_hint": "",
+      "local_score": 0.613
+    },
+    "event_preview": {
+      "title": "郝师傅 的日常片段",
+      "summary": "郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    },
+    "updated_at": "2026-07-02T13:13:54",
+    "status_reason": "daily_quota_exhausted"
+  },
+  {
+    "id": "678ba2e83346b5f69d7c",
+    "created_at": "2026-07-02T10:13:53",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "857d6c2d4cf4af912f40"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "瑶瑶 的日常片段",
+    "message_seed": "今天身边人那边有点变化：瑶瑶 的日常片段。",
+    "intent": "share",
+    "importance": 0.43,
+    "urgency": 0.194,
+    "emotional_value": 0.73,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.613,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "瑶瑶 的日常片段",
+      "summary": "瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    }
+  },
+  {
+    "id": "6d9b37773e162a4ebc9e",
+    "created_at": "2026-07-02T10:13:53",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "6874a483a7659cea9fa7"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "林姨 的日常片段",
+    "message_seed": "今天身边人那边有点变化：林姨 的日常片段。",
+    "intent": "share",
+    "importance": 0.43,
+    "urgency": 0.194,
+    "emotional_value": 0.73,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.613,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "林姨 的日常片段",
+      "summary": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。 弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    }
+  },
+  {
+    "id": "9add0cd7d65869d81e6d",
+    "created_at": "2026-07-02T10:13:53",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "cd37a018f1ffd65d0a6a"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "罗叔 的日常片段",
+    "message_seed": "今天身边人那边有点变化：罗叔 的日常片段。",
+    "intent": "share",
+    "importance": 0.42,
+    "urgency": 0.189,
+    "emotional_value": 0.72,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.606,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "罗叔 的日常片段",
+      "summary": "罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。 二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    }
+  },
+  {
+    "id": "ca8498b234e773d1c419",
+    "created_at": "2026-07-02T10:13:53",
+    "date": "2026-07-02",
+    "source": "npc",
+    "source_ids": [
+      "0bac3fe654aaaa19c6de"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "软软 的日常片段",
+    "message_seed": "今天身边人那边有点变化：软软 的日常片段。",
+    "intent": "share",
+    "importance": 0.42,
+    "urgency": 0.189,
+    "emotional_value": 0.72,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.606,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "软软 的日常片段",
+      "summary": "软软今晚在城里的灯光、人声和夜市味道里出现了一次。 二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    }
+  },
+  {
+    "id": "4c8887d51ed6eee4020d",
+    "created_at": "2026-07-02T13:43:52",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "ffb53f07acdb67765c34"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "ambient",
+    "message_seed": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "deferred",
+    "review": {
+      "decision": "send",
+      "score": 0.587,
+      "risk": 0.28,
+      "reason": "valuable_world_fact",
+      "rewrite_hint": "可以短一点，像自然想起的一句话，不要报告系统机制。",
+      "best_time_hint": "",
+      "local_score": 0.584
+    },
+    "event_preview": {
+      "title": "ambient",
+      "summary": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+      "source": "simulator",
+      "type": "ambient"
+    },
+    "updated_at": "2026-07-02T17:43:56",
+    "status_reason": "daily_quota_exhausted"
+  },
+  {
+    "id": "fbdfe962acf80665b914",
+    "created_at": "2026-07-02T13:43:52",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "169a01d41a9080f62ace"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "income",
+    "message_seed": "凉临时加了一节课，下课时把课费转了过来。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "income",
+      "summary": "凉临时加了一节课，下课时把课费转了过来。",
+      "source": "simulator",
+      "type": "income"
+    }
+  },
+  {
+    "id": "1027c923023adf047386",
+    "created_at": "2026-07-02T17:58:22",
+    "date": "2026-07-02",
+    "source": "economy",
+    "source_ids": [
+      "e8472d5855195b48faf0"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "送修南溪巷旧钢琴",
+    "message_seed": "今天账本有点动静：送修南溪巷旧钢琴。",
+    "intent": "share",
+    "importance": 0.787,
+    "urgency": 0.354,
+    "emotional_value": 0.787,
+    "disturbance_risk": 0.18,
+    "privacy_risk": 0.58,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": false,
+      "group": false,
+      "private": true
+    },
+    "sensitivity": "private",
+    "status": "deferred",
+    "review": {
+      "decision": "send",
+      "score": 0.729,
+      "risk": 0.58,
+      "reason": "valuable_world_fact",
+      "rewrite_hint": "只保留感受和大意，不要暴露精确私密细节。",
+      "best_time_hint": "",
+      "local_score": 0.748
+    },
+    "event_preview": {
+      "title": "送修南溪巷旧钢琴",
+      "summary": "金额 -3500，分类 instrument_repair。",
+      "source": "economy",
+      "type": "ledger_entry_created"
+    },
+    "updated_at": "2026-07-02T18:13:56",
+    "status_reason": "daily_quota_exhausted"
+  },
+  {
+    "id": "8611820c9b4a5cfd49b6",
+    "created_at": "2026-07-02T17:58:22",
+    "date": "2026-07-02",
+    "source": "economy",
+    "source_ids": [
+      "98e1c63ebce58ad5c6a5"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+    "message_seed": "今天账本有点动静：私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。。",
+    "intent": "share",
+    "importance": 0.575,
+    "urgency": 0.259,
+    "emotional_value": 0.575,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.625,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+      "summary": "金额 +1800，分类 income。",
+      "source": "economy",
+      "type": "ledger_entry_created"
+    }
+  },
+  {
+    "id": "119a2be3733cea386040",
+    "created_at": "2026-07-02T17:58:22",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "ecab18fbb3c92ee42406"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "accepted_opportunity",
+    "message_seed": "弗洛洛主动接受了「送修南溪巷旧钢琴」。这件事对关系或后续安排有压力，她决定先接住一次。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.52,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "accepted_opportunity",
+      "summary": "弗洛洛主动接受了「送修南溪巷旧钢琴」。这件事对关系或后续安排有压力，她决定先接住一次。",
+      "source": "simulator",
+      "type": "accepted_opportunity"
+    }
+  },
+  {
+    "id": "fd372392cd7a98a3494a",
+    "created_at": "2026-07-02T17:58:22",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "d4a77133e21f644ff947"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "income",
+    "message_seed": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.58,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": false,
+      "group": false,
+      "private": true
+    },
+    "sensitivity": "private",
+    "status": "pending",
+    "review": {
+      "local_score": 0.536,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "income",
+      "summary": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+      "source": "simulator",
+      "type": "income"
+    }
+  },
+  {
+    "id": "3f2f52abd3757751428f",
+    "created_at": "2026-07-02T17:58:22",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "94f8853f87306d8e8383"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "social",
+    "message_seed": "睡前刷手机刷到一个乐队的现场视频又刷到一个讲怎么省钱的帖子又刷到一只狗。最后忘了为什么要打开手机。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "social",
+      "summary": "睡前刷手机刷到一个乐队的现场视频又刷到一个讲怎么省钱的帖子又刷到一只狗。最后忘了为什么要打开手机。",
+      "source": "simulator",
+      "type": "social"
+    }
+  },
+  {
+    "id": "b7121427d3fe35ed7381",
+    "created_at": "2026-07-02T18:20:31",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "dbb811ed30bcb9491d0a"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "goal_seed",
+    "message_seed": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "goal_seed",
+      "summary": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。",
+      "source": "simulator",
+      "type": "goal_seed"
+    }
+  },
+  {
+    "id": "c8d9858206366da991b4",
+    "created_at": "2026-07-02T18:20:31",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "d72ae8aa6ebf47da56f1"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "ambient",
+    "message_seed": "天气还好，她没有进地铁，沿着河边慢慢走回南溪巷方向。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "ambient",
+      "summary": "天气还好，她没有进地铁，沿着河边慢慢走回南溪巷方向。",
+      "source": "simulator",
+      "type": "ambient"
+    }
+  },
+  {
+    "id": "f63d4d1e228e522ce304",
+    "created_at": "2026-07-02T18:20:31",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "7ab96d3c1af663c4611f"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "deferred_opportunity",
+    "message_seed": "弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-05，她还可以再想一晚。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "deferred_opportunity",
+      "summary": "弗洛洛暂时搁置了「送修南溪巷旧钢琴」。截止到 2026-07-05，她还可以再想一晚。",
+      "source": "simulator",
+      "type": "deferred_opportunity"
+    }
+  },
+  {
+    "id": "88cd8038264cd68c3e7e",
+    "created_at": "2026-07-02T18:21:54",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "a14850bbccfedf575d89"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "ambient",
+    "message_seed": "手机相册推送了一张去年的照片。她看了一下日期原来已经过了一年了。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "ambient",
+      "summary": "手机相册推送了一张去年的照片。她看了一下日期原来已经过了一年了。",
+      "source": "simulator",
+      "type": "ambient"
+    }
+  },
+  {
+    "id": "ff32f90a33d7fe8c5ab3",
+    "created_at": "2026-07-02T18:21:54",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "9bdbb9955256234e7c26"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "ambient",
+    "message_seed": "路过社区阅览室时里面很安静她站在门口看了一眼就走了进去翻了翻旧杂志。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "ambient",
+      "summary": "路过社区阅览室时里面很安静她站在门口看了一眼就走了进去翻了翻旧杂志。",
+      "source": "simulator",
+      "type": "ambient"
+    }
+  },
+  {
+    "id": "0e2a26765077855481f1",
+    "created_at": "2026-07-02T18:43:57",
+    "date": "2026-07-02",
+    "source": "diary",
+    "source_ids": [
+      "7ef6fbe70bcd427996ed"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "写下今天的日记",
+    "message_seed": "刚写完日记，里面有一小段我还想留在嘴边：????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+    "intent": "share",
+    "importance": 0.68,
+    "urgency": 0.306,
+    "emotional_value": 0.86,
+    "disturbance_risk": 0.18,
+    "privacy_risk": 0.58,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": false,
+      "group": false,
+      "private": true
+    },
+    "sensitivity": "private",
+    "status": "deferred",
+    "review": {
+      "decision": "send",
+      "score": 0.691,
+      "risk": 0.58,
+      "reason": "valuable_world_fact",
+      "rewrite_hint": "只保留感受和大意，不要暴露精确私密细节。",
+      "best_time_hint": "",
+      "local_score": 0.726
+    },
+    "event_preview": {
+      "title": "写下今天的日记",
+      "summary": "????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????",
+      "source": "diary",
+      "type": "diary_written"
+    },
+    "updated_at": "2026-07-02T18:43:57",
+    "status_reason": "daily_quota_exhausted"
+  },
+  {
+    "id": "4cd3fa3a239d20223f1d",
+    "created_at": "2026-07-02T18:47:17",
+    "date": "2026-07-02",
+    "source": "simulator",
+    "source_ids": [
+      "10baaf8ba5c47b82c6a2"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "expense",
+    "message_seed": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。",
+    "intent": "share",
+    "importance": 0.52,
+    "urgency": 0.234,
+    "emotional_value": 0.52,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.584,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "expense",
+      "summary": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。",
+      "source": "simulator",
+      "type": "expense"
+    }
+  },
+  {
+    "id": "31c4143743a8e370f48e",
+    "created_at": "2026-07-02T20:54:09",
+    "date": "2026-07-02",
+    "source": "diary",
+    "source_ids": [
+      "f6e95e13170f6786e767"
+    ],
+    "target_user_id": "",
+    "target_session_id": "562065857",
+    "title": "写下今天的日记",
+    "message_seed": "刚写完日记，里面有一小段我还想留在嘴边：雪走到傍晚才停。窗台上那盆彼岸花的叶子被雪压着，我没去扫。 今天做了个决定。那台旧钢琴——林姨说过好几次，说放在那里也是占地方，不如修一修。我不是舍不得修。我是怕修完发现有些东西回不来了。但下午还是打了电话，叫人来搬走。琴箱抬出门的时候，中音区有几个键响了一下，声音比我记忆里还要闷。 林姨中午端过来的汤碗压在杯垫上，我忘了洗。碗底那片薄荷叶已经干在瓷面上，抠了一下，没起来。 下午翻到一叠手写谱。陆伯把防雨布压得很低，他是从柜子底下抽出来的。纸页边角有点潮，铅笔划痕还在——有人",
+    "intent": "share",
+    "importance": 0.68,
+    "urgency": 0.306,
+    "emotional_value": 0.86,
+    "disturbance_risk": 0.18,
+    "privacy_risk": 0.58,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": false,
+      "group": false,
+      "private": true
+    },
+    "sensitivity": "private",
+    "status": "deferred",
+    "review": {
+      "decision": "send",
+      "score": 0.691,
+      "risk": 0.58,
+      "reason": "valuable_world_fact",
+      "rewrite_hint": "只保留感受和大意，不要暴露精确私密细节。",
+      "best_time_hint": "",
+      "local_score": 0.726
+    },
+    "event_preview": {
+      "title": "写下今天的日记",
+      "summary": "雪走到傍晚才停。窗台上那盆彼岸花的叶子被雪压着，我没去扫。 今天做了个决定。那台旧钢琴——林姨说过好几次，说放在那里也是占地方，不如修一修。我不是舍不得修。我是怕修完发现有些东西回不来了。但下午还是打了电话，叫人来搬走。琴箱抬出门的时候，中音区有几个键响了一下，声音比我记忆里还要闷。 林姨中午端过来的汤碗压在杯垫上，我忘了洗。碗底那片薄荷叶已经干在瓷面上，抠了一下，没起来。 下午翻到一叠手写谱。陆伯把防雨布压得很低，他是从柜子底下抽出来的。纸页边角有点潮，铅笔划痕还在——有人",
+      "source": "diary",
+      "type": "diary_written"
+    },
+    "updated_at": "2026-07-02T23:54:10",
+    "status_reason": "quiet_hours"
+  },
+  {
+    "id": "2196643416e671c777ae",
+    "created_at": "2026-07-03T00:43:43",
+    "date": "2026-07-03",
+    "source": "npc",
+    "source_ids": [
+      "3b4595dbbaba3fe4a983"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "陈理人 的日常片段",
+    "message_seed": "今天身边人那边有点变化：陈理人 的日常片段。",
+    "intent": "share",
+    "importance": 0.64,
+    "urgency": 0.288,
+    "emotional_value": 0.94,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.769,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "陈理人 的日常片段",
+      "summary": "陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。 他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    }
+  },
+  {
+    "id": "ae268580eee4a4350a08",
+    "created_at": "2026-07-03T00:43:43",
+    "date": "2026-07-03",
+    "source": "opportunity",
+    "source_ids": [
+      "8620c186e84a2b27893c"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "出现机会：和孟岚谈一次短期大师课资助",
+    "message_seed": "今天有个安排让我想了一会儿：出现机会：和孟岚谈一次短期大师课资助。",
+    "intent": "share",
+    "importance": 0.627,
+    "urgency": 0.282,
+    "emotional_value": 0.627,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.663,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "出现机会：和孟岚谈一次短期大师课资助",
+      "summary": "只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。",
+      "source": "opportunity",
+      "type": "opportunity_created"
+    }
+  },
+  {
+    "id": "5c1b8b358eab6b7a838d",
+    "created_at": "2026-07-03T00:43:43",
+    "date": "2026-07-03",
+    "source": "npc",
+    "source_ids": [
+      "ff487e38367bfcfca391"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "孟岚 的日常片段",
+    "message_seed": "今天身边人那边有点变化：孟岚 的日常片段。",
+    "intent": "share",
+    "importance": 0.6,
+    "urgency": 0.27,
+    "emotional_value": 0.9,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.739,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "孟岚 的日常片段",
+      "summary": "孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。 弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    }
+  },
+  {
+    "id": "448f7b92f3d47a9a9616",
+    "created_at": "2026-07-03T00:43:43",
+    "date": "2026-07-03",
+    "source": "npc",
+    "source_ids": [
+      "fef8f8a0aa499ae1ad29"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "江尽老师 的状态变化",
+    "message_seed": "今天身边人那边有点变化：江尽老师 的状态变化。",
+    "intent": "share",
+    "importance": 0.58,
+    "urgency": 0.261,
+    "emotional_value": 0.88,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.724,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "江尽老师 的状态变化",
+      "summary": "江尽老师在巷口小学碰见马叔来送快递。 马叔说城里商场在招周末小提琴手，问江尽老师有没有合适的人推荐。江尽老师想到了弗洛洛但没有立刻说。",
+      "source": "npc",
+      "type": "npc_updated"
+    }
+  },
+  {
+    "id": "1d9017662ad701c4bc22",
+    "created_at": "2026-07-03T00:43:43",
+    "date": "2026-07-03",
+    "source": "npc",
+    "source_ids": [
+      "30726d0f0a49322abca1"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "泉 的日常片段",
+    "message_seed": "今天身边人那边有点变化：泉 的日常片段。",
+    "intent": "share",
+    "importance": 0.58,
+    "urgency": 0.261,
+    "emotional_value": 0.88,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.724,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "泉 的日常片段",
+      "summary": "泉今天也在城里，傍晚问她要不要顺路吃点东西。 他说得很轻，好像只是刚好路过，但其实把餐厅、雨停的时间和回南溪巷的车都看好了。",
+      "source": "npc",
+      "type": "npc_daily_story"
+    }
+  },
+  {
+    "id": "460b27a6ddcbff0fe99c",
+    "created_at": "2026-07-03T00:43:43",
+    "date": "2026-07-03",
+    "source": "npc",
+    "source_ids": [
+      "295447b412d922313731"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "陈理人 的状态变化",
+    "message_seed": "今天身边人那边有点变化：陈理人 的状态变化。",
+    "intent": "share",
+    "importance": 0.58,
+    "urgency": 0.261,
+    "emotional_value": 0.88,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.724,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "陈理人 的状态变化",
+      "summary": "陈理人和孟岚在剧院碰了个头。 孟岚问最近有没有看到好的年轻演奏者。陈理人想了想，提了弗洛洛的名字，但说她不一定会接。",
+      "source": "npc",
+      "type": "npc_updated"
+    }
+  },
+  {
+    "id": "1c20b266f9371e1a19dc",
+    "created_at": "2026-07-03T00:43:43",
+    "date": "2026-07-03",
+    "source": "npc",
+    "source_ids": [
+      "1f674718b176df76b6e8"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "瑶瑶 的状态变化",
+    "message_seed": "今天身边人那边有点变化：瑶瑶 的状态变化。",
+    "intent": "share",
+    "importance": 0.58,
+    "urgency": 0.261,
+    "emotional_value": 0.88,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.724,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "瑶瑶 的状态变化",
+      "summary": "瑶瑶在商场兼职时听见剧院那边要换新海报。 她把消息发给弗洛洛，顺手问晚上要不要下楼吃夜市。",
+      "source": "npc",
+      "type": "npc_updated"
+    }
+  },
+  {
+    "id": "b2491dc538abf7f1524b",
+    "created_at": "2026-07-03T00:43:43",
+    "date": "2026-07-03",
+    "source": "opportunity",
+    "source_ids": [
+      "4699dbe3b5485d5c3b33"
+    ],
+    "target_user_id": "",
+    "target_session_id": "",
+    "title": "出现机会：城东小音乐厅替班指挥",
+    "message_seed": "今天有个安排让我想了一会儿：出现机会：城东小音乐厅替班指挥。",
+    "intent": "share",
+    "importance": 0.544,
+    "urgency": 0.245,
+    "emotional_value": 0.544,
+    "disturbance_risk": 0.28,
+    "privacy_risk": 0.18,
+    "repeat_risk": 0.18,
+    "visibility": {
+      "public": false,
+      "owner": true,
+      "friend": true,
+      "group": false,
+      "private": false
+    },
+    "sensitivity": "normal",
+    "status": "pending",
+    "review": {
+      "local_score": 0.602,
+      "llm_decision": "",
+      "reason": "from_world_event"
+    },
+    "event_preview": {
+      "title": "出现机会：城东小音乐厅替班指挥",
+      "summary": "短期、专业、可拒绝。报酬不错，但会消耗一整个晚上的精神。",
+      "source": "opportunity",
+      "type": "opportunity_created"
+    }
+  }
+]

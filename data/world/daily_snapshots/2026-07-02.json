@@ -1,0 +1,1062 @@
+{
+  "date": "2026-07-02",
+  "world_state": {
+    "version": "3.0.0-alpha",
+    "balance": 93711.0,
+    "financial_security": 0.798,
+    "spending_temperature": 0.423,
+    "work_pressure": 0.049,
+    "work_fatigue": 0.16,
+    "autonomy_need": 0.75,
+    "reputation": 0.412,
+    "network_strength": 0.3,
+    "energy": 0.828,
+    "current_date": "2026-07-02",
+    "last_world_tick": "2026-07-02",
+    "last_daily_simulation": "2026-07-02",
+    "budgets": {
+      "living": 35000,
+      "art": 25000,
+      "travel": 15000,
+      "reserve": 60000,
+      "goals": 10922.4
+    },
+    "flags": {
+      "goal_pressure": 0.077,
+      "rest_debt": 0.18,
+      "goal_consumption_restraint": "none",
+      "goal_locked_amount": 10922.4,
+      "work_streak": 1,
+      "last_work_date": "2026-07-02"
+    },
+    "skills": {
+      "violin_skill": 62,
+      "conducting_skill": 55,
+      "teaching_skill": 48,
+      "music_theory": 70,
+      "improvisation": 30
+    }
+  },
+  "timeline": [
+    {
+      "start": "08:20",
+      "end": "9:20",
+      "activity": "醒来后烧水泡茶，翻了翻手机消息",
+      "location": "南溪巷大宅院",
+      "mood_delta": "清醒",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    },
+    {
+      "start": "12:00",
+      "end": "12:50",
+      "activity": "林姨端过来的时候碗底压了一片薄荷叶。汤还是热的。",
+      "location": "南溪巷",
+      "mood_delta": "生活感",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    },
+    {
+      "start": "14:00",
+      "end": "16:30",
+      "activity": "送修南溪巷旧钢琴",
+      "location": "南溪巷大宅院",
+      "mood_delta": "微暖",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    },
+    {
+      "start": "17:30",
+      "end": "18:10",
+      "activity": "傍晚，雪从早上开始下，到下午已经积了半尺厚",
+      "location": "南溪巷大宅院",
+      "mood_delta": "平静",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    },
+    {
+      "start": "18:30",
+      "end": "22:30",
+      "activity": "下班太晚，懒得赶回南溪巷，就在二十三楼小寝室过夜，看楼下夜市和酒吧街亮到很晚",
+      "location": "城里二十三楼小寝室",
+      "mood_delta": "怀念",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    }
+  ],
+  "mood_state": {
+    "base_mood": "平静",
+    "surface_mood": "怀念",
+    "hidden_mood": "脑子里还排着几件待处理的事",
+    "dominant_pressure": "安排",
+    "afterglow": "《手工红木小提琴》进入存钱和限制消费状态。她会少一点随手花钱，把欲望压进预算里。",
+    "energy": 0.828,
+    "tone_guidance": "回复克制、准确。 回复会偏实际，先处理下一步。",
+    "private_thought": "手工红木小提琴不只是页面了。要算，但不能急。"
+  },
+  "affect_context": {
+    "date": "2026-07-02",
+    "scores": {
+      "tension": 1.0,
+      "fatigue": 0.351671387479421,
+      "money_worry": 1.0,
+      "longing": 1.0,
+      "warmth": 1.0,
+      "social_load": 1.0,
+      "quiet_need": 0.43136244314172933,
+      "focus": 0.2225372477871357
+    },
+    "dominant": "tension",
+    "dominant_label": "紧绷",
+    "summary": "最近的注意力还停在要处理的事情上。",
+    "base_mood_hint": "平静",
+    "hidden_hint": "脑子里还排着几件待处理的事",
+    "pressure_hint": "安排",
+    "tone_note": "回复会偏实际，先处理下一步。",
+    "private_echo": "泉发来一张新的演出海报，没有催她，只说也许她会想看。",
+    "anchors": [
+      {
+        "id": "fdd8e4507dcc03c7",
+        "date": "2026-07-02",
+        "kind": "收入",
+        "text": "凉临时加了一节课，下课时把课费转了过来。：+600 元",
+        "weight": 0.06666666666666667,
+        "expires_at": "2026-07-05"
+      },
+      {
+        "id": "6623e38c0af48ff2",
+        "date": "2026-07-02",
+        "kind": "机会",
+        "text": "送修南溪巷旧钢琴还在等回复。",
+        "weight": 0.18870000000000003,
+        "expires_at": "2026-07-05"
+      },
+      {
+        "id": "002996e80037b1af",
+        "date": "2026-07-02",
+        "kind": "收入",
+        "text": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。：+1800 元",
+        "weight": 0.2,
+        "expires_at": "2026-07-05"
+      },
+      {
+        "id": "353dc7b46d7cc9f2",
+        "date": "2026-07-02",
+        "kind": "deferred_opportunity",
+        "text": "她暂时没有决定「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。",
+        "weight": 0.2517,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "5c1ed1fa11a6025a",
+        "date": "2026-07-02",
+        "kind": "目标",
+        "text": "四重奏谱台灯还在心里占着位置。不是一个人能决定的事。她在等合适的人。",
+        "weight": 0.276,
+        "expires_at": "2026-07-07"
+      },
+      {
+        "id": "d62a605215cad3b1",
+        "date": "2026-07-02",
+        "kind": "friend_afterglow",
+        "text": "有人把邀请说得像顺路，反而让她更容易答应。",
+        "weight": 0.34,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "c5bd1d66b5743927",
+        "date": "2026-07-02",
+        "kind": "目标",
+        "text": "手工红木小提琴还在心里占着位置。它仍然很想要，但这份想要正在限制今天的消费。",
+        "weight": 0.3772,
+        "expires_at": "2026-07-07"
+      },
+      {
+        "id": "e5684ae2798772e5",
+        "date": "2026-07-02",
+        "kind": "支出",
+        "text": "送修南溪巷旧钢琴：-3500 元",
+        "weight": 0.38,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "4e2935744ddf97d7",
+        "date": "2026-07-02",
+        "kind": "boundary_pressure",
+        "text": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+        "weight": 0.42,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "826164f246d8f1cd",
+        "date": "2026-07-02",
+        "kind": "泉",
+        "text": "泉转了一笔钱过来，备注写'上次说好的演出分成'，其实没有分成这回事。",
+        "weight": 0.5,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "025eb0a8b3944fe3",
+        "date": "2026-07-02",
+        "kind": "goal_lifecycle",
+        "text": "《手工红木小提琴》进入存钱和限制消费状态。她会少一点随手花钱，把欲望压进预算里。",
+        "weight": 0.5483,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "3d4ad8abdfc559b1",
+        "date": "2026-07-02",
+        "kind": "泉",
+        "text": "泉发来一张新的演出海报，没有催她，只说也许她会想看。",
+        "weight": 0.62,
+        "expires_at": "2026-07-06"
+      }
+    ],
+    "music_calm": 0.054599999999999996,
+    "music_energy": 0.04095,
+    "music_warmth": 0.027299999999999998
+  },
+  "economy_context": {
+    "balance": 93711.0,
+    "wealth_band": "正常",
+    "financial_security": 0.798,
+    "spending_temperature": 0.423,
+    "work_pressure": 0.049,
+    "spending_hint": "普通生活，偶尔改善饮食或交通，但不连续挥霍。",
+    "today_ledger": [
+      {
+        "id": "2026-07-02_food_breakfast",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "food",
+        "amount": -24.0,
+        "source": "daily_baseline",
+        "description": "咖啡和面包",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_food_dinner",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "food",
+        "amount": -86.0,
+        "source": "daily_baseline",
+        "description": "三菜一汤，慢慢吃完",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_transport",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "transport",
+        "amount": -18.0,
+        "source": "daily_baseline",
+        "description": "地铁加一段打车",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_performance_makeup_missing",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "expense",
+        "amount": -210.0,
+        "source": "event",
+        "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_student_extra_lesson_paid",
+        "date": "2026-07-02",
+        "type": "income",
+        "category": "income",
+        "amount": 600.0,
+        "source": "event",
+        "description": "凉临时加了一节课，下课时把课费转了过来。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_bailout_quan_transfer",
+        "date": "2026-07-02",
+        "type": "income",
+        "category": "income",
+        "amount": 600.0,
+        "source": "event",
+        "description": "泉转了一笔钱过来，备注写'上次说好的演出分成'，其实没有分成这回事。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_private_salon_bonus",
+        "date": "2026-07-02",
+        "type": "income",
+        "category": "income",
+        "amount": 1800.0,
+        "source": "event",
+        "description": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_3b141b0a43e671c5_expense",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "instrument_repair",
+        "amount": -3500.0,
+        "source": "accepted_opportunity",
+        "description": "送修南溪巷旧钢琴",
+        "mood_hint": "",
+        "metadata": {
+          "opportunity_id": "3b141b0a43e671c5",
+          "auto_choice": true
+        }
+      },
+      {
+        "id": "2026-07-02_old_score_found",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "art_material",
+        "amount": -120.0,
+        "source": "event",
+        "description": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_city_studio_overnight",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "expense",
+        "amount": -68.0,
+        "source": "event",
+        "description": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_bailout_zhao_fish",
+        "date": "2026-07-02",
+        "type": "income",
+        "category": "income",
+        "amount": 250.0,
+        "source": "event",
+        "description": "谢老头说'我家那鱼塘今年还行，你拿点去'，给了几条鱼和一小袋米。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_violin_string_change",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "expense",
+        "amount": -260.0,
+        "source": "event",
+        "description": "琴弦已经撑到极限，还是换了新的。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_32968fea33f6dc44_expense",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "instrument_repair",
+        "amount": -3500.0,
+        "source": "accepted_opportunity",
+        "description": "送修南溪巷旧钢琴",
+        "mood_hint": "",
+        "metadata": {
+          "opportunity_id": "32968fea33f6dc44",
+          "auto_choice": true
+        }
+      }
+    ],
+    "recent_ledger": [
+      {
+        "id": "2026-07-02_performance_makeup_missing",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "expense",
+        "amount": -210.0,
+        "source": "event",
+        "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_student_extra_lesson_paid",
+        "date": "2026-07-02",
+        "type": "income",
+        "category": "income",
+        "amount": 600.0,
+        "source": "event",
+        "description": "凉临时加了一节课，下课时把课费转了过来。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_bailout_quan_transfer",
+        "date": "2026-07-02",
+        "type": "income",
+        "category": "income",
+        "amount": 600.0,
+        "source": "event",
+        "description": "泉转了一笔钱过来，备注写'上次说好的演出分成'，其实没有分成这回事。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_private_salon_bonus",
+        "date": "2026-07-02",
+        "type": "income",
+        "category": "income",
+        "amount": 1800.0,
+        "source": "event",
+        "description": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_3b141b0a43e671c5_expense",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "instrument_repair",
+        "amount": -3500.0,
+        "source": "accepted_opportunity",
+        "description": "送修南溪巷旧钢琴",
+        "mood_hint": "",
+        "metadata": {
+          "opportunity_id": "3b141b0a43e671c5",
+          "auto_choice": true
+        }
+      },
+      {
+        "id": "2026-07-02_old_score_found",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "art_material",
+        "amount": -120.0,
+        "source": "event",
+        "description": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_city_studio_overnight",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "expense",
+        "amount": -68.0,
+        "source": "event",
+        "description": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_bailout_zhao_fish",
+        "date": "2026-07-02",
+        "type": "income",
+        "category": "income",
+        "amount": 250.0,
+        "source": "event",
+        "description": "谢老头说'我家那鱼塘今年还行，你拿点去'，给了几条鱼和一小袋米。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_violin_string_change",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "expense",
+        "amount": -260.0,
+        "source": "event",
+        "description": "琴弦已经撑到极限，还是换了新的。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-07-02_32968fea33f6dc44_expense",
+        "date": "2026-07-02",
+        "type": "expense",
+        "category": "instrument_repair",
+        "amount": -3500.0,
+        "source": "accepted_opportunity",
+        "description": "送修南溪巷旧钢琴",
+        "mood_hint": "",
+        "metadata": {
+          "opportunity_id": "32968fea33f6dc44",
+          "auto_choice": true
+        }
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "18339d272f6479d7",
+      "date": "2026-07-02",
+      "kind": "income",
+      "template_id": "bailout_zhao_fish",
+      "description": "谢老头说'我家那鱼塘今年还行，你拿点去'，给了几条鱼和一小袋米。",
+      "tags": [
+        "village",
+        "neighbor",
+        "gift",
+        "bailout"
+      ],
+      "participants": [
+        "npc_grandpa_zhao"
+      ]
+    },
+    {
+      "id": "81736ba9919c7926",
+      "date": "2026-07-02",
+      "kind": "expense",
+      "template_id": "violin_string_change",
+      "description": "琴弦已经撑到极限，还是换了新的。",
+      "tags": [
+        "instrument",
+        "repair"
+      ],
+      "participants": []
+    },
+    {
+      "id": "632d30fe613a2889",
+      "kind": "accepted_opportunity",
+      "description": "弗洛洛主动接受了「送修南溪巷旧钢琴」。这件事对关系或后续安排有压力，她决定先接住一次。",
+      "opportunity_id": "32968fea33f6dc44"
+    }
+  ],
+  "money_changes": [
+    {
+      "id": "2026-07-02_food_breakfast",
+      "date": "2026-07-02",
+      "type": "expense",
+      "category": "food",
+      "amount": -24.0,
+      "source": "daily_baseline",
+      "description": "咖啡和面包",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_food_dinner",
+      "date": "2026-07-02",
+      "type": "expense",
+      "category": "food",
+      "amount": -86.0,
+      "source": "daily_baseline",
+      "description": "三菜一汤，慢慢吃完",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_transport",
+      "date": "2026-07-02",
+      "type": "expense",
+      "category": "transport",
+      "amount": -18.0,
+      "source": "daily_baseline",
+      "description": "地铁加一段打车",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_performance_makeup_missing",
+      "date": "2026-07-02",
+      "type": "expense",
+      "category": "expense",
+      "amount": -210.0,
+      "source": "event",
+      "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_student_extra_lesson_paid",
+      "date": "2026-07-02",
+      "type": "income",
+      "category": "income",
+      "amount": 600.0,
+      "source": "event",
+      "description": "凉临时加了一节课，下课时把课费转了过来。",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_bailout_quan_transfer",
+      "date": "2026-07-02",
+      "type": "income",
+      "category": "income",
+      "amount": 600.0,
+      "source": "event",
+      "description": "泉转了一笔钱过来，备注写'上次说好的演出分成'，其实没有分成这回事。",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_private_salon_bonus",
+      "date": "2026-07-02",
+      "type": "income",
+      "category": "income",
+      "amount": 1800.0,
+      "source": "event",
+      "description": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_3b141b0a43e671c5_expense",
+      "date": "2026-07-02",
+      "type": "expense",
+      "category": "instrument_repair",
+      "amount": -3500.0,
+      "source": "accepted_opportunity",
+      "description": "送修南溪巷旧钢琴",
+      "mood_hint": "",
+      "metadata": {
+        "opportunity_id": "3b141b0a43e671c5",
+        "auto_choice": true
+      }
+    },
+    {
+      "id": "2026-07-02_old_score_found",
+      "date": "2026-07-02",
+      "type": "expense",
+      "category": "art_material",
+      "amount": -120.0,
+      "source": "event",
+      "description": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_city_studio_overnight",
+      "date": "2026-07-02",
+      "type": "expense",
+      "category": "expense",
+      "amount": -68.0,
+      "source": "event",
+      "description": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_bailout_zhao_fish",
+      "date": "2026-07-02",
+      "type": "income",
+      "category": "income",
+      "amount": 250.0,
+      "source": "event",
+      "description": "谢老头说'我家那鱼塘今年还行，你拿点去'，给了几条鱼和一小袋米。",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_violin_string_change",
+      "date": "2026-07-02",
+      "type": "expense",
+      "category": "expense",
+      "amount": -260.0,
+      "source": "event",
+      "description": "琴弦已经撑到极限，还是换了新的。",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-07-02_32968fea33f6dc44_expense",
+      "date": "2026-07-02",
+      "type": "expense",
+      "category": "instrument_repair",
+      "amount": -3500.0,
+      "source": "accepted_opportunity",
+      "description": "送修南溪巷旧钢琴",
+      "mood_hint": "",
+      "metadata": {
+        "opportunity_id": "32968fea33f6dc44",
+        "auto_choice": true
+      }
+    }
+  ],
+  "goals_in_focus": [
+    {
+      "id": "goal_hongmu_violin",
+      "name": "手工红木小提琴",
+      "price": 100000.0,
+      "kind": "instrument",
+      "desire": 0.82,
+      "rational_resistance": 0.74,
+      "status": "saving",
+      "created_at": "2026-06-18",
+      "expires_at": "",
+      "story_ref": "item_hongmu_violin_story",
+      "progress_note": "它仍然很想要，但这份想要正在限制今天的消费。",
+      "metadata": {
+        "seen_count": 3,
+        "last_reviewed": "2026-07-02",
+        "restraint_level": 0.279,
+        "days_in_considering": 1,
+        "days_in_saving": 1
+      }
+    },
+    {
+      "id": "goal_quartet_music_stand",
+      "name": "四重奏谱台灯",
+      "price": 2800.0,
+      "kind": "instrument",
+      "desire": 0.55,
+      "rational_resistance": 0.6,
+      "status": "watching",
+      "created_at": "2026-07-02",
+      "expires_at": "",
+      "story_ref": "",
+      "progress_note": "不是一个人能决定的事。她在等合适的人。",
+      "metadata": {
+        "seen_count": 1,
+        "last_reviewed": "2026-07-02",
+        "restraint_level": 0.033
+      }
+    }
+  ],
+  "npc_impacts": [
+    {
+      "id": "npc_copyshop_qiu",
+      "name": "邱姐",
+      "role": "复印装订店老板",
+      "relationship": 0.2,
+      "trust": 0.25,
+      "pressure": 0.068,
+      "current_state": "邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。",
+      "recent_story": "复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。",
+      "next_possible_events": [
+        "总谱装订延误",
+        "旧谱扫描优惠",
+        "临时校对小活"
+      ],
+      "tags": [
+        "score",
+        "city",
+        "work",
+        "shop",
+        "daily"
+      ],
+      "metadata": {
+        "home_area": "澄桥复印装订店",
+        "connection": "旧谱、合同和短校对工作"
+      },
+      "dialogue": "",
+      "emotional_state": "",
+      "sub_type": "normal",
+      "movement_type": "fixed",
+      "home_grid": "",
+      "current_grid": "5,1",
+      "roam_history": [],
+      "owned_buildings": [],
+      "today_outline": "",
+      "tomorrow_outline": "",
+      "outline_updated_at": "",
+      "outline_source": "",
+      "today_outline_consumed": false,
+      "npc_params": {},
+      "active": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "npc_bookstall_old_lu",
+      "name": "陆伯",
+      "role": "旧书摊摊主",
+      "relationship": 0.21,
+      "trust": 0.25,
+      "pressure": 0.04,
+      "current_state": "旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。",
+      "recent_story": "旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。",
+      "next_possible_events": [
+        "旧谱上新",
+        "手写批注线索",
+        "便宜但占地方的谱箱"
+      ],
+      "tags": [
+        "score",
+        "book",
+        "city",
+        "daily",
+        "goal"
+      ],
+      "metadata": {
+        "home_area": "旧书摊",
+        "connection": "旧谱收藏和低压艺术消费"
+      },
+      "dialogue": "",
+      "emotional_state": "",
+      "sub_type": "normal",
+      "movement_type": "fixed",
+      "home_grid": "",
+      "current_grid": "1,4",
+      "roam_history": [],
+      "owned_buildings": [],
+      "today_outline": "",
+      "tomorrow_outline": "",
+      "outline_updated_at": "",
+      "outline_source": "",
+      "today_outline_consumed": false,
+      "npc_params": {},
+      "active": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "npc_bus_driver_fan",
+      "name": "范师傅",
+      "role": "南溪巷口公交司机",
+      "relationship": 0.18,
+      "trust": 0.22,
+      "pressure": 0.03,
+      "current_state": "常开南溪巷到澄桥城区那班车，知道弗洛洛有时宁愿走路也不想挤车。",
+      "recent_story": "公交从澄桥城区开回南溪巷时，车窗上晃过去一片商场灯和水田黑影。",
+      "next_possible_events": [
+        "顺路提醒",
+        "雨天晚班车",
+        "车上遇见熟人"
+      ],
+      "tags": [
+        "transport",
+        "city",
+        "daily",
+        "village"
+      ],
+      "metadata": {
+        "home_area": "南溪巷口公交站",
+        "connection": "通勤选择和省钱路线"
+      },
+      "dialogue": "",
+      "emotional_state": "",
+      "sub_type": "normal",
+      "movement_type": "fixed",
+      "home_grid": "",
+      "current_grid": "0,3",
+      "roam_history": [],
+      "owned_buildings": [],
+      "today_outline": "",
+      "tomorrow_outline": "",
+      "outline_updated_at": "",
+      "outline_source": "",
+      "today_outline_consumed": false,
+      "npc_params": {},
+      "active": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "npc_quan",
+      "name": "泉",
+      "role": "青梅竹马 / 重要朋友",
+      "relationship": 0.878,
+      "trust": 0.832,
+      "pressure": 0.02,
+      "current_state": "泉今天也在城里，傍晚问她要不要顺路吃点东西。",
+      "recent_story": "泉发来一张新的演出海报，没有催她，只说也许她会想看。",
+      "next_possible_events": [
+        "约餐厅",
+        "发演出海报",
+        "提醒她别又忘了吃饭",
+        "陪她从音乐厅附近慢慢走一段"
+      ],
+      "tags": [
+        "friend",
+        "city",
+        "quan",
+        "childhood_friend",
+        "important",
+        "daily",
+        "music",
+        "food"
+      ],
+      "metadata": {
+        "user_id": "1249274500",
+        "address_names": [
+          "泉"
+        ],
+        "home_area": "澄桥城区",
+        "connection": "青梅竹马、演出后的安静陪伴和日常消费诱因",
+        "closeness_note": "对泉可以更松一点、更熟一点，也更敢轻轻怼他。"
+      },
+      "dialogue": "",
+      "emotional_state": "",
+      "sub_type": "important",
+      "movement_type": "fixed",
+      "home_grid": "5,5",
+      "current_grid": "5,5",
+      "roam_history": [],
+      "owned_buildings": [],
+      "today_outline": "",
+      "tomorrow_outline": "",
+      "outline_updated_at": "",
+      "outline_source": "",
+      "today_outline_consumed": false,
+      "npc_params": {},
+      "active": true,
+      "created_at": "",
+      "updated_at": ""
+    },
+    {
+      "id": "npc_aunt_lin",
+      "name": "林姨",
+      "role": "隔壁婶婶 / 邻里饭桌组织者",
+      "relationship": 0.548,
+      "trust": 0.46,
+      "pressure": 0.07,
+      "current_state": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+      "recent_story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "next_possible_events": [
+        "邻里长桌饭",
+        "送来一碗汤",
+        "打趣她和泉"
+      ],
+      "tags": [
+        "neighbor",
+        "daily",
+        "food",
+        "village"
+      ],
+      "metadata": {
+        "home_area": "南溪巷",
+        "connection": "邻里聚餐和情绪缓冲"
+      },
+      "dialogue": "",
+      "emotional_state": "",
+      "sub_type": "normal",
+      "movement_type": "fixed",
+      "home_grid": "",
+      "current_grid": "5,2",
+      "roam_history": [],
+      "owned_buildings": [],
+      "today_outline": "",
+      "tomorrow_outline": "",
+      "outline_updated_at": "",
+      "outline_source": "",
+      "today_outline_consumed": false,
+      "npc_params": {},
+      "active": true,
+      "created_at": "",
+      "updated_at": ""
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "ef5367a81202bd0c",
+      "title": "送修南溪巷旧钢琴",
+      "kind": "instrument_repair",
+      "starts_at": "2026-07-01",
+      "expires_at": "2026-07-06",
+      "cost": 3500.0,
+      "income": 0.0,
+      "fatigue": 0.08,
+      "desire": 0.6275,
+      "pressure": 0.555,
+      "source": "planner_asset_maintenance",
+      "status": "active",
+      "description": "南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。",
+      "metadata": {
+        "asset_id": "asset_old_piano",
+        "repair_condition_delta": 0.18
+      }
+    },
+    {
+      "id": "fd15195b07cf24ad",
+      "title": "送修南溪巷旧钢琴",
+      "kind": "instrument_repair",
+      "starts_at": "2026-07-02",
+      "expires_at": "2026-07-07",
+      "cost": 3500.0,
+      "income": 0.0,
+      "fatigue": 0.08,
+      "desire": 0.6275,
+      "pressure": 0.555,
+      "source": "planner_asset_maintenance",
+      "status": "active",
+      "description": "南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。",
+      "metadata": {
+        "asset_id": "asset_old_piano",
+        "repair_condition_delta": 0.18
+      }
+    },
+    {
+      "id": "0bcaf3f322a79e6c",
+      "title": "南溪巷晚饭邀约",
+      "kind": "social",
+      "starts_at": "2026-07-01",
+      "expires_at": "2026-07-03",
+      "cost": 80.0,
+      "income": 0.0,
+      "fatigue": 0.05,
+      "desire": 0.7,
+      "pressure": 0.15,
+      "source": "user_interaction_trigger",
+      "status": "active",
+      "description": "熟人顺口问她要不要一起吃点东西，不是正式社交。",
+      "metadata": {
+        "trigger_text": "吃饭 出去"
+      }
+    },
+    {
+      "id": "93e504e06ce80a0b",
+      "title": "去旧琴坊看一眼",
+      "kind": "instrument",
+      "starts_at": "2026-07-02",
+      "expires_at": "2026-07-04",
+      "cost": 0.0,
+      "income": 0.0,
+      "fatigue": 0.08,
+      "desire": 0.7,
+      "pressure": 0.15,
+      "source": "user_interaction_trigger",
+      "status": "active",
+      "description": "不一定买，只是去听听那把琴的声音。",
+      "metadata": {
+        "trigger_text": "旧琴 琴坊 买琴"
+      }
+    }
+  ],
+  "diary_seeds": [
+    "当前余额约 93711 元，财富状态：正常。\n安全感 0.80，消费温度 0.42，工作压力 0.05。\n普通生活，偶尔改善饮食或交通，但不连续挥霍。\n今日流水：-120 旧书摊翻到一叠没人要的手写谱，她还是买了下来。；-68 下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。；+250 谢老头说'我家那鱼塘今年还行，你拿点去'，给了几条鱼和一小袋米。；-260 琴弦已经撑到极限，还是换了新的。；-3500 送修南溪巷旧钢琴",
+    "物价基本平稳",
+    "近期目标/欲望：\n- 手工红木小提琴，约 100000 元，状态 saving，欲望 0.82，理性阻力 0.74。它仍然很想要，但这份想要正在限制今天的消费。\n- 四重奏谱台灯，约 2800 元，状态 watching，欲望 0.55，理性阻力 0.60。不是一个人能决定的事。她在等合适的人。",
+    "重要物品：\n- 黑色演出服: 状态 worn/0.72，情感价值 0.46，维修约 900 元。\n- 常用小提琴: 状态 normal/0.78，情感价值 0.94，维修约 6000 元。",
+    "近期余韵：\n- goal_lifecycle 0.55: 《手工红木小提琴》进入存钱和限制消费状态。她会少一点随手花钱，把欲望压进预算里。\n- expense 0.45: 她讨厌这种被小东西逼着消费的感觉。\n- income 0.45: 钱到账很轻，但肩颈沉了一点。\n- income 0.45: 她想退回去，但手指停在屏幕上很久，最后按了收款。",
+    "当前曲目库6首。曲目月光最近在练，已有一定基础但不完美。\n技能: violin_skill=62, conducting_skill=55, teaching_skill=48, music_theory=70, improvisation=30",
+    "练了贝多芬的F大调春天奏鸣曲 Op.24，还在打磨，有些段落已经顺了",
+    "天气：大雪。雪从早上开始下，到下午已经积了半尺厚",
+    "天黑得晚，傍晚延长得像偷来的时间。空调声此起彼伏，荷塘的蛙鸣从傍晚一直到深夜。琴房不开空调没法待，开了又有低频震动。",
+    "醒来后烧水泡茶，翻了翻手机消息",
+    "林姨端过来的时候碗底压了一片薄荷叶。汤还是热的。",
+    "送修南溪巷旧钢琴",
+    "傍晚，雪从早上开始下，到下午已经积了半尺厚",
+    "下班太晚，懒得赶回南溪巷，就在二十三楼小寝室过夜，看楼下夜市和酒吧街亮到很晚",
+    "谢老头说'我家那鱼塘今年还行，你拿点去'，给了几条鱼和一小袋米。",
+    "琴弦已经撑到极限，还是换了新的。",
+    "弗洛洛主动接受了「送修南溪巷旧钢琴」。这件事对关系或后续安排有压力，她决定先接住一次。"
+  ],
+  "rag_refs": [
+    "[2026-07-01] 邱姐 的日常变化: 邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。 她问弗洛洛要不要顺手看几页，钱不多，但边界很清楚，今天看完今天结束。",
+    "[2026-07-02] 邱姐 的日常变化: 邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。 复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。",
+    "[2026-07-01] 陈理人 的日常变化: 陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。 他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。",
+    "[2026-06-21] 陈理人 的日常变化: 陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。 他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。",
+    "[2026-07-02] 江尽老师 的日常变化: 江尽老师今天在巷口小学排孩子合唱，旧谱架又坏了一个。 她问弗洛洛能不能下周来做一节很短的小提琴示范课，孩子们会很安静地听。"
+  ],
+  "npc_mentions_today": [
+    "npc_aunt_lin"
+  ]
+}

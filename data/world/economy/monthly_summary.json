@@ -1,0 +1,23 @@
+{
+  "2026-06": {
+    "income": 0,
+    "expense": 1625.0,
+    "by_category": {
+      "food": -440.0,
+      "transport": -40.0,
+      "expense": -1145.0
+    }
+  },
+  "2026-07": {
+    "income": 3250.0,
+    "expense": 8042.0,
+    "by_category": {
+      "food": -330.0,
+      "transport": -54.0,
+      "expense": -538.0,
+      "income": 3250.0,
+      "instrument_repair": -7000.0,
+      "art_material": -120.0
+    }
+  }
+}

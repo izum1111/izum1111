@@ -1,0 +1,268 @@
+{
+  "now": "2026-07-02 20:25",
+  "date": "2026-07-02",
+  "location": "城里二十三楼小寝室",
+  "activity": "下班太晚，懒得赶回南溪巷，就在二十三楼小寝室过夜，看楼下夜市和酒吧街亮到很晚",
+  "public_status": "弗洛洛 | 城里过夜",
+  "mood_state": {
+    "base_mood": "平静",
+    "surface_mood": "怀念",
+    "hidden_mood": "脑子里还排着几件待处理的事",
+    "dominant_pressure": "安排",
+    "afterglow": "《手工红木小提琴》进入存钱和限制消费状态。她会少一点随手花钱，把欲望压进预算里。",
+    "energy": 0.828,
+    "tone_guidance": "回复克制、准确。 回复会偏实际，先处理下一步。 如果聊到安排，会自然提到还没决定。",
+    "private_thought": "送修南溪巷旧钢琴还在等一个清楚的回答。"
+  },
+  "energy": 0.828,
+  "financial_pressure": 0.20199999999999996,
+  "work_fatigue": 0.16,
+  "tone_guidance": "回复克制、准确。 回复会偏实际，先处理下一步。 如果聊到安排，会自然提到还没决定。",
+  "private_thought": "送修南溪巷旧钢琴还在等一个清楚的回答。",
+  "affect_context": {
+    "date": "2026-07-02",
+    "scores": {
+      "tension": 1.0,
+      "fatigue": 0.351671387479421,
+      "money_worry": 1.0,
+      "longing": 1.0,
+      "warmth": 1.0,
+      "social_load": 1.0,
+      "quiet_need": 0.43136244314172933,
+      "focus": 0.2225372477871357
+    },
+    "dominant": "tension",
+    "dominant_label": "紧绷",
+    "summary": "最近的注意力还停在要处理的事情上。",
+    "base_mood_hint": "平静",
+    "hidden_hint": "脑子里还排着几件待处理的事",
+    "pressure_hint": "安排",
+    "tone_note": "回复会偏实际，先处理下一步。",
+    "private_echo": "泉发来一张新的演出海报，没有催她，只说也许她会想看。",
+    "anchors": [
+      {
+        "id": "fdd8e4507dcc03c7",
+        "date": "2026-07-02",
+        "kind": "收入",
+        "text": "凉临时加了一节课，下课时把课费转了过来。：+600 元",
+        "weight": 0.06666666666666667,
+        "expires_at": "2026-07-05"
+      },
+      {
+        "id": "6623e38c0af48ff2",
+        "date": "2026-07-02",
+        "kind": "机会",
+        "text": "送修南溪巷旧钢琴还在等回复。",
+        "weight": 0.18870000000000003,
+        "expires_at": "2026-07-05"
+      },
+      {
+        "id": "002996e80037b1af",
+        "date": "2026-07-02",
+        "kind": "收入",
+        "text": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。：+1800 元",
+        "weight": 0.2,
+        "expires_at": "2026-07-05"
+      },
+      {
+        "id": "353dc7b46d7cc9f2",
+        "date": "2026-07-02",
+        "kind": "deferred_opportunity",
+        "text": "她暂时没有决定「送修南溪巷旧钢琴」。截止到 2026-07-04，她还可以再想一晚。",
+        "weight": 0.2517,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "5c1ed1fa11a6025a",
+        "date": "2026-07-02",
+        "kind": "目标",
+        "text": "四重奏谱台灯还在心里占着位置。不是一个人能决定的事。她在等合适的人。",
+        "weight": 0.276,
+        "expires_at": "2026-07-07"
+      },
+      {
+        "id": "d62a605215cad3b1",
+        "date": "2026-07-02",
+        "kind": "friend_afterglow",
+        "text": "有人把邀请说得像顺路，反而让她更容易答应。",
+        "weight": 0.34,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "c5bd1d66b5743927",
+        "date": "2026-07-02",
+        "kind": "目标",
+        "text": "手工红木小提琴还在心里占着位置。它仍然很想要，但这份想要正在限制今天的消费。",
+        "weight": 0.3772,
+        "expires_at": "2026-07-07"
+      },
+      {
+        "id": "e5684ae2798772e5",
+        "date": "2026-07-02",
+        "kind": "支出",
+        "text": "送修南溪巷旧钢琴：-3500 元",
+        "weight": 0.38,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "4e2935744ddf97d7",
+        "date": "2026-07-02",
+        "kind": "boundary_pressure",
+        "text": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+        "weight": 0.42,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "826164f246d8f1cd",
+        "date": "2026-07-02",
+        "kind": "泉",
+        "text": "泉转了一笔钱过来，备注写'上次说好的演出分成'，其实没有分成这回事。",
+        "weight": 0.5,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "025eb0a8b3944fe3",
+        "date": "2026-07-02",
+        "kind": "goal_lifecycle",
+        "text": "《手工红木小提琴》进入存钱和限制消费状态。她会少一点随手花钱，把欲望压进预算里。",
+        "weight": 0.5483,
+        "expires_at": "2026-07-06"
+      },
+      {
+        "id": "3d4ad8abdfc559b1",
+        "date": "2026-07-02",
+        "kind": "泉",
+        "text": "泉发来一张新的演出海报，没有催她，只说也许她会想看。",
+        "weight": 0.62,
+        "expires_at": "2026-07-06"
+      }
+    ]
+  },
+  "active_goals": [
+    {
+      "id": "goal_hongmu_violin",
+      "name": "手工红木小提琴",
+      "price": 100000.0,
+      "kind": "instrument",
+      "desire": 0.82,
+      "rational_resistance": 0.74,
+      "status": "saving",
+      "created_at": "2026-06-18",
+      "expires_at": "",
+      "story_ref": "item_hongmu_violin_story",
+      "progress_note": "它仍然很想要，但这份想要正在限制今天的消费。",
+      "metadata": {
+        "seen_count": 3,
+        "last_reviewed": "2026-07-02",
+        "restraint_level": 0.279,
+        "days_in_considering": 1,
+        "days_in_saving": 1
+      }
+    },
+    {
+      "id": "goal_quartet_music_stand",
+      "name": "四重奏谱台灯",
+      "price": 2800.0,
+      "kind": "instrument",
+      "desire": 0.55,
+      "rational_resistance": 0.6,
+      "status": "watching",
+      "created_at": "2026-07-02",
+      "expires_at": "",
+      "story_ref": "",
+      "progress_note": "不是一个人能决定的事。她在等合适的人。",
+      "metadata": {
+        "seen_count": 1,
+        "last_reviewed": "2026-07-02",
+        "restraint_level": 0.033
+      }
+    }
+  ],
+  "active_opportunities": [
+    {
+      "id": "ef5367a81202bd0c",
+      "title": "送修南溪巷旧钢琴",
+      "kind": "instrument_repair",
+      "starts_at": "2026-07-01",
+      "expires_at": "2026-07-06",
+      "cost": 3500.0,
+      "income": 0.0,
+      "fatigue": 0.08,
+      "desire": 0.6275,
+      "pressure": 0.555,
+      "source": "planner_asset_maintenance",
+      "status": "active",
+      "description": "南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。",
+      "metadata": {
+        "asset_id": "asset_old_piano",
+        "repair_condition_delta": 0.18
+      }
+    },
+    {
+      "id": "fd15195b07cf24ad",
+      "title": "送修南溪巷旧钢琴",
+      "kind": "instrument_repair",
+      "starts_at": "2026-07-02",
+      "expires_at": "2026-07-07",
+      "cost": 3500.0,
+      "income": 0.0,
+      "fatigue": 0.08,
+      "desire": 0.6275,
+      "pressure": 0.555,
+      "source": "planner_asset_maintenance",
+      "status": "active",
+      "description": "南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。",
+      "metadata": {
+        "asset_id": "asset_old_piano",
+        "repair_condition_delta": 0.18
+      }
+    }
+  ],
+  "recent_consequences": [
+    {
+      "id": "673c5d3b1751d111",
+      "date": "2026-07-01",
+      "kind": "friend_afterglow",
+      "intensity": 0.34,
+      "text": "有人把邀请说得像顺路，反而让她更容易答应。",
+      "expires_at": "2026-07-02",
+      "tags": [
+        "friend",
+        "food"
+      ],
+      "metadata": {}
+    },
+    {
+      "id": "4e224a5f8b50ecfa",
+      "date": "2026-07-01",
+      "kind": "boundary_pressure",
+      "intensity": 0.42,
+      "text": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+      "expires_at": "2026-07-03",
+      "tags": [
+        "patron",
+        "boundary"
+      ],
+      "metadata": {}
+    },
+    {
+      "id": "bb336814383e0b74",
+      "date": "2026-07-01",
+      "kind": "goal_lifecycle",
+      "intensity": 0.5483,
+      "text": "《手工红木小提琴》进入存钱和限制消费状态。她会少一点随手花钱，把欲望压进预算里。",
+      "expires_at": "2026-07-03",
+      "tags": [
+        "goal",
+        "saving"
+      ],
+      "metadata": {}
+    }
+  ],
+  "rag_context": [
+    "[2026-07-02] 陆伯 的日常变化: 旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。 旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。",
+    "[2026-07-01] 陆伯 的日常变化: 旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。 旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。",
+    "[2026-07-02] 范师傅 的日常变化: 常开南溪巷到澄桥城区那班车，知道弗洛洛有时宁愿走路也不想挤车。 公交从澄桥城区开回南溪巷时，车窗上晃过去一片商场灯和水田黑影。",
+    "[2026-07-01] 范师傅 的日常变化: 常开南溪巷到澄桥城区那班车，知道弗洛洛有时宁愿走路也不想挤车。 公交从澄桥城区开回南溪巷时，车窗上晃过去一片商场灯和水田黑影。"
+  ]
+}

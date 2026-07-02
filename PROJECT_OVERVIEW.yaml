@@ -1,0 +1,759 @@
+# =============================================================================
+# phrolova_life_sim — 结构化全景图
+# 自动生成时间: 2026-06-26
+# 总代码行数: 17,641 (57 个 .py 文件)
+# TODO/FIXME: 0
+# =============================================================================
+
+meta:
+  name: phrolova_life_sim
+  version: 2.3.0
+  author: PhrolovaDev
+  description: "LLM驱动的日记生成、闭合小世界、当前状态注入、AstrBot Pages 管理面板、桌面观察窗"
+  world_version: 3.0.0-alpha
+  total_py_files: 57
+  total_py_lines: 17641
+
+# =============================================================================
+# 一、目录树与文件职责
+# =============================================================================
+directory_tree:
+  # ---- 顶层入口 ----
+  main.py:
+    lines: 1793
+    role: "插件核心 — PhrolovaLifeSim(Star) 类，注册 AstrBot 星标，处理消息/日记/上下文注入/昵称/软禁"
+  __init__.py:
+    lines: 4
+    role: "空包标记"
+  metadata.yaml:
+    role: "AstrBot 插件元数据"
+  _conf_schema.json:
+    role: "面板配置表单 schema"
+
+  # ---- 核心管家 ----
+  calendar_manager.py:
+    lines: 261
+    role: "日历事件管理 — 增删查日历事件、月/周视图、模板筛选、日记上下文"
+  context_manager.py:
+    lines: 183
+    role: "对话上下文管理器 — 记录/压缩/注入近期、中期、旧对话; CookieBot 模式构建"
+  diary_generator.py:
+    lines: 173
+    role: "日记读写 — DiaryEntry 存取、搜索、删除，LLM 输出清洗与校验"
+  nickname_manager.py:
+    lines: 84
+    role: "昵称管理 — 根据日历/状态随机选今日昵称"
+  schedule_manager.py:
+    lines: 332
+    role: "日程管理 — 长期 ScheduleEntry（多日计划）、日期范围查询、自动从模板生成"
+  var_libs.py:
+    lines: 341
+    role: "变量库管理 — VarLib CRUD、随机抽样（天气/食物/心情/地点/职业等 30+ 库）"
+  plugin_settings.py:
+    lines: 140
+    role: "运行时配置 — DEFAULT_PLUGIN_CONFIG、deep_merge、get_path、PRESETS(strict/standard/relaxed)"
+  validate_data.py:
+    lines: 87
+    role: "数据校验工具"
+
+  # ---- API 网关 ----
+  pages_api.py:
+    lines: 1645
+    role: "HTTP API 网关 — 75+ REST 端点，连接前端 Dashboard 与 life_core 子系统"
+
+  # ---- 生活核心引擎 (life_core/) 共 46 个模块 ----
+  life_core/config.py:
+    lines: 73
+    role: "世界常量 — 财富阈值、价格表、市场指数、心情权重、RAG限制、时间线默认"
+  life_core/models.py:
+    lines: 400
+    role: "数据模型 — WorldState, MoodState, TimelineBlock, Goal, Asset, NPC, Opportunity, Consequence, RAGEntry, LifeSnapshot, CurrentSnapshot, LedgerEntry"
+  life_core/storage.py:
+    lines: 103
+    role: "持久化层 — JsonStore (read_json/write_json/update_json/jsonl), stable_id"
+  life_core/clock.py:
+    lines: 65
+    role: "内置时钟 — now(), today(), parse_date(), add_days(), date_range(), period_of_day()"
+
+  life_core/system.py:
+    lines: 612
+    role: "世界系统总控 — LifeCoreSystem: 整合所有子系统, tick/simulate, 健康检查, 备份, RAG, NPC重命名, 机会接受/拒绝, 日记/聊天注入"
+  life_core/simulator.py:
+    lines: 904
+    role: "每日模拟器 — DailySimulator: 构建 Timeline, 派生心情, 自动决策机会, 生成日记种子"
+  life_core/world_tick.py:
+    lines: 786
+    role: "世界推进引擎 — WorldTick: 运行每日变化(deterministic + LLM), 解析LLM输出, 应用间接影响, 历史记录"
+  life_core/diary_context.py:
+    lines: 149
+    role: "日记上下文构建器 — DiaryContextBuilder: 组装世界状态/时间线/情感/经济/NPC/RAG 文本"
+
+  life_core/affect.py:
+    lines: 418
+    role: "情感积分板 — AffectManager: 多维度打分(安全/归属/掌控/意义/自由/活力), 衰减, 事件锚点, 世界压力"
+  life_core/economy.py:
+    lines: 265
+    role: "经济管理 — EconomyManager: 记账/预算/财富层级/日常消费/月度汇总"
+  life_core/events.py:
+    lines: 844
+    role: "事件引擎 — EventEngine: 每日随机事件, 待决选择, 模板权重调整, 经济/健康/社交/职业事件"
+  life_core/goals.py:
+    lines: 700
+    role: "目标管理 — GoalManager: 目标生命周期(看上→犹豫→限制消费→预约→购买→满足/后悔), 预算锁定"
+  life_core/opportunities.py:
+    lines: 174
+    role: "机会管理 — OpportunityManager: 接受/拒绝/过期, 按财富状态排序"
+  life_core/planner.py:
+    lines: 200
+    role: "规划器 — Planner: 根据状态种子机会, 生成维护任务, 未来14天日程规划"
+  life_core/consequences.py:
+    lines: 74
+    role: "后果管理 — ConsequenceManager: 活跃后果追踪, 过期清理, 剧本注入"
+  life_core/crisis.py:
+    lines: 107
+    role: "危机管理 — CrisisManager: 检测触发条件, 紧急任务生成, 情感影响"
+  life_core/current_state.py:
+    lines: 178
+    role: "当前状态引擎 — CurrentStateEngine: 生成 CurrentSnapshot(人在哪/做什么/心情/压力/公开状态)"
+  life_core/impact_resolver.py:
+    lines: 470
+    role: "影响解析器 — ImpactResolver: 归一化世界变更, 评分为直接/间接影响, 限制变更数量"
+  life_core/health.py:
+    lines: 236
+    role: "健康管理 — HealthManager(眼疲劳/手疲劳/睡眠) + WorldHealthChecker(完整性校验+备份)"
+  life_core/assets.py:
+    lines: 201
+    role: "资产管理 — AssetManager: 获取/损耗/维修资产, 维护需求检查"
+  life_core/music.py:
+    lines: 160
+    role: "音乐系统 — MusicManager: 曲目库/练习/里程碑/技能衰减/情感向量"
+  life_core/social_life.py:
+    lines: 83
+    role: "社交生活 — 手机浏览/城市流言/每日上下文, NPC 关系矩阵"
+  life_core/network.py:
+    lines: 119
+    role: "社交网络 — NetworkManager: 声誉/频道变化, 人情债/人情, 最强连接"
+  life_core/story_chains.py:
+    lines: 189
+    role: "故事链 — StoryChainManager: 分支叙事, N步推进, 动态弧线生成"
+  life_core/locations.py:
+    lines: 273
+    role: "地点管理 — LocationManager: 地点CRUD, 变更记录, 标签检索"
+  life_core/market.py:
+    lines: 88
+    role: "市场管理 — MarketManager: 价格指数调整, 分类查询"
+  life_core/work.py:
+    lines: 476
+    role: "工作管理 — WorkManager: 疲劳累积/恢复, 工作模板选择, 赚钱机会, 休息保护"
+  life_core/dreams.py:
+    lines: 87
+    role: "梦境生成 — DreamGenerator: 基于情感触发, 生成剧本风格的梦"
+  life_core/seasons.py:
+    lines: 106
+    role: "季节管理 — SeasonManager: 24节气映射, 季节感官/活动/食物线索"
+  life_core/weather.py:
+    lines: 240
+    role: "天气管理 — WeatherManager: 随机天气生成, 极端天气及余波, 户外影响"
+  life_core/annual_rhythm.py:
+    lines: 81
+    role: "年度节律 — 法定假日/节气/个人纪念日/生日"
+  life_core/calendar_events.py:
+    lines: 112
+    role: "日历事件提供者 — CalendarEventProvider: 星期/周末/节日/节气区块"
+  life_core/user_interaction.py:
+    lines: 78
+    role: "用户交互 — UserInteraction: 处理建议/收礼/触发事件"
+  life_core/memory_sync.py:
+    lines: 92
+    role: "记忆同步 — WorldMemorySync: 世界记忆 → LivingMemory 同步"
+
+  life_core/npc.py:
+    lines: 1186
+    role: "NPC管理 — NPCManager: NPC CRUD, 每日故事更新, 对话生成, 情感状态, 关系记录"
+  life_core/npc_diary_pipeline.py:
+    lines: 352
+    role: "NPC日记流水线 — NPCDiaryPipeline: 每日触发/移动/生成/保存 NPC 日记"
+  life_core/npc_encounter.py:
+    lines: 121
+    role: "NPC遭遇 — NPCMeetSystem: 基于格子的邂逅, 漫游NPC相遇"
+  life_core/npc_event_library.py:
+    lines: 277
+    role: "NPC事件库 — NPCEventLibrary: 每个NPC的事件模板库, 加权随机; DailyActivityLibrary: 每日活动模板"
+  life_core/npc_outline_manager.py:
+    lines: 164
+    role: "NPC大纲管理 — OutlineManager: 设定今天/明天/联合大纲; OutlineCoordinator: 协调多NPC叙事"
+  life_core/grid_map.py:
+    lines: 599
+    role: "网格地图 — Building/GridCell/GridMapManager: 城市6x6网格, 曼哈顿距离, ASCII渲染, NPC位置"
+  life_core/rag_store.py:
+    lines: 262
+    role: "RAG记忆库 — RAGStore: 条目存储/搜索/压缩, TF-IDF索引"
+  life_core/rag_index.py:
+    lines: 27
+    role: "RAG索引 — RAGIndex: 重建/统计"
+  life_core/summarizer.py:
+    lines: 74
+    role: "世界摘要 — WorldSummarizer: 按种类汇总RAG, 构建 world_digest"
+  life_core/livingmemory_bridge.py:
+    lines: 206
+    role: "LivingMemory桥 — LivingMemoryBridge: 与 LivingMemory 插件交互, 版本探测, 格式化结果"
+  life_core/prompt_builder.py:
+    lines: 149
+    role: "提示词构建 — PromptBuilder: 读模板文件, 构建日记/聊天注入/世界推进 prompt"
+
+  # ---- 前端 ----
+  pages/dashboard/index.html:
+    role: "WebUI 管理面板主页"
+  pages/dashboard/assets/app.js:
+    role: "Dashboard 前端逻辑"
+  pages/dashboard/assets/style.css:
+    role: "Dashboard 样式"
+  pages/questionnaire/index.html:
+    role: "性格问卷页面"
+
+  # ---- 桌面观察窗 ----
+  desktop_window/main.js:
+    role: "Electron 主进程, 创建桌面窗口"
+  desktop_window/preload.js:
+    role: "Electron 预加载脚本"
+  desktop_window/renderer/index.html:
+    role: "桌面观察窗 HTML"
+  desktop_window/renderer/app.js:
+    role: "桌面观察窗渲染逻辑"
+  desktop_window/renderer/style.css:
+    role: "桌面观察窗样式"
+  desktop_window/package.json:
+    role: "Electron 项目配置 (electron 依赖)"
+
+  # ---- 提示词库 ----
+  prompts/phrolova_core.txt:
+    role: "核心人格提示词"
+  prompts/phrolova_core_v2.txt:
+    role: "核心人格提示词 v2"
+  prompts/current_chat_state.txt:
+    role: "当前状态注入模板"
+  prompts/current_chat_state_v2.txt:
+    role: "当前状态注入模板 v2"
+  prompts/diary_writer.txt:
+    role: "日记生成提示词"
+  prompts/diary_writer_v2.txt:
+    role: "日记生成提示词 v2"
+  prompts/world_tick.txt:
+    role: "世界推进 LLM 提示词"
+  prompts/npc_update.txt:
+    role: "NPC 更新提示词"
+  prompts/npc_update_v2.txt:
+    role: "NPC 更新提示词 v2"
+  prompts/dialogue_guide.txt:
+    role: "对话引导"
+  prompts/phrases_reference.txt:
+    role: "句式参考库"
+  prompts/sensory_guide.txt:
+    role: "感官描写指南"
+  prompts/opportunity_gen.txt:
+    role: "机会生成提示词"
+  prompts/npc/:
+    role: "各NPC独立日记提示词"
+
+  # ---- 数据存储 ----
+  data/world/:
+    role: "世界状态持久化 — state.json, current_snapshot.json, settings.json, world_history.json"
+  data/world/npcs/:
+    role: "NPC数据 — npcs.json, profiles.json, relationships.json, storylines.json, daily_story_log.json"
+  data/world/economy/:
+    role: "经济数据 — ledger.json, budgets.json, monthly_summary.json"
+  data/world/rag/:
+    role: "RAG记忆 — entries.jsonl, index.json, summaries.json, compactions.json"
+  data/world/affect/:
+    role: "情感数据 — state.json, history.json"
+  data/world/events/:
+    role: "事件数据 — history.json, pending_choices.json, templates.json"
+  data/world/goals/:
+    role: "目标数据 — goals.json, goal_history.json, lifecycle_log.json"
+  data/world/grid_map/:
+    role: "网格地图数据"
+  data/world/weather/:
+    role: "天气事件记录"
+  data/world/work/:
+    role: "工作疲劳 — fatigue_state.json, fatigue_history.json, rest_log.json"
+  data/world/assets/:
+    role: "资产数据"
+  data/world/consequences/:
+    role: "后果追踪"
+  data/world/opportunities/:
+    role: "机会管理 — active/accepted/declined/expired"
+  data/context/:
+    role: "对话上下文记录"
+  data/diary/:
+    role: "日记 JSON 文件 (按日期)"
+  data/schedule/:
+    role: "日程事件 JSON"
+  data/var_libs/:
+    role: "30+ 变量库 (天气/食物/心情/地点/职业...)"
+  data/calendar.json:
+    role: "日历事件"
+  data/event_library.json:
+    role: "事件模板库"
+  data/holidays.json:
+    role: "节假日列表"
+  data/schedule_templates.json:
+    role: "日程模板库"
+
+  # ---- 性格类型 ----
+  personality_types/:
+    role: "8种性格类型文档 (守望者/筑墙者/拾穗者/寻美者/熔炉者/游牧者/引航者/雾中舟)"
+
+  # ---- 文档 ----
+  docs_v3_architecture.md:
+    role: "v3 架构文档"
+  docs_world_overview.md:
+    role: "世界概览"
+  docs_modification_taskbook.md:
+    role: "修改任务书"
+  docs_npc_world_restructure.md:
+    role: "NPC世界重构"
+  docs_npc_world_restructure_v2.md:
+    role: "NPC世界重构 v2"
+  docs_requirement_audit.md:
+    role: "需求审计"
+  docs_significant_npc_taskbook.md:
+    role: "重要NPC任务书"
+
+# =============================================================================
+# 二、配置系统
+# =============================================================================
+configuration:
+  plugin_defaults:
+    world_core:
+      enable_current_state_injection: true
+      use_v3_diary_generation: true
+    startup:
+      startup_tick_days: 2
+      generate_yesterday_diary_on_startup: true
+      sync_livingmemory_on_startup: true
+      livingmemory_sync_limit: 20
+    automation:
+      auto_llm_world_tick: false
+    economy:
+      base_balance: 100000
+      comfort_balance: 100000
+      safety_reserve: 60000
+      wealthy_balance: 200000
+    simulation:
+      enable_npc_daily_storylines: true
+      enable_goal_lifecycle: true
+      enable_auto_opportunity_choice: true
+      enable_daily_random_events: true
+    fatigue:
+      rest_fatigue_threshold: 0.72
+      rest_energy_threshold: 0.28
+      rest_debt_threshold: 0.68
+      max_work_streak: 3
+      natural_recovery_quality: 0.08
+      forced_recovery_quality: 0.26
+      deep_recovery_quality: 0.34
+    rag:
+      enable_rag_compaction: true
+      compact_max_entries: 260
+      compact_keep_recent: 140
+      compact_min_importance: 0.78
+    pages:
+      allow_world_actions: true
+      default_rag_limit: 16
+      default_npc_story_limit: 18
+  config_presets:
+    - strict
+    - standard
+    - relaxed
+
+  world_constants:
+    wealth_bands:
+      - [贫穷, 0, 10000]
+      - [紧张, 10000, 30000]
+      - [谨慎, 30000, 80000]
+      - [正常, 80000, 130000]
+      - [宽裕, 130000, 200000]
+      - [富有, 200000, 10000000]
+    price_table:
+      simple_meal: 28
+      normal_meal: 68
+      restaurant_meal: 220
+      tea_or_coffee: 32
+      subway: 6
+      taxi_short: 42
+      taxi_rain: 75
+      train_ticket: 360
+      concert_ticket: 680
+      hotel_night: 420
+      violin_string: 260
+      instrument_repair_small: 900
+      instrument_repair_major: 6000
+      sheet_music: 120
+    mood_weights:
+      money_pressure: 0.25
+      work_fatigue: 0.25
+      afterglow: 0.18
+      current_activity: 0.2
+      goals: 0.12
+    timeline_defaults:
+      wake: "08:20"
+      morning_start: "09:00"
+      noon: "12:00"
+      afternoon: "14:00"
+      evening: "18:30"
+      night: "22:30"
+    limits:
+      rag_max_results: 6
+      rag_entry_char_limit: 900
+      world_changes: 5
+      direct_impacts: 3
+      economic_events: 3
+      opportunities: 3
+      npc_updates: 4
+
+# =============================================================================
+# 三、公开接口清单 — 类 (classes)
+# =============================================================================
+public_classes:
+  plugin_entry:
+    - { class: PhrolovaLifeSim, base: Star, file: main.py:33, role: "AstrBot 插件入口，处理消息/日记/上下文注入/昵称/软禁" }
+
+  managers_top:
+    - { class: CalendarManager, file: calendar_manager.py:18, role: "日历事件CRUD+月/周视图+模板生成" }
+    - { class: ContextManager, file: context_manager.py:41, role: "对话上下文记录/压缩/注入" }
+    - { class: DiaryGenerator, file: diary_generator.py:35, role: "日记读写/搜索/删除" }
+    - { class: NicknameManager, file: nickname_manager.py:45, role: "每日昵称选取" }
+    - { class: ScheduleManager, file: schedule_manager.py:75, role: "多日日程管理" }
+    - { class: VarLib, file: var_libs.py:38, role: "单个变量库CRUD" }
+    - { class: VarLibManager, file: var_libs.py:134, role: "30+变量库总控" }
+
+  life_core_core:
+    - { class: LifeCoreSystem, file: life_core/system.py:55, role: "世界总控，整合所有子系统" }
+    - { class: DailySimulator, file: life_core/simulator.py:35, role: "每日模拟器" }
+    - { class: WorldTick, file: life_core/world_tick.py:34, role: "世界推进引擎" }
+    - { class: CurrentStateEngine, file: life_core/current_state.py:21, role: "当前状态实时计算" }
+    - { class: DiaryContextBuilder, file: life_core/diary_context.py:8, role: "日记上下文组装" }
+    - { class: PromptBuilder, file: life_core/prompt_builder.py:15, role: "提示词模板构建" }
+    - { class: ImpactResolver, file: life_core/impact_resolver.py:16, role: "世界变更归一化+评分" }
+
+  life_core_systems:
+    - { class: AffectManager, file: life_core/affect.py:30, role: "多维度情感积分板" }
+    - { class: EconomyManager, file: life_core/economy.py:17, role: "经济管理+记账" }
+    - { class: EventEngine, file: life_core/events.py:433, role: "随机事件+待决选择" }
+    - { class: GoalManager, file: life_core/goals.py:226, role: "目标生命周期管理" }
+    - { class: OpportunityManager, file: life_core/opportunities.py:13, role: "机会管理" }
+    - { class: Planner, file: life_core/planner.py:17, role: "规划器" }
+    - { class: ConsequenceManager, file: life_core/consequences.py:12, role: "后果追踪" }
+    - { class: CrisisManager, file: life_core/crisis.py:36, role: "危机检测" }
+    - { class: AssetManager, file: life_core/assets.py:51, role: "资产管理" }
+    - { class: MusicManager, file: life_core/music.py:45, role: "音乐系统" }
+    - { class: SocialLifeManager, file: life_core/social_life.py:36, role: "社交生活" }
+    - { class: NetworkManager, file: life_core/network.py:28, role: "社交网络" }
+    - { class: StoryChainManager, file: life_core/story_chains.py:84, role: "故事链" }
+    - { class: LocationManager, file: life_core/locations.py:193, role: "地点管理" }
+    - { class: MarketManager, file: life_core/market.py:13, role: "市场价格" }
+    - { class: WorkManager, file: life_core/work.py:173, role: "工作疲劳+休息" }
+    - { class: DreamGenerator, file: life_core/dreams.py:42, role: "梦境生成" }
+    - { class: UserInteraction, file: life_core/user_interaction.py:16, role: "用户交互处理" }
+    - { class: WorldHealthChecker, file: life_core/health.py:116, role: "世界完整性检查+备份" }
+    - { class: HealthManager, file: life_core/health.py:24, role: "健康管理" }
+
+  life_core_world:
+    - { class: WeatherManager, file: life_core/weather.py:17, role: "随机天气生成" }
+    - { class: SeasonManager, file: life_core/seasons.py:13, role: "24节气+季节映射" }
+    - { class: CalendarEventProvider, file: life_core/calendar_events.py:41, role: "日历事件提供" }
+    - { class: LifeClock, file: life_core/clock.py:10, role: "内置时钟" }
+    - { class: WorldSummarizer, file: life_core/summarizer.py:15, role: "世界摘要" }
+    - { class: WorldMemorySync, file: life_core/memory_sync.py:13, role: "LivingMemory同步" }
+    - { class: LivingMemoryBridge, file: life_core/livingmemory_bridge.py:28, role: "LivingMemory桥接" }
+
+  life_core_npc:
+    - { class: NPCManager, file: life_core/npc.py:413, role: "NPC完整管理" }
+    - { class: NPCDiaryPipeline, file: life_core/npc_diary_pipeline.py:68, role: "NPC日记流水线" }
+    - { class: NPCMeetSystem, file: life_core/npc_encounter.py:47, role: "NPC遭遇系统" }
+    - { class: NPCEventLibrary, file: life_core/npc_event_library.py:24, role: "NPC事件模板库" }
+    - { class: DailyActivityLibrary, file: life_core/npc_event_library.py:230, role: "每日活动模板" }
+    - { class: OutlineManager, file: life_core/npc_outline_manager.py:33, role: "NPC大纲管理" }
+    - { class: OutlineCoordinator, file: life_core/npc_outline_manager.py:139, role: "多NPC叙事协调" }
+    - { class: GridMapManager, file: life_core/grid_map.py:455, role: "城市网格地图" }
+
+  life_core_storage:
+    - { class: JsonStore, file: life_core/storage.py:19, role: "JSON/JSONL持久化" }
+    - { class: RAGStore, file: life_core/rag_store.py:20, role: "RAG记忆库" }
+    - { class: RAGIndex, file: life_core/rag_index.py:11, role: "RAG索引" }
+
+  data_models:
+    - { class: WorldState, file: life_core/models.py:26, role: "世界状态" }
+    - { class: MoodState, file: life_core/models.py:89, role: "心情状态" }
+    - { class: TimelineBlock, file: life_core/models.py:113, role: "时间线区块" }
+    - { class: Goal, file: life_core/models.py:143, role: "目标" }
+    - { class: Asset, file: life_core/models.py:179, role: "资产" }
+    - { class: NPC, file: life_core/models.py:209, role: "NPC" }
+    - { class: Opportunity, file: life_core/models.py:279, role: "机会" }
+    - { class: Consequence, file: life_core/models.py:319, role: "后果" }
+    - { class: RAGEntry, file: life_core/models.py:347, role: "RAG条目" }
+    - { class: LifeSnapshot, file: life_core/models.py:375, role: "每日快照" }
+    - { class: CurrentSnapshot, file: life_core/models.py:417, role: "当前快照" }
+    - { class: LedgerEntry, file: life_core/models.py:59, role: "账本条目" }
+    - { class: Building, file: life_core/grid_map.py:21, role: "建筑物" }
+    - { class: GridCell, file: life_core/grid_map.py:55, role: "网格单元" }
+    - { class: DiaryEntry, file: diary_generator.py:17, role: "日记条目" }
+    - { class: ConversationRecord, file: context_manager.py:15, role: "对话记录" }
+    - { class: ScheduleEntry, file: schedule_manager.py:18, role: "日程条目" }
+
+# =============================================================================
+# 四、API 端点清单 (pages_api.py — 75+ 个)
+# =============================================================================
+api_endpoints:
+  diary:
+    - api_diary_dates         # 获取所有日记日期
+    - api_diary_read          # 读取指定日期日记
+    - api_diary_search        # 搜索日记
+    - api_diary_delete        # 删除单篇日记
+    - api_diary_delete_many   # 批量删除日记
+    - api_diary_clear         # 清空所有日记
+
+  var_libs:
+    - api_varlibs_list        # 列出所有变量库
+    - api_varlibs_view        # 查看变量库内容
+    - api_varlibs_manage      # 管理变量库 (增删改)
+
+  calendar:
+    - api_calendar_view       # 查看月历
+    - api_calendar_manage     # 管理日历事件
+    - api_calendar_clear      # 清空日历
+    - api_calendar_delete_many # 批量删除事件
+
+  schedule:
+    - api_schedule_list       # 列出日程
+    - api_schedule_detail     # 日程详情
+    - api_schedule_delete     # 删除日程
+
+  world_templates:
+    - api_events_templates            # 事件模板列表
+    - api_world_event_templates       # 世界事件模板
+    - api_world_event_template_save   # 保存事件模板
+    - api_world_event_template_delete # 删除事件模板
+    - api_world_work_templates        # 工作模板
+    - api_world_work_template_save    # 保存工作模板
+    - api_world_work_template_delete  # 删除工作模板
+    - api_world_goal_templates        # 目标模板
+    - api_world_goal_template_save    # 保存目标模板
+    - api_world_goal_template_delete  # 删除目标模板
+
+  world_state:
+    - api_world_state                 # 世界状态总览
+    - api_world_current               # 当前世界快照
+    - api_world_snapshot              # 指定日期快照
+    - api_world_snapshot_dates        # 快照日期列表
+    - api_world_ledger                # 账本
+    - api_world_goals                 # 目标列表
+    - api_world_goal_lifecycle        # 目标生命周期
+    - api_world_assets                # 资产列表
+    - api_world_npcs                  # NPC列表
+    - api_world_npc_update            # 更新NPC
+    - api_world_npc_storylines        # NPC故事线
+    - api_world_npc_profile           # NPC档案
+    - api_world_fatigue               # 疲劳状态
+    - api_world_opportunities         # 机会列表
+    - api_world_choices               # 待决选择
+    - api_world_summary               # 世界摘要
+    - api_world_update_log            # 世界更新日志
+    - api_world_rag                   # RAG记忆搜索
+    - api_world_weather_today         # 今日天气
+    - api_world_weather_forecast      # 天气预报
+    - api_nickname_status             # 昵称状态
+
+  npc_map:
+    - api_npc_map                     # NPC地图
+    - api_npc_grid                    # 网格详情
+    - api_npc_important_list          # 重要NPC列表
+    - api_npc_important_add           # 添加重要NPC
+    - api_npc_important_toggle        # 切换重要NPC状态
+    - api_npc_outline_set             # 设置NPC大纲
+    - api_npc_outline_get             # 获取NPC大纲
+    - api_npc_outline_clear           # 清空NPC大纲
+    - api_npc_outline_set_joint       # 设置联合大纲
+    - api_npc_add_building            # 添加建筑
+    - api_npc_diary_read              # 读取NPC日记
+    - api_npc_event_lib               # NPC事件库
+    - api_npc_event_lib_save          # 保存事件库模板
+    - api_npc_event_lib_delete        # 删除事件库模板
+    - api_activity_lib                # 活动库
+    - api_activity_lib_save           # 保存活动模板
+    - api_activity_lib_delete         # 删除活动模板
+
+  world_actions:
+    - api_config_runtime              # 运行时配置读写
+    - api_world_opportunity_action    # 处理机会 (接受/拒绝)
+    - api_world_choice_resolve        # 解决选择
+    - api_world_tick_action           # 手动推进世界
+    - api_world_maintain_action       # 维护世界 (压缩RAG等)
+    - api_world_health                # 健康检查/修复
+    - api_world_backups               # 备份管理
+    - api_world_npc_update_action     # NPC更新动作
+    - api_world_event_template_save_action
+    - api_world_event_template_delete_action
+    - api_world_work_template_save_action
+    - api_world_work_template_delete_action
+    - api_world_goal_template_save_action
+    - api_world_goal_template_delete_action
+
+# =============================================================================
+# 五、模块依赖关系图 (核心流向)
+# =============================================================================
+dependency_flow:
+  # 顶层依赖主方向:
+  #   main.py → plugin_settings.py, pages_api.py, {所有 manager}
+  #   pages_api.py → plugin_settings.py, life_core/*
+  #
+  # life_core 内部依赖金字塔:
+  #   [基础层] storage.py, clock.py, config.py
+  #   [数据层] models.py (依赖 storage)
+  #   [子系统层] affect, economy, events, goals, npc, grid_map, weather, work, music, ...
+  #   [协调层] system.py (整合几乎所有子系统)
+  #   [执行层] simulator.py, world_tick.py (被 system.py 调用)
+
+  layer_foundation:
+    files: [life_core/storage.py, life_core/clock.py, life_core/config.py]
+    deps: []
+    description: "无依赖的基础层 — 存储、时钟、常量"
+
+  layer_models:
+    files: [life_core/models.py]
+    deps: [layer_foundation]
+    description: "所有 dataclass 数据模型"
+
+  layer_subsystems:
+    files:
+      - life_core/affect.py
+      - life_core/assets.py
+      - life_core/consequences.py
+      - life_core/crisis.py
+      - life_core/economy.py
+      - life_core/events.py
+      - life_core/goals.py
+      - life_core/grid_map.py
+      - life_core/health.py
+      - life_core/locations.py
+      - life_core/market.py
+      - life_core/music.py
+      - life_core/network.py
+      - life_core/npc.py
+      - life_core/opportunities.py
+      - life_core/planner.py
+      - life_core/rag_store.py
+      - life_core/seasons.py
+      - life_core/social_life.py
+      - life_core/story_chains.py
+      - life_core/weather.py
+      - life_core/work.py
+      - life_core/dreams.py
+      - life_core/npc_diary_pipeline.py
+      - life_core/npc_encounter.py
+      - life_core/npc_event_library.py
+      - life_core/npc_outline_manager.py
+    deps: [layer_foundation, layer_models]
+    description: "各领域子系统，独立管理各自状态"
+
+  layer_coordination:
+    files:
+      - life_core/current_state.py
+      - life_core/diary_context.py
+      - life_core/impact_resolver.py
+      - life_core/prompt_builder.py
+      - life_core/summarizer.py
+      - life_core/livingmemory_bridge.py
+      - life_core/rag_index.py
+      - life_core/memory_sync.py
+    deps: [layer_subsystems]
+    description: "协调层 — 组装多个子系统结果"
+
+  layer_execution:
+    files:
+      - life_core/simulator.py
+      - life_core/world_tick.py
+    deps: [layer_subsystems, layer_coordination]
+    description: "执行层 — 每日模拟和世界推进"
+
+  layer_orchestrator:
+    files: [life_core/system.py]
+    deps: [layer_subsystems, layer_coordination, layer_execution]
+    description: "总控 — LifeCoreSystem 整合一切"
+
+  layer_plugin:
+    files: [main.py, pages_api.py, plugin_settings.py]
+    deps: [layer_orchestrator]
+    external_deps:
+      - astrbot.api (Star, Context, AstrMessageEvent, ProviderRequest)
+      - astrbot.core.platform.sources.aiocqhttp
+
+# =============================================================================
+# 六、代码规模统计
+# =============================================================================
+statistics:
+  total_lines: 17641
+  total_files: 57
+  top_10_by_lines:
+    - { file: main.py, lines: 1793 }
+    - { file: pages_api.py, lines: 1645 }
+    - { file: life_core/npc.py, lines: 1186 }
+    - { file: life_core/simulator.py, lines: 904 }
+    - { file: life_core/events.py, lines: 844 }
+    - { file: life_core/world_tick.py, lines: 786 }
+    - { file: life_core/goals.py, lines: 700 }
+    - { file: life_core/system.py, lines: 612 }
+    - { file: life_core/grid_map.py, lines: 599 }
+    - { file: life_core/work.py, lines: 476 }
+  todos_and_fixmes: 0
+
+  life_core_total: 13294
+  top_level_total: 4347
+
+  external_services:
+    - "AstrBot API (Star 注册, 消息事件, LLM Provider)"
+    - "LivingMemory 插件 (长期记忆桥接)"
+    - "Electron (桌面观察窗)"
+
+# =============================================================================
+# 七、数据流概览
+# =============================================================================
+data_flows:
+  daily_tick:
+    - "1. LifeClock → 确定今天日期"
+    - "2. WorldTick.run() → 确定性变化(天气/NPC移动/疲劳恢复) + LLM变化(若启用)"
+    - "3. ImpactResolver → 解析LLM输出, 评分为直接影响"
+    - "4. WorldTick._apply_changes → 分发到 economy/npc/locations/market/network/goals/assets"
+    - "5. EconomyManager/GoalManager/NPCManager → 各自处理变更"
+    - "6. LifeSnapshot 保存到 data/world/daily_snapshots/"
+    - "7. RAGStore.add_entry → 重要变化写入 RAG 记忆"
+
+  diary_generation:
+    - "1. DailySimulator.run() → 模拟一天的时间线 + 自动决策机会"
+    - "2. DiaryContextBuilder → 组装世界状态/时间线/情感/NPC/RAG 文本"
+    - "3. PromptBuilder.build_diary_prompt() → 渲染提示词模板"
+    - "4. LLM 调用 → 生成日记内容"
+    - "5. DiaryGenerator._save_entry → 保存到 data/diary/{date}.json"
+
+  chat_injection:
+    - "1. CurrentStateEngine.get() → 生成 CurrentSnapshot"
+    - "2. ContextManager.build_injection_context() → 组装对话历史上下文"
+    - "3. PromptBuilder.build_chat_injection() → 渲染当前状态注入文本"
+    - "4. → 拼接到 LLM 请求的 system prompt 前"
+
+  npc_lifecycle:
+    - "1. NPCDiaryPipeline._tick_world_events → 触发 NPC 每日事件"
+    - "2. NPCMeetSystem → 基于网格位置判断遭遇"
+    - "3. OutlineManager/OutlineCoordinator → 大纲叙事协调"
+    - "4. NPCManager.daily_story_updates → 生成 NPC 日记"
+
+# =============================================================================
+# 附: 生成工具记录
+# =============================================================================
+generation:
+  commands_used:
+    - "tree 替代 (Get-ChildItem -Recurse) → structure.txt"
+    - "rg -n '^\s*(def |class )' → api_surface.txt"
+    - "rg -n '^\s*(import |from )' → dependencies.txt"
+    - "Get-Content | Measure-Object -Line → line_counts.csv"
+    - "regex '(TODO|FIXME|HACK|XXX)' → todo_counts.csv (empty)"

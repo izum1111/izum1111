@@ -1,0 +1,40 @@
+[
+  {
+    "id": "goal_hongmu_violin",
+    "name": "手工红木小提琴",
+    "price": 100000.0,
+    "kind": "instrument",
+    "desire": 0.82,
+    "rational_resistance": 0.74,
+    "status": "saving",
+    "created_at": "2026-06-18",
+    "expires_at": "",
+    "story_ref": "item_hongmu_violin_story",
+    "progress_note": "它仍然很想要，但这份想要正在限制今天的消费。",
+    "metadata": {
+      "seen_count": 4,
+      "last_reviewed": "2026-07-03",
+      "restraint_level": 0.294,
+      "days_in_considering": 1,
+      "days_in_saving": 2
+    }
+  },
+  {
+    "id": "goal_quartet_music_stand",
+    "name": "四重奏谱台灯",
+    "price": 2800.0,
+    "kind": "instrument",
+    "desire": 0.55,
+    "rational_resistance": 0.6,
+    "status": "considering",
+    "created_at": "2026-07-02",
+    "expires_at": "",
+    "story_ref": "",
+    "progress_note": "她不再只是看见《四重奏谱台灯》，而是开始认真比较价格、声音和自己还能不能承担。",
+    "metadata": {
+      "seen_count": 2,
+      "last_reviewed": "2026-07-03",
+      "restraint_level": 0.033
+    }
+  }
+]

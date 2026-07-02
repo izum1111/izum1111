@@ -1,0 +1,84 @@
+[
+  {
+    "id": "e1a89cbeb90395de",
+    "date": "2026-06-21",
+    "kind": "patron_boundary",
+    "source_event_id": "7136b4d0b5e14812",
+    "title": "要不要去听孟岚给的公开排练？",
+    "description": "孟岚说只是去听，不谈资助也不谈条件。弗洛洛仍然会判断这是不是新的绑定入口。",
+    "status": "resolved",
+    "options": [
+      {
+        "id": "go_listen",
+        "label": "只去听，不承诺",
+        "result": "她去听了公开排练，结束后只说了几句专业意见，没有接任何长期话题。",
+        "effects": {
+          "consequence": "她确认自己仍然有离开的自由，这让剧院圈的邀请没有那么沉。",
+          "intensity": 0.42,
+          "opportunity": {
+            "title": "公开排练后短评顾问",
+            "kind": "consulting",
+            "days_valid": 5,
+            "income": 1600,
+            "fatigue": 0.16,
+            "desire": 0.34,
+            "pressure": 0.32,
+            "description": "只写一页短评，不参加长期项目。她可以接，也可以不接。"
+          },
+          "created_opportunity_id": "9a0fc00528cb698b"
+        }
+      },
+      {
+        "id": "skip",
+        "label": "不去",
+        "result": "她回了一个很短的拒绝。那天晚上她把时间留给了自己。",
+        "effects": {
+          "consequence": "少一个可能的机会，但她没有被剧院圈牵走。",
+          "intensity": 0.34
+        }
+      }
+    ],
+    "resolved_at": "2026-06-21",
+    "selected_option": "go_listen",
+    "result": "她去听了公开排练，结束后只说了几句专业意见，没有接任何长期话题。"
+  },
+  {
+    "id": "1427f931ff74fccc",
+    "date": "2026-06-18",
+    "kind": "work_boundary",
+    "source_event_id": "3f81a9e5971cea7f",
+    "title": "是否继续和那个新负责人合作？",
+    "description": "新的负责人开始用很烦的语气安排排练时间。弗洛洛很清楚自己可以走。",
+    "status": "pending",
+    "options": [
+      {
+        "id": "walk_away",
+        "label": "直接结束合作",
+        "result": "她把这份合作从日程里划掉了。少一笔钱，但空气安静了很多。",
+        "effects": {
+          "consequence": "她有点烦，但更多是松了一口气。",
+          "intensity": 0.5
+        }
+      },
+      {
+        "id": "one_more_time",
+        "label": "只再接一次",
+        "result": "她只答应最后一次替班，并把边界说得很清楚。",
+        "effects": {
+          "opportunity": {
+            "title": "最后一次替班指挥",
+            "kind": "conducting",
+            "days_valid": 2,
+            "income": 3600,
+            "fatigue": 0.34,
+            "desire": 0.18,
+            "pressure": 0.66,
+            "description": "只此一次。结束后不再接受这个负责人的临时安排。"
+          },
+          "consequence": "钱值得考虑，但那种被安排成机器的感觉让她不舒服。",
+          "intensity": 0.58
+        }
+      }
+    ]
+  }
+]

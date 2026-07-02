@@ -1,0 +1,1 @@
+{"id": "dc93139b1bab1c2a", "date": "2026-07-03", "kind": "npc_daily_story", "title": "谢老头 的日常变化", "text": "谢老头今天在田边或荷塘边待了很久。 稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。", "tags": ["field", "neighbor", "daily", "village", "npc", "pond", "rest"], "refs": {"npc_id": "npc_grandpa_zhao"}, "importance": 0.44, "scope": "npc:npc_grandpa_zhao"}

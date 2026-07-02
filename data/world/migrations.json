@@ -1,0 +1,45 @@
+{
+  "data_version": "2.5.0-rag-connection",
+  "history": [
+    {
+      "to": "2.4.0-world-surface",
+      "at": "2026-07-01T08:19:59",
+      "changes": [
+        "dir:events_log",
+        "dir:timeline",
+        "dir:proactive",
+        "dir:token"
+      ]
+    },
+    {
+      "to": "2.5.0-rag-connection",
+      "at": "2026-07-02T18:20:30",
+      "changes": [
+        "dir:events_log",
+        "dir:timeline",
+        "dir:proactive",
+        "dir:token"
+      ]
+    },
+    {
+      "to": "2.4.0-world-surface",
+      "at": "2026-07-02T18:43:57",
+      "changes": [
+        "dir:events_log",
+        "dir:timeline",
+        "dir:proactive",
+        "dir:token"
+      ]
+    },
+    {
+      "to": "2.5.0-rag-connection",
+      "at": "2026-07-02T18:47:09",
+      "changes": [
+        "dir:events_log",
+        "dir:timeline",
+        "dir:proactive",
+        "dir:token"
+      ]
+    }
+  ]
+}

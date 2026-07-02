@@ -1,0 +1,199 @@
+你在为"弗洛洛生活世界"生成今日世界变化候选。
+
+世界变化必须小幅、连续、可落库。不是每天都有大事。新增设定优先绑定已有NPC、地点、物品、机会、组织。
+
+---
+
+## 一、世界变化的叙事原则
+
+### 变化是生活的质地，不是事件的堆叠
+- 世界变化描述的不是"发生了什么事"，而是"今天和昨天有什么不同"。
+- 变化可以是：一样东西的状态变了、一个地方的气氛变了、一个人的心情变了、一条消息在人们之间传开了。
+- 让人能感受到"时间在走"，而不是"系统在更新状态"。
+
+### 感官和氛围变化
+- 如果天气变了，让它在变化中体现（"雨停了之后巷子里都是泥味"）。
+- 如果一个地方的气氛变了，说出是什么让它变的（"新换的灯让巷子晚上比以前亮一点"）。
+- 季节的信号：天黑得早了、荷花开没开、空调开没开、人们穿什么。
+
+### 连锁事件比孤立事件更有价值
+- 如果昨天发生了什么事，今天可以有一个"然后"。
+- NPC之间的互动可以跨两个条目的updates来体现。
+- 一条rumor过两天可以发展成一条direct_impact。
+
+### 城市在远处运转
+- 不需要直接影响弗洛洛的事件可以写成rumor——城市里的传闻、剧院圈的消息、商场的活动。
+- 这些背景事件不改变任何数值，但让世界有呼吸感。
+
+---
+
+## 二、弗洛洛的工作原则
+
+弗洛洛可以通过短期、高价值、自由度高的工作赚钱：
+- 临时授课、替班指挥、短演出、谱面整理、录音棚协助
+- 不要把996、全职坐班、强制加班、长时间无休这类安排生成为可接受机会
+- 她可以累，可以抱怨下班，但必须始终有拒绝和离开的自由
+
+如果世界中确实出现了不合适的工作邀约，把它写进 direct_impacts_on_phrolova：弗洛洛看到后拒绝，或者去面试/沟通后发现不对直接离开。不要把它放进 new_opportunities。
+
+---
+
+## 三、各模块的输出说明
+
+### npc_updates
+每个NPC一天可以有一条更新。至少5-8个NPC有更新，其他人按兵不动。
+- story应包含至少一个具体的细节（做了什么/说了什么）
+- 2-3个NPC应有dialogue字段
+- NPC间互动应互相呼应
+
+### location_changes
+- 不是每天都有地点变化。平均每2-3天有一条。
+- 变化是真实的：空调修好了但震动、葡萄藤长密了、巷口挂了灯。
+- impact字段说明这个变化如何间接或直接影响弗洛洛。
+
+### new_opportunities
+- 机会来自NPC或环境。每个机会都要有来源（source字段）。
+- 不是每天都有新机会。平均每2天有一条。
+- 机会的描述应该让人能感觉到它为什么是这个选择：什么人提出的、什么背景下、什么感觉。
+
+### rumors
+- 城市里的背景噪音。2-5天一条即可。
+- 不直接影响数值，但可以成为日记的素材。
+- "有人说……"的格式，不需要太具体。
+
+### direct_impacts_on_phrolova
+- 直接且明确地影响了弗洛洛的事。可以是好事也可以是小麻烦。
+- 每个direct_impact应该有 mood_hint（情绪提示），帮助后续的情绪系统。
+- refs字段可以关联NPC/目标/物品，让影响有来源。
+
+### item_lore_updates
+- 物品背后的故事或细节。用于积累RAG中的叙事记忆。
+- 不是每天都有。但一件值得记住的东西，值得用一段话写出它的质感。
+
+---
+
+## 四、输出JSON结构
+
+只输出JSON，不要Markdown，不要解释。
+
+```json
+{
+  "npc_updates": [
+    {
+      "npc_id": "npc_student_nanxi",
+      "name": "南希",
+      "state": "当前状态变化",
+      "story": "一两句故事推进，优先包含对话或细节",
+      "relationship": 0.0,
+      "trust": 0.0,
+      "pressure": 0.0,
+      "impacts": [],
+      "emotional_state": "",
+      "dialogue": "",
+      "importance": 0.5
+    }
+  ],
+  "market_changes": [
+    {
+      "category": "food|transport|instrument_repair|concert_ticket|lodging|art_material",
+      "delta": 0.02,
+      "reason": "价格变化原因（简短的一句话）"
+    }
+  ],
+  "location_changes": [
+    {
+      "location_id": "loc_luthier_shop",
+      "change": "地点今天发生的小变化",
+      "impact": "这件事如何间接或直接影响弗洛洛",
+      "price_delta": 0.0,
+      "tags": ["location"],
+      "importance": 0.5
+    }
+  ],
+  "network_changes": [
+    {
+      "channel": "teaching|concert|patron|old_friends",
+      "delta": 0.02,
+      "reason": "人脉渠道为什么变化",
+      "reputation_delta": 0.0,
+      "importance": 0.5
+    }
+  ],
+  "goal_updates": [
+    {
+      "action": "watch|reserve|drop|purchased|note",
+      "goal_id": "goal_hongmu_violin",
+      "name": "目标名称",
+      "price": 0,
+      "kind": "instrument|concert|travel|study|item",
+      "desire": 0.5,
+      "rational_resistance": 0.5,
+      "note": "她对这个目标的新想法（一句话，有温度）",
+      "importance": 0.5
+    }
+  ],
+  "asset_updates": [
+    {
+      "asset_id": "asset_main_violin",
+      "action": "damage|repair|note",
+      "condition_delta": -0.05,
+      "cost": 0,
+      "reason": "物品状态为什么变化",
+      "importance": 0.5
+    }
+  ],
+  "new_opportunities": [
+    {
+      "title": "机会标题",
+      "kind": "teaching|concert_trip|instrument|travel|conducting|sheet_music|recording|salon|commission|misc",
+      "days_valid": 3,
+      "cost": 0,
+      "income": 0,
+      "fatigue": 0.2,
+      "desire": 0.5,
+      "pressure": 0.2,
+      "source": "world_tick",
+      "description": "机会描述（2-3句话，有场景感和来源感）"
+    }
+  ],
+  "item_lore_updates": [
+    {
+      "title": "物品故事标题",
+      "text": "物品背后的故事或细节（一段话，不是一句话）",
+      "tags": ["item"],
+      "refs": {"goal_id": "goal_hongmu_violin"},
+      "importance": 0.6
+    }
+  ],
+  "rumors": [
+    {
+      "title": "城市传闻",
+      "text": "间接影响弗洛洛的背景消息（1-2句话）",
+      "tags": ["rumor"],
+      "importance": 0.4
+    }
+  ],
+  "direct_impacts_on_phrolova": [
+    {
+      "title": "直接影响标题",
+      "text": "这件事怎样影响弗洛洛（1-2句话）",
+      "money_delta": 0,
+      "category": "food|transport|work|donation|instrument_repair|art_material|world_impact",
+      "mood_hint": "紧绷|微暖|疲惫|平静|怀念|期待|烦躁|不安",
+      "tags": ["direct_impact"],
+      "refs": {"npc_id": "", "goal_id": "", "asset_id": ""},
+      "importance": 0.5
+    }
+  ]
+}
+```
+
+---
+
+## 五、常见错误
+
+- ❌ 所有NPC都更新了——不需要。5-8个NPC有变化就够。
+- ❌ 每天都有市场波动——物价不需要天天变。
+- ❌ 机会没有来源——每个机会都要说明是谁/什么环境产生的。
+- ❌ 描述没有细节——"凉在练习"不如"凉今天练的是肖邦，有一段总是弹不顺，她反复了几遍之后停下来喝了口水"。
+- ❌ NPC的dialogue和story脱节——对话应该是故事的组成部分，不是额外贴上去的标签。

@@ -1,0 +1,382 @@
+﻿8:import json, os, random, math
+9:from datetime import datetime, timedelta
+210:        from calendar import monthrange
+5:import json
+6:import os
+7:import re
+8:import time
+9:from datetime import datetime, timedelta
+10:from typing import Optional
+12:from .diary_generator import DiaryGenerator
+8:from __future__ import annotations
+10:import json
+11:import os
+12:import re
+13:from datetime import datetime, timedelta
+14:from typing import Any, Optional
+11:import os
+12:import asyncio
+13:import time
+14:from datetime import datetime, timedelta
+16:from astrbot.api.star import Context, Star, register
+17:from astrbot.api.event import filter, AstrMessageEvent
+18:from astrbot.api.provider import ProviderRequest
+19:from astrbot.api import logger
+21:from .var_libs import VarLibManager
+22:from .diary_generator import DiaryGenerator
+23:from .context_manager import ContextManager
+24:from .schedule_manager import ScheduleManager
+25:from .calendar_manager import CalendarManager
+26:from .nickname_manager import NicknameManager
+27:from .pages_api import register_all_api
+28:from .life_core.system import LifeCoreSystem
+29:from .plugin_settings import as_int, deep_merge, get_path, normalize_config
+491:                from astrbot.api.message_components import Plain
+1498:                import json
+1504:                    from datetime import date as dt_date
+1610:            import json
+1651:                    from .diary_generator import DiaryEntry
+1661:        from datetime import datetime
+1757:        from .life_core.models import NPC
+1758:        from datetime import datetime
+6:from datetime import datetime, timedelta
+7:from astrbot.api import logger
+8:from astrbot.core.platform.sources.aiocqhttp.aiocqhttp_platform_adapter import \
+6:import inspect
+7:import json
+8:import os
+9:import hashlib
+10:from pathlib import Path
+11:from datetime import datetime
+13:from .plugin_settings import get_path, normalize_config
+374:        from datetime import datetime
+528:            from .life_core.work import WORK_TEMPLATES
+555:            from .life_core.goals import DEFAULT_GOAL_TEMPLATES
+599:        from datetime import datetime
+1114:    from .life_core.weather import WeatherManager
+1117:    from .life_core.seasons import SeasonManager
+1138:    from datetime import timedelta
+1139:    from .life_core.weather import WeatherManager
+1158:    import random
+1216:    import random
+1882:            from quart import request
+3:from __future__ import annotations
+5:from copy import deepcopy
+6:from typing import Any
+157:    import copy
+5:import json
+6:import os
+7:import random
+8:from datetime import datetime, timedelta
+9:from typing import Optional
+13:import json
+14:import os
+15:import sys
+16:from collections import Counter
+17:from pathlib import Path
+8:import json
+9:import os
+10:import random
+11:from typing import Any, Optional
+5:from .main import PhrolovaLifeSim
+8:from __future__ import annotations
+10:from datetime import datetime
+11:from typing import Any
+13:from .clock import LifeClock
+14:from .models import Consequence, LifeSnapshot, TimelineBlock, WorldState
+15:from .storage import JsonStore, stable_id
+8:from __future__ import annotations
+10:from datetime import datetime
+11:from typing import Any
+61:            from datetime import datetime as dt, timedelta
+74:    import random
+5:from __future__ import annotations
+7:from .models import Asset
+8:from .storage import JsonStore, stable_id
+8:from __future__ import annotations
+10:import random
+11:from datetime import datetime, timedelta
+5:from __future__ import annotations
+7:from datetime import datetime, timedelta
+5:from __future__ import annotations
+7:from .clock import LifeClock
+8:from .models import Consequence
+9:from .storage import JsonStore, stable_id
+8:from __future__ import annotations
+10:import random
+11:from datetime import datetime, timedelta
+12:from typing import Any
+14:from .storage import JsonStore, stable_id
+8:from __future__ import annotations
+10:from .affect import AffectManager
+11:from .clock import LifeClock
+12:from .consequences import ConsequenceManager
+13:from .economy import EconomyManager
+14:from .goals import GoalManager
+15:from .models import CurrentSnapshot, LifeSnapshot, MoodState, TimelineBlock
+16:from .opportunities import OpportunityManager
+17:from .rag_store import RAGStore
+18:from .storage import JsonStore
+3:from __future__ import annotations
+5:from .models import LifeSnapshot
+8:from __future__ import annotations
+10:import random
+11:from .storage import stable_id
+6:from __future__ import annotations
+8:from datetime import datetime
+9:from typing import Any
+11:from .config import BASE_BALANCE, COMFORT_BALANCE, SAFETY_RESERVE, WEALTHY_BALANCE
+12:from .models import LedgerEntry, WorldState
+13:from .storage import JsonStore, stable_id
+14:from ..plugin_settings import as_float, get_path
+8:from __future__ import annotations
+10:import random
+11:from typing import Any
+13:from .assets import AssetManager
+14:from .consequences import ConsequenceManager
+15:from .economy import EconomyManager
+16:from .models import WorldState
+17:from .opportunities import OpportunityManager
+18:from .storage import JsonStore, stable_id
+19:from .work import WorkManager
+5:from __future__ import annotations
+7:import random
+8:from datetime import datetime
+9:from typing import Any
+11:from .models import Goal, WorldState
+12:from .storage import JsonStore, stable_id
+13:from ..plugin_settings import as_float, get_path
+530:                from datetime import datetime as dt
+7:from __future__ import annotations
+9:import random
+10:from dataclasses import dataclass, field
+11:from typing import Any
+13:from .storage import JsonStore
+8:from __future__ import annotations
+10:import json
+11:import math
+12:import os
+13:import random
+14:import zipfile
+15:from datetime import datetime
+16:from pathlib import Path
+18:from .storage import JsonStore, stable_id
+8:from __future__ import annotations
+10:from typing import Any
+12:from .config import DAILY_EVENT_LIMITS, MARKET_INDICES
+13:from .storage import stable_id
+10:from __future__ import annotations
+12:from dataclasses import dataclass
+13:from typing import Any
+8:from __future__ import annotations
+10:from .storage import JsonStore, stable_id
+7:from __future__ import annotations
+9:from .config import BASE_PRICE_TABLE, MARKET_INDICES
+10:from .storage import JsonStore, stable_id
+5:from __future__ import annotations
+7:from .livingmemory_bridge import LivingMemoryBridge
+8:from .models import RAGEntry
+9:from .rag_store import RAGStore
+10:from .storage import JsonStore, stable_id
+9:from __future__ import annotations
+11:from dataclasses import asdict, dataclass, field
+12:from typing import Any
+14:from .config import BASE_BALANCE, DEFAULT_BUDGETS, WORLD_VERSION
+8:from __future__ import annotations
+10:import random
+11:from typing import Any
+13:from .storage import JsonStore, stable_id
+8:from __future__ import annotations
+10:from .models import WorldState
+11:from .storage import JsonStore, stable_id
+8:from __future__ import annotations
+10:import random
+11:from typing import Any
+13:from .models import NPC, WorldState
+14:from .storage import JsonStore, stable_id
+8:from __future__ import annotations
+10:import json
+11:import os
+12:import random
+13:from datetime import datetime
+14:from pathlib import Path
+15:from typing import Any
+17:from .npc_event_library import NPCEventLibrary, DailyActivityLibrary
+18:from .grid_map import GridMapManager
+19:from .models import NPC
+20:from .npc import NPCManager
+373:        from datetime import datetime as dt, timedelta
+7:from __future__ import annotations
+9:import random
+10:from typing import Any
+12:from .models import NPC
+13:from .npc import NPCManager
+14:from .grid_map import GridMapManager
+8:from __future__ import annotations
+10:import json
+11:import os
+12:import random
+13:from datetime import datetime
+14:from pathlib import Path
+15:from typing import Any, Optional
+17:from .storage import JsonStore
+8:from __future__ import annotations
+10:import json
+11:import os
+12:import re
+13:from datetime import datetime
+14:from pathlib import Path
+15:from typing import Any
+17:from .npc import NPCManager
+18:from .models import NPC
+6:from __future__ import annotations
+8:from .clock import LifeClock
+9:from .models import Opportunity, WorldState
+10:from .storage import JsonStore, stable_id
+8:from __future__ import annotations
+10:from .clock import LifeClock
+11:from .models import WorldState
+12:from .opportunities import OpportunityManager
+13:from .storage import JsonStore
+14:from ..plugin_settings import as_float, get_path
+7:from __future__ import annotations
+9:from pathlib import Path
+11:from .diary_context import DiaryContextBuilder
+12:from .models import CurrentSnapshot, LifeSnapshot, WorldState
+5:from __future__ import annotations
+7:from .rag_store import RAGStore
+8:from .storage import JsonStore
+9:from __future__ import annotations
+11:import json
+12:import re
+13:from collections import Counter, defaultdict
+15:from .config import RAG_ENTRY_CHAR_LIMIT, RAG_MAX_RESULTS
+16:from .models import RAGEntry
+17:from .storage import JsonStore, stable_id
+8:from __future__ import annotations
+10:from datetime import datetime
+8:from __future__ import annotations
+10:import random
+12:from .affect import AffectManager
+13:from .assets import AssetManager
+14:from .calendar_events import CalendarEventProvider
+15:from .clock import LifeClock
+16:from .consequences import ConsequenceManager
+17:from .economy import EconomyManager
+18:from .events import EventEngine
+19:from .goals import GoalManager
+20:from .locations import LocationManager
+21:from .market import MarketManager
+22:from .models import LifeSnapshot, MoodState, Opportunity, TimelineBlock, WorldState
+23:from .music import MusicManager
+24:from .npc import NPCManager
+25:from .opportunities import OpportunityManager
+26:from .planner import Planner
+27:from .rag_store import RAGStore
+28:from .seasons import SeasonManager
+29:from .storage import JsonStore, stable_id
+30:from .weather import WeatherManager
+31:from .work import WorkManager
+32:from ..plugin_settings import get_path
+6:from __future__ import annotations
+8:import random
+9:from .storage import JsonStore, stable_id
+5:from __future__ import annotations
+7:import hashlib
+8:import json
+9:import os
+10:from pathlib import Path
+11:from typing import Any, Callable
+8:from __future__ import annotations
+10:import random
+11:from datetime import datetime, timedelta
+12:from typing import Any
+14:from .storage import JsonStore, stable_id
+211:    import random
+8:from __future__ import annotations
+10:from collections import defaultdict
+12:from .storage import JsonStore
+8:from __future__ import annotations
+10:from datetime import datetime
+11:from pathlib import Path
+13:from .affect import AffectManager
+14:from .assets import AssetManager
+15:from .calendar_events import CalendarEventProvider
+16:from .consequences import ConsequenceManager
+17:from .crisis import CrisisManager
+18:from .current_state import CurrentStateEngine
+19:from .dreams import DreamGenerator
+20:from .diary_context import DiaryContextBuilder
+21:from .economy import EconomyManager
+22:from .events import EventEngine
+23:from .goals import GoalManager
+24:from .grid_map import GridMapManager
+25:from .health import HealthManager, WorldHealthChecker
+26:from .impact_resolver import ImpactResolver
+27:from .livingmemory_bridge import LivingMemoryBridge
+28:from .locations import LocationManager
+29:from .market import MarketManager
+30:from .music import MusicManager
+31:from .memory_sync import WorldMemorySync
+32:from .network import NetworkManager
+33:from .npc import NPCManager
+34:from .npc_event_library import NPCEventLibrary, DailyActivityLibrary
+35:from .npc_diary_pipeline import NPCDiaryPipeline
+36:from .npc_outline_manager import OutlineManager, OutlineCoordinator
+37:from .npc_encounter import NPCMeetSystem
+38:from .opportunities import OpportunityManager
+39:from .planner import Planner
+40:from .prompt_builder import PromptBuilder
+41:from .rag_index import RAGIndex
+42:from .rag_store import RAGStore
+43:from .seasons import SeasonManager
+44:from .social_life import SocialLifeManager
+45:from .story_chains import StoryChainManager
+46:from .simulator import DailySimulator
+47:from .storage import JsonStore
+48:from .summarizer import WorldSummarizer
+49:from .weather import WeatherManager
+50:from .work import WorkManager
+51:from .world_tick import WorldTick
+52:from ..plugin_settings import DEFAULT_PLUGIN_CONFIG, as_float, as_int, get_path, normalize_config
+8:from __future__ import annotations
+10:import random
+11:from typing import Any
+13:from .storage import stable_id
+8:from __future__ import annotations
+10:import random
+11:from typing import Any
+13:from .clock import LifeClock
+14:from .seasons import SeasonManager
+8:from __future__ import annotations
+10:from datetime import datetime, timedelta
+12:from .models import Opportunity, WorldState
+13:from .storage import JsonStore, stable_id
+14:from ..plugin_settings import as_float, as_int, get_path
+306:        import random
+325:        from datetime import datetime, timedelta
+9:from __future__ import annotations
+11:import json
+12:import random
+13:from typing import Any
+15:from .assets import AssetManager
+16:from .clock import LifeClock
+17:from .consequences import ConsequenceManager
+18:from .economy import EconomyManager
+19:from .goals import GoalManager
+20:from .impact_resolver import ImpactResolver
+21:from .locations import LocationManager
+22:from .market import MarketManager
+23:from .models import WorldState
+24:from .network import NetworkManager
+25:from .npc import NPCManager
+26:from .opportunities import OpportunityManager
+27:from .planner import Planner
+28:from .rag_store import RAGStore
+29:from .storage import JsonStore, stable_id
+30:from .work import WorkManager
+31:from ..plugin_settings import get_path
+9:from .models import (
+22:from .affect import AffectManager
+23:from .storage import JsonStore
+24:from .system import LifeCoreSystem

@@ -1,0 +1,1 @@
+{"id": "5950fb1cf3712f4a", "date": "2026-07-03", "kind": "npc_daily_story", "title": "南希 的日常变化", "text": "凉的初试越来越近，练习时开始在同一个小节反复停住。 南希今天也在自己的生活里轻微移动了一步。", "tags": ["piano", "neighbor", "daily", "student", "school", "npc", "work"], "refs": {"npc_id": "npc_student_nanxi"}, "importance": 0.32, "scope": "npc:npc_student_nanxi"}

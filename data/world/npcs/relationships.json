@@ -1,0 +1,33 @@
+{
+  "channels": {
+    "teaching": {
+      "strength": 0.42,
+      "note": "学生和邻里介绍来的课。"
+    },
+    "concert": {
+      "strength": 0.535,
+      "note": "陈理人继续把短期演出机会优先告诉她。"
+    },
+    "patron": {
+      "strength": 0.18,
+      "note": "赞助人还不稳定，只是偶尔浮现。"
+    },
+    "old_friends": {
+      "strength": 0.34,
+      "note": "旧友介绍来的零散机会。"
+    },
+    "nanxi_neighbors": {
+      "strength": 0.5,
+      "note": "南溪巷熟人社会，带来聚餐、照应、小麻烦和轻短课。"
+    },
+    "city_night": {
+      "strength": 0.18,
+      "note": "城里小寝室楼下夜市、酒吧街和年轻人群。"
+    },
+    "mall_theatre": {
+      "strength": 0.28,
+      "note": "澄桥剧院商场集合体的演出、购物和餐厅机会。"
+    }
+  },
+  "debts": []
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "rep_bach_partita_1",
+    "composer": "巴赫",
+    "name": "B小调第一无伴奏组曲 BWV 1002",
+    "kind": "solo_violin",
+    "mastery": 0.82
+  },
+  {
+    "id": "rep_bach_chaconne",
+    "composer": "巴赫",
+    "name": "D小调恰空 BWV 1004",
+    "kind": "solo_violin",
+    "mastery": 0.65
+  },
+  {
+    "id": "rep_mozart_concerto_3",
+    "composer": "莫扎特",
+    "name": "G大调第三协奏曲 K.216",
+    "kind": "concerto",
+    "mastery": 0.7
+  },
+  {
+    "id": "rep_prokofiev_sonata_1",
+    "composer": "普罗科菲耶夫",
+    "name": "F小调第一奏鸣曲 Op.80",
+    "kind": "chamber",
+    "mastery": 0.35
+  },
+  {
+    "id": "rep_beethoven_spring",
+    "composer": "贝多芬",
+    "name": "F大调春天奏鸣曲 Op.24",
+    "kind": "chamber",
+    "mastery": 0.6
+  },
+  {
+    "id": "rep_debussy_clair",
+    "composer": "德彪西",
+    "name": "月光",
+    "kind": "violin_piano",
+    "mastery": 0.78
+  }
+]

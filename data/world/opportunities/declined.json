@@ -1,0 +1,40 @@
+[
+  {
+    "id": "b811e4137f5906dc",
+    "title": "城东小音乐厅替班指挥",
+    "kind": "conducting",
+    "starts_at": "2026-06-21",
+    "expires_at": "2026-06-24",
+    "cost": 0.0,
+    "income": 3600.0,
+    "fatigue": 0.32,
+    "desire": 0.42,
+    "pressure": 0.36,
+    "source": "npc:npc_music_hall_chen",
+    "status": "declined",
+    "description": "短期、专业、可拒绝。报酬不错，但会消耗一整个晚上的精神。",
+    "metadata": {
+      "source_actor": "npc:npc_music_hall_chen"
+    },
+    "declined_at": "2026-06-21",
+    "decline_note": "daily_simulator_auto_choice: 她想把今天留给更自由的安排。"
+  },
+  {
+    "id": "aaa913935351e474",
+    "title": "巷口小学短小提琴示范课",
+    "kind": "teaching",
+    "starts_at": "2026-06-21",
+    "expires_at": "2026-06-21",
+    "cost": 0.0,
+    "income": 450.0,
+    "fatigue": 0.1,
+    "desire": 0.522,
+    "pressure": 0.162,
+    "source": "work_manager",
+    "status": "declined",
+    "description": "给南溪巷孩子们上一节很短的示范课。钱不多，但轻，且很容易拒绝或改期。",
+    "metadata": {},
+    "declined_at": "2026-06-21",
+    "decline_note": "daily_simulator_auto_choice: 她想把今天留给更自由的安排。"
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "synced": {
+    "seed_item_hongmu_violin_story": {
+      "memory_id": 33,
+      "date": "2026-06-01",
+      "kind": "item_lore",
+      "title": "手工红木小提琴"
+    },
+    "seed_npc_student_nanxi": {
+      "memory_id": 35,
+      "date": "2026-06-01",
+      "kind": "npc_story",
+      "title": "邻居学生凉"
+    },
+    "seed_location_luthier_shop": {
+      "memory_id": 36,
+      "date": "2026-06-01",
+      "kind": "location_lore",
+      "title": "真骨鱼的旧琴坊"
+    },
+    "0d772ad2cabdbb6c": {
+      "memory_id": 37,
+      "date": "2026-06-20",
+      "kind": "npc_story",
+      "title": "凉的变化"
+    },
+    "b798053595609ee4": {
+      "memory_id": 38,
+      "date": "2026-06-20",
+      "kind": "rumor",
+      "title": "城东音乐厅的临时名单"
+    },
+    "21e8a686ed9e1acd": {
+      "memory_id": 26,
+      "date": "2026-06-21",
+      "kind": "npc_story",
+      "title": "林姨的变化"
+    },
+    "c26ef372aa409efe": {
+      "memory_id": 27,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "泉 的日常变化"
+    },
+    "958e627cb9ce06d6": {
+      "memory_id": 28,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "凉 的日常变化"
+    },
+    "32f2761347338bb3": {
+      "memory_id": 29,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "段宏 的日常变化"
+    },
+    "64d65cc0175f2e8c": {
+      "memory_id": 30,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "陈理人 的日常变化"
+    },
+    "f6074df0526aa66b": {
+      "memory_id": 31,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "林姨 的日常变化"
+    },
+    "ede930e516579d44": {
+      "memory_id": 32,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "谢老头 的日常变化"
+    },
+    "065af841e1f32e77": {
+      "memory_id": 33,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "小满和小雨 的日常变化"
+    },
+    "cacf51effb635ef1": {
+      "memory_id": 34,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "江尽老师 的日常变化"
+    },
+    "717bd5008a77f548": {
+      "memory_id": 35,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "马叔 的日常变化"
+    },
+    "4f51866058088eb5": {
+      "memory_id": 36,
+      "date": "2026-06-21",
+      "kind": "indirect_impact",
+      "title": "巷口传来的城里消息"
+    },
+    "49c98457307ee422": {
+      "memory_id": 37,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "瑶瑶 的日常变化"
+    },
+    "a39c20354255d8ac": {
+      "memory_id": 38,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "罗叔 的日常变化"
+    },
+    "d3869c55e5052e9d": {
+      "memory_id": 39,
+      "date": "2026-06-21",
+      "kind": "indirect_impact",
+      "title": "二十三楼外的城市夜景"
+    },
+    "96d31c5cd55b9295": {
+      "memory_id": 40,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "软软 的日常变化"
+    },
+    "dbb15f23f061d18b": {
+      "memory_id": 41,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "郝师傅 的日常变化"
+    },
+    "1eb1c2081f8a4a13": {
+      "memory_id": 42,
+      "date": "2026-06-21",
+      "kind": "npc_daily_story",
+      "title": "孟岚 的日常变化"
+    },
+    "99bd308cc48d6c04": {
+      "memory_id": 43,
+      "date": "2026-06-21",
+      "kind": "location_change",
+      "title": "城里二十三楼小寝室的变化"
+    },
+    "85c2d95f4e39ac81": {
+      "memory_id": 44,
+      "date": "2026-06-21",
+      "kind": "goal_lifecycle",
+      "title": "目标变化：手工红木小提琴"
+    },
+    "6644247fedde6b24": {
+      "memory_id": 45,
+      "date": "2026-06-21",
+      "kind": "opportunity_choice",
+      "title": "放弃机会：城东小音乐厅替班指挥"
+    }
+  }
+}

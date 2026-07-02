@@ -1,0 +1,419 @@
+[
+  {
+    "id": "fe8fa07abeea0586",
+    "date": "2026-06-17",
+    "kind": "expense",
+    "template_id": "rain_taxi",
+    "description": "雨变大了。她没有继续走，伸手拦了一辆出租车。",
+    "tags": [
+      "transport",
+      "rain",
+      "city"
+    ]
+  },
+  {
+    "id": "6905b868e5a834fd",
+    "date": "2026-06-17",
+    "kind": "expense",
+    "template_id": "performance_clothes_cleaning",
+    "description": "演出服袖口溅了雨水和灰，只好送去清洗。",
+    "tags": [
+      "work",
+      "clothing"
+    ]
+  },
+  {
+    "id": "afb457eefbfd304a",
+    "date": "2026-06-21",
+    "kind": "network",
+    "channel": "concert",
+    "old": 0.46,
+    "new": 0.485,
+    "delta": 0.025,
+    "reason": "陈理人继续把短期演出机会优先告诉她。"
+  },
+  {
+    "id": "8cbbee3e7db5b79b",
+    "date": "2026-06-21",
+    "kind": "reputation",
+    "delta": 0.006,
+    "reason": "陈理人继续把短期演出机会优先告诉她。"
+  },
+  {
+    "id": "0a1ef4fd0f26630f",
+    "date": "2026-06-21",
+    "kind": "expense",
+    "template_id": "concert_ticket_temptation",
+    "description": "刷到一场很想听的室内乐演出，票价不便宜，但座位还在。",
+    "tags": [
+      "concert",
+      "desire",
+      "city"
+    ]
+  },
+  {
+    "id": "7136b4d0b5e14812",
+    "date": "2026-06-21",
+    "kind": "network",
+    "template_id": "patron_invites_open_rehearsal",
+    "description": "孟岚发来一张公开排练邀请，说只是去听，不谈资助也不谈条件。",
+    "tags": [
+      "patron",
+      "network",
+      "concert",
+      "city"
+    ],
+    "pending_choice_id": "e1a89cbeb90395de"
+  },
+  {
+    "id": "3f81a9e5971cea7f",
+    "date": "2026-06-18",
+    "kind": "network",
+    "template_id": "annoying_manager",
+    "description": "一个新的负责人开始用很烦的语气安排排练时间，像在安排机器。",
+    "tags": [
+      "work",
+      "boundary"
+    ],
+    "pending_choice_id": "1427f931ff74fccc"
+  },
+  {
+    "id": "4d62b218b45f8b06",
+    "date": "2026-06-18",
+    "kind": "ambient",
+    "template_id": "rice_field_walk",
+    "description": "傍晚去小田地看稻谷，水面倒着天色，鞋底沾了一点泥。",
+    "tags": [
+      "village",
+      "field",
+      "rest"
+    ]
+  },
+  {
+    "id": "1ad0f695cd03395b",
+    "date": "2026-06-21",
+    "kind": "expense",
+    "template_id": "performance_makeup_missing",
+    "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+    "tags": [
+      "work",
+      "performance",
+      "mall",
+      "expense"
+    ]
+  },
+  {
+    "id": "44969af86b488dd0",
+    "date": "2026-06-21",
+    "kind": "choice_resolved",
+    "choice_id": "e1a89cbeb90395de",
+    "option_id": "go_listen",
+    "description": "她去听了公开排练，结束后只说了几句专业意见，没有接任何长期话题。",
+    "ledger_entries": [],
+    "effects": {
+      "consequence": "她确认自己仍然有离开的自由，这让剧院圈的邀请没有那么沉。",
+      "intensity": 0.42,
+      "opportunity": {
+        "title": "公开排练后短评顾问",
+        "kind": "consulting",
+        "days_valid": 5,
+        "income": 1600,
+        "fatigue": 0.16,
+        "desire": 0.34,
+        "pressure": 0.32,
+        "description": "只写一页短评，不参加长期项目。她可以接，也可以不接。"
+      },
+      "created_opportunity_id": "9a0fc00528cb698b"
+    }
+  },
+  {
+    "id": "daa6c34173ce6e8a",
+    "date": "2026-07-01",
+    "kind": "network",
+    "channel": "concert",
+    "old": 0.485,
+    "new": 0.51,
+    "delta": 0.025,
+    "reason": "陈理人继续把短期演出机会优先告诉她。"
+  },
+  {
+    "id": "4ccdead119db92b4",
+    "date": "2026-07-01",
+    "kind": "reputation",
+    "delta": 0.006,
+    "reason": "陈理人继续把短期演出机会优先告诉她。"
+  },
+  {
+    "id": "8a86aaf60fe275bc",
+    "date": "2026-07-01",
+    "kind": "ambient",
+    "template_id": "neighbor_radio_music",
+    "description": "不知道谁家在放一首老歌旋律从巷子那头飘过来。她听了一会儿没想起来歌名。",
+    "tags": [
+      "village",
+      "music",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "bce0127403922c1c",
+    "date": "2026-07-01",
+    "kind": "ambient",
+    "template_id": "street_cat_sitting",
+    "description": "巷口有一只猫蹲在墙头看过来。她站了一会儿猫先走了。",
+    "tags": [
+      "village",
+      "daily",
+      "life"
+    ],
+    "participants": []
+  },
+  {
+    "id": "356d67392f8cb3ea",
+    "date": "2026-07-02",
+    "kind": "expense",
+    "template_id": "performance_makeup_missing",
+    "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+    "tags": [
+      "work",
+      "performance",
+      "mall",
+      "expense"
+    ],
+    "participants": []
+  },
+  {
+    "id": "34229d9a78d3a057",
+    "date": "2026-07-02",
+    "kind": "income",
+    "template_id": "student_extra_lesson_paid",
+    "description": "凉临时加了一节课，下课时把课费转了过来。",
+    "tags": [
+      "work",
+      "teaching",
+      "student"
+    ],
+    "participants": []
+  },
+  {
+    "id": "6e9b5e790bedd86d",
+    "date": "2026-07-02",
+    "kind": "ambient",
+    "template_id": "night_market_new_dessert",
+    "description": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+    "tags": [
+      "city",
+      "night",
+      "food",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "38abd2cd7857f4ca",
+    "date": "2026-07-02",
+    "kind": "ambient",
+    "template_id": "yaoyao_night_market_tip",
+    "description": "瑶瑶发来一条消息说夜市新开了一家烤串摊很好吃。她晚上正好在附近就去了。",
+    "tags": [
+      "city",
+      "night",
+      "food",
+      "daily",
+      "npc_cousin_yaoyao"
+    ],
+    "participants": []
+  },
+  {
+    "id": "c3bfd97e9aefb019",
+    "date": "2026-07-02",
+    "kind": "income",
+    "template_id": "bailout_quan_transfer",
+    "description": "泉转了一笔钱过来，备注写'上次说好的演出分成'，其实没有分成这回事。",
+    "tags": [
+      "friend",
+      "money",
+      "gift",
+      "bailout"
+    ],
+    "participants": [
+      "npc_quan"
+    ]
+  },
+  {
+    "id": "ea1655ae45ef1b31",
+    "date": "2026-07-02",
+    "kind": "income",
+    "template_id": "private_salon_bonus",
+    "description": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+    "tags": [
+      "work",
+      "salon",
+      "money"
+    ],
+    "participants": []
+  },
+  {
+    "id": "ac1e88be3f807a3e",
+    "date": "2026-07-02",
+    "kind": "social",
+    "template_id": "impulse_phone_scroll",
+    "description": "睡前刷手机刷到一个乐队的现场视频又刷到一个讲怎么省钱的帖子又刷到一只狗。最后忘了为什么要打开手机。",
+    "tags": [
+      "daily",
+      "phone",
+      "night"
+    ],
+    "participants": []
+  },
+  {
+    "id": "bb8f901b8825d136",
+    "date": "2026-07-02",
+    "kind": "goal_seed",
+    "template_id": "old_score_found",
+    "description": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。",
+    "tags": [
+      "score",
+      "goal",
+      "book"
+    ],
+    "participants": []
+  },
+  {
+    "id": "6abb6194647673a7",
+    "date": "2026-07-02",
+    "kind": "ambient",
+    "template_id": "city_walk_instead_subway",
+    "description": "天气还好，她没有进地铁，沿着河边慢慢走回南溪巷方向。",
+    "tags": [
+      "city",
+      "transport",
+      "rest",
+      "frugal"
+    ],
+    "participants": []
+  },
+  {
+    "id": "f2ea6abd7dae131b",
+    "date": "2026-07-02",
+    "kind": "ambient",
+    "template_id": "phone_old_photo",
+    "description": "手机相册推送了一张去年的照片。她看了一下日期原来已经过了一年了。",
+    "tags": [
+      "daily",
+      "memory"
+    ],
+    "participants": []
+  },
+  {
+    "id": "2d89ea775d2d2892",
+    "date": "2026-07-02",
+    "kind": "ambient",
+    "template_id": "library_quiet_hour",
+    "description": "路过社区阅览室时里面很安静她站在门口看了一眼就走了进去翻了翻旧杂志。",
+    "tags": [
+      "village",
+      "daily",
+      "rest"
+    ],
+    "participants": []
+  },
+  {
+    "id": "37101dba509351a4",
+    "date": "2026-07-02",
+    "kind": "ambient",
+    "template_id": "evening_sunset_quiet",
+    "description": "傍晚的云好看得不真实。她站在院子里看了很久直到蚊子开始咬她。",
+    "tags": [
+      "village",
+      "daily",
+      "rest"
+    ],
+    "participants": []
+  },
+  {
+    "id": "a722b2c3f811b4e6",
+    "date": "2026-07-02",
+    "kind": "ambient",
+    "template_id": "foggy_lane_walk",
+    "description": "雾很大巷子看起来不像平时的巷子。她在门口站了一会儿决定今天不走远了。",
+    "tags": [
+      "weather",
+      "village",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "8081700ed997ed38",
+    "date": "2026-07-02",
+    "kind": "expense",
+    "template_id": "city_studio_overnight",
+    "description": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。",
+    "tags": [
+      "city",
+      "studio",
+      "night"
+    ],
+    "participants": []
+  },
+  {
+    "id": "18339d272f6479d7",
+    "date": "2026-07-02",
+    "kind": "income",
+    "template_id": "bailout_zhao_fish",
+    "description": "谢老头说'我家那鱼塘今年还行，你拿点去'，给了几条鱼和一小袋米。",
+    "tags": [
+      "village",
+      "neighbor",
+      "gift",
+      "bailout"
+    ],
+    "participants": [
+      "npc_grandpa_zhao"
+    ]
+  },
+  {
+    "id": "81736ba9919c7926",
+    "date": "2026-07-02",
+    "kind": "expense",
+    "template_id": "violin_string_change",
+    "description": "琴弦已经撑到极限，还是换了新的。",
+    "tags": [
+      "instrument",
+      "repair"
+    ],
+    "participants": []
+  },
+  {
+    "id": "5bd440d3fe9d559e",
+    "date": "2026-07-03",
+    "kind": "network",
+    "channel": "concert",
+    "old": 0.51,
+    "new": 0.535,
+    "delta": 0.025,
+    "reason": "陈理人继续把短期演出机会优先告诉她。"
+  },
+  {
+    "id": "1a07f0737a209137",
+    "date": "2026-07-03",
+    "kind": "reputation",
+    "delta": 0.006,
+    "reason": "陈理人继续把短期演出机会优先告诉她。"
+  },
+  {
+    "id": "63adaa9c59730bb1",
+    "date": "2026-07-03",
+    "kind": "ambient",
+    "template_id": "night_market_noise",
+    "description": "二十三楼下的夜市和酒吧街一直到很晚都没安静，年轻人互相勾着肩从灯里走过。",
+    "tags": [
+      "city",
+      "night",
+      "studio"
+    ],
+    "participants": []
+  }
+]

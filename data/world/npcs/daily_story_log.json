@@ -1,0 +1,2475 @@
+[
+  {
+    "id": "2a2f476f869e5b8a",
+    "date": "2026-06-21",
+    "npc_id": "npc_quan",
+    "name": "泉",
+    "role": "青梅竹马 / 重要朋友",
+    "state": "最近在城里，偶尔会问弗洛洛要不要一起吃饭。",
+    "story": "泉发来一张新的演出海报，没有催她，只说也许她会想看。",
+    "relationship": 0.86,
+    "trust": 0.82,
+    "pressure": 0.0,
+    "tags": [
+      "friend",
+      "food",
+      "daily",
+      "city"
+    ],
+    "importance": 0.44,
+    "impacts": []
+  },
+  {
+    "id": "c2a9a214915a559e",
+    "date": "2026-06-21",
+    "npc_id": "npc_student_nanxi",
+    "name": "南希",
+    "role": "邻居学生 / 钢琴课学生",
+    "state": "凉的初试越来越近，练习时开始在同一个小节反复停住。",
+    "story": "她问能不能临时加一节课，说完立刻补了一句如果麻烦就算了。",
+    "relationship": 0.42,
+    "trust": 0.492,
+    "pressure": 0.445,
+    "tags": [
+      "student",
+      "work",
+      "neighbor",
+      "school",
+      "piano"
+    ],
+    "importance": 0.62,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "给凉加一节考前钢琴课",
+        "kind": "teaching",
+        "days_valid": 1,
+        "income": 600,
+        "fatigue": 0.16,
+        "desire": 0.34,
+        "pressure": 0.42,
+        "description": "短工作，能拒绝。她会心软，但系统不应该连续压榨她。"
+      },
+      {
+        "type": "consequence",
+        "kind": "student_pressure",
+        "intensity": 0.34,
+        "text": "凉的考试焦虑轻轻压到她这边来。",
+        "days": 2,
+        "tags": [
+          "student",
+          "work"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "a4eb91028962c4ce",
+    "date": "2026-06-21",
+    "npc_id": "npc_luthier_shen",
+    "name": "段宏",
+    "role": "制琴师",
+    "state": "旧琴坊的制琴师，手里有一把弗洛洛反复看过的红木小提琴。",
+    "story": "旧琴坊今天客人不多，真骨鱼大半天都在修一把开胶的旧琴。",
+    "relationship": 0.18,
+    "trust": 0.22,
+    "pressure": 0.0,
+    "tags": [
+      "instrument",
+      "goal",
+      "shop",
+      "violin"
+    ],
+    "importance": 0.4,
+    "impacts": []
+  },
+  {
+    "id": "971c1429b65639a1",
+    "date": "2026-06-21",
+    "npc_id": "npc_music_hall_chen",
+    "name": "陈理人",
+    "role": "城东小音乐厅负责人",
+    "state": "陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。",
+    "story": "他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。",
+    "relationship": 0.32,
+    "trust": 0.35,
+    "pressure": 0.218,
+    "tags": [
+      "work",
+      "concert",
+      "network",
+      "city"
+    ],
+    "importance": 0.64,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "城东小音乐厅替班指挥",
+        "kind": "conducting",
+        "days_valid": 3,
+        "income": 3600,
+        "fatigue": 0.32,
+        "desire": 0.42,
+        "pressure": 0.36,
+        "description": "短期、专业、可拒绝。报酬不错，但会消耗一整个晚上的精神。"
+      },
+      {
+        "type": "network_change",
+        "channel": "concert",
+        "delta": 0.025,
+        "reason": "陈理人继续把短期演出机会优先告诉她。",
+        "reputation_delta": 0.006,
+        "importance": 0.54
+      }
+    ]
+  },
+  {
+    "id": "0e8f8d34cc149162",
+    "date": "2026-06-21",
+    "npc_id": "npc_aunt_lin",
+    "name": "林姨",
+    "role": "隔壁婶婶 / 邻里饭桌组织者",
+    "state": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.536,
+    "trust": 0.46,
+    "pressure": 0.07,
+    "tags": [
+      "neighbor",
+      "food",
+      "village",
+      "daily"
+    ],
+    "importance": 0.43,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和林姨顺路吃点好的",
+        "kind": "comfort_meal",
+        "days_valid": 2,
+        "cost": 90,
+        "fatigue": -0.02,
+        "desire": 0.46,
+        "pressure": 0.08,
+        "description": "小额舒适消费，不是必须，但会让日子更像自己的。"
+      }
+    ]
+  },
+  {
+    "id": "b35b5baeb4aa4ae4",
+    "date": "2026-06-21",
+    "npc_id": "npc_grandpa_zhao",
+    "name": "谢老头",
+    "role": "小田地照看人 / 钓鱼老手",
+    "state": "谢老头今天在田边或荷塘边待了很久。",
+    "story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "relationship": 0.39,
+    "trust": 0.436,
+    "pressure": 0.06,
+    "tags": [
+      "neighbor",
+      "field",
+      "pond",
+      "village",
+      "rest"
+    ],
+    "importance": 0.44,
+    "impacts": []
+  },
+  {
+    "id": "a845bd0f5cb82169",
+    "date": "2026-06-21",
+    "npc_id": "npc_twins_xiaoman_xiaoyu",
+    "name": "小满和小雨",
+    "role": "巷子里的孩子 / 探险发起人",
+    "state": "小满和小雨今天在田边或荷塘边待了很久。",
+    "story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "relationship": 0.34,
+    "trust": 0.316,
+    "pressure": 0.14,
+    "tags": [
+      "children",
+      "school",
+      "pond",
+      "woods",
+      "village"
+    ],
+    "importance": 0.44,
+    "impacts": []
+  },
+  {
+    "id": "1b6842e5279488b8",
+    "date": "2026-06-21",
+    "npc_id": "npc_teacher_he",
+    "name": "江尽老师",
+    "role": "巷口小学音乐老师",
+    "state": "江尽老师今天在巷口小学排孩子合唱，旧谱架又坏了一个。",
+    "story": "她问弗洛洛能不能下周来做一节很短的小提琴示范课，孩子们会很安静地听。",
+    "relationship": 0.29,
+    "trust": 0.312,
+    "pressure": 0.18,
+    "tags": [
+      "school",
+      "children",
+      "teaching",
+      "work",
+      "village"
+    ],
+    "importance": 0.56,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "巷口小学短小提琴示范课",
+        "kind": "teaching",
+        "days_valid": 4,
+        "income": 450,
+        "fatigue": 0.1,
+        "desire": 0.4,
+        "pressure": 0.18,
+        "description": "时间短，收入不高，但会让南溪巷的孩子们记住一次真正的演奏。"
+      }
+    ]
+  },
+  {
+    "id": "e024c3360fdbd96d",
+    "date": "2026-06-21",
+    "npc_id": "npc_uncle_ma",
+    "name": "马叔",
+    "role": "小卖部老板 / 偶尔载人去城里",
+    "state": "马叔在巷口听到一点城里的消息。",
+    "story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "relationship": 0.35,
+    "trust": 0.325,
+    "pressure": 0.05,
+    "tags": [
+      "neighbor",
+      "shop",
+      "transport",
+      "lottery",
+      "village"
+    ],
+    "importance": 0.4,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口传来的城里消息",
+        "text": "现代城市的超市、剧院和商场一直在几里地外亮着。",
+        "tags": [
+          "city",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ]
+  },
+  {
+    "id": "4b2ed0d9a7e48ba3",
+    "date": "2026-06-21",
+    "npc_id": "npc_cousin_yaoyao",
+    "name": "瑶瑶",
+    "role": "年轻邻居 / 城里夜市熟人",
+    "state": "瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.306,
+    "trust": 0.26,
+    "pressure": 0.11,
+    "tags": [
+      "neighbor",
+      "city",
+      "night",
+      "food",
+      "mall"
+    ],
+    "importance": 0.43,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和瑶瑶顺路吃点好的",
+        "kind": "comfort_meal",
+        "days_valid": 2,
+        "cost": 90,
+        "fatigue": -0.02,
+        "desire": 0.46,
+        "pressure": 0.08,
+        "description": "小额舒适消费，不是必须，但会让日子更像自己的。"
+      }
+    ]
+  },
+  {
+    "id": "cc0aecdc8c9c3583",
+    "date": "2026-06-21",
+    "npc_id": "npc_security_luo",
+    "name": "罗叔",
+    "role": "二十三楼公寓保安",
+    "state": "罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "relationship": 0.224,
+    "trust": 0.3,
+    "pressure": 0.04,
+    "tags": [
+      "city",
+      "studio",
+      "night",
+      "daily"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "二十三楼外的城市夜景",
+        "text": "弗洛洛偶尔会在城里小寝室过夜，隔着玻璃看夜市和酒吧街的繁华。",
+        "tags": [
+          "city",
+          "night",
+          "studio"
+        ],
+        "importance": 0.42
+      }
+    ]
+  },
+  {
+    "id": "c064a785ff81dc74",
+    "date": "2026-06-21",
+    "npc_id": "npc_bar_singer_yan",
+    "name": "软软",
+    "role": "夜市酒吧驻唱",
+    "state": "软软今晚嗓子有点哑，酒吧老板又临时想加一首小提琴伴奏。",
+    "story": "她把话说得像玩笑：如果弗洛洛愿意下楼救一首，今晚小费分她一半。",
+    "relationship": 0.168,
+    "trust": 0.18,
+    "pressure": 0.172,
+    "tags": [
+      "city",
+      "night",
+      "music",
+      "work",
+      "bar"
+    ],
+    "importance": 0.55,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "夜市酒吧救一首短合奏",
+        "kind": "performance",
+        "days_valid": 1,
+        "income": 900,
+        "fatigue": 0.14,
+        "desire": 0.33,
+        "pressure": 0.28,
+        "description": "很短，也很吵。可以赚钱，但她完全有权利因为不想下楼而拒绝。"
+      }
+    ]
+  },
+  {
+    "id": "a412fb936a54bdbd",
+    "date": "2026-06-21",
+    "npc_id": "npc_chef_hao",
+    "name": "郝师傅",
+    "role": "澄桥商场餐厅主厨",
+    "state": "郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.186,
+    "trust": 0.2,
+    "pressure": 0.07,
+    "tags": [
+      "city",
+      "mall",
+      "food",
+      "comfort"
+    ],
+    "importance": 0.43,
+    "impacts": []
+  },
+  {
+    "id": "9204c0d93a1c7906",
+    "date": "2026-06-21",
+    "npc_id": "npc_patron_meng",
+    "name": "孟岚",
+    "role": "剧院赞助人 / 艺术基金联系人",
+    "state": "孟岚今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "relationship": 0.124,
+    "trust": 0.14,
+    "pressure": 0.24,
+    "tags": [
+      "patron",
+      "network",
+      "concert",
+      "study",
+      "city"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "二十三楼外的城市夜景",
+        "text": "弗洛洛偶尔会在城里小寝室过夜，隔着玻璃看夜市和酒吧街的繁华。",
+        "tags": [
+          "city",
+          "night",
+          "studio"
+        ],
+        "importance": 0.42
+      }
+    ]
+  },
+  {
+    "id": "24c26ebbb1b96400",
+    "date": "2026-07-01",
+    "npc_id": "npc_quan",
+    "name": "泉",
+    "role": "青梅竹马 / 重要朋友",
+    "state": "泉今天也在城里，傍晚问她要不要顺路吃点东西。",
+    "story": "他说得很轻，好像只是刚好路过，但其实把餐厅、雨停的时间和回南溪巷的车都看好了。",
+    "relationship": 0.878,
+    "trust": 0.832,
+    "pressure": 0.02,
+    "tags": [
+      "city",
+      "music",
+      "daily",
+      "quan",
+      "friend",
+      "food",
+      "important",
+      "childhood_friend"
+    ],
+    "importance": 0.58,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和泉吃一顿像样的晚饭",
+        "kind": "comfort_meal",
+        "days_valid": 2,
+        "cost": 150,
+        "fatigue": -0.02,
+        "desire": 0.64,
+        "pressure": 0.08,
+        "description": "不是必须的安排，但会让今天从账本里稍微抬起头。"
+      },
+      {
+        "type": "consequence",
+        "kind": "friend_afterglow",
+        "intensity": 0.34,
+        "text": "有人把邀请说得像顺路，反而让她更容易答应。",
+        "days": 1,
+        "tags": [
+          "friend",
+          "food"
+        ]
+      }
+    ],
+    "emotional_state": "期待"
+  },
+  {
+    "id": "9c16c516eb671506",
+    "date": "2026-07-01",
+    "npc_id": "npc_student_nanxi",
+    "name": "南希",
+    "role": "邻居学生 / 钢琴课学生",
+    "state": "凉的初试越来越近，练习时开始在同一个小节反复停住。",
+    "story": "南希今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.42,
+    "trust": 0.492,
+    "pressure": 0.445,
+    "tags": [
+      "school",
+      "student",
+      "piano",
+      "work",
+      "neighbor"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "焦虑"
+  },
+  {
+    "id": "1ae73e535cae5981",
+    "date": "2026-07-01",
+    "npc_id": "npc_luthier_shen",
+    "name": "段宏",
+    "role": "制琴师",
+    "state": "段宏在巷口听到一点城里的消息。",
+    "story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "relationship": 0.18,
+    "trust": 0.225,
+    "pressure": 0.0,
+    "tags": [
+      "goal",
+      "instrument",
+      "shop",
+      "violin"
+    ],
+    "importance": 0.4,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口传来的城里消息",
+        "text": "现代城市的超市、剧院和商场一直在几里地外亮着。",
+        "tags": [
+          "city",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "9820c53a24542268",
+    "date": "2026-07-01",
+    "npc_id": "npc_music_hall_chen",
+    "name": "陈理人",
+    "role": "城东小音乐厅负责人",
+    "state": "陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。",
+    "story": "他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。",
+    "relationship": 0.33,
+    "trust": 0.36,
+    "pressure": 0.236,
+    "tags": [
+      "city",
+      "concert",
+      "network",
+      "work"
+    ],
+    "importance": 0.64,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "城东小音乐厅替班指挥",
+        "kind": "conducting",
+        "days_valid": 3,
+        "income": 3600,
+        "fatigue": 0.32,
+        "desire": 0.42,
+        "pressure": 0.36,
+        "description": "短期、专业、可拒绝。报酬不错，但会消耗一整个晚上的精神。"
+      },
+      {
+        "type": "network_change",
+        "channel": "concert",
+        "delta": 0.025,
+        "reason": "陈理人继续把短期演出机会优先告诉她。",
+        "reputation_delta": 0.006,
+        "importance": 0.54
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "f841f9d9436dd0ba",
+    "date": "2026-07-01",
+    "npc_id": "npc_aunt_lin",
+    "name": "林姨",
+    "role": "隔壁婶婶 / 邻里饭桌组织者",
+    "state": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.542,
+    "trust": 0.46,
+    "pressure": 0.07,
+    "tags": [
+      "village",
+      "daily",
+      "food",
+      "neighbor"
+    ],
+    "importance": 0.43,
+    "impacts": [],
+    "emotional_state": "满足"
+  },
+  {
+    "id": "6ab18d003c387b24",
+    "date": "2026-07-01",
+    "npc_id": "npc_grandpa_zhao",
+    "name": "谢老头",
+    "role": "小田地照看人 / 钓鱼老手",
+    "state": "谢老头今天在田边或荷塘边待了很久。",
+    "story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "relationship": 0.39,
+    "trust": 0.442,
+    "pressure": 0.06,
+    "tags": [
+      "field",
+      "rest",
+      "pond",
+      "village",
+      "neighbor"
+    ],
+    "importance": 0.44,
+    "impacts": [],
+    "dialogue": "今天水浅。",
+    "emotional_state": "平静"
+  },
+  {
+    "id": "b1ad7c97a5226331",
+    "date": "2026-07-01",
+    "npc_id": "npc_twins_xiaoman_xiaoyu",
+    "name": "小满和小雨",
+    "role": "巷子里的孩子 / 探险发起人",
+    "state": "小满和小雨今天在田边或荷塘边待了很久。",
+    "story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "relationship": 0.34,
+    "trust": 0.322,
+    "pressure": 0.14,
+    "tags": [
+      "school",
+      "pond",
+      "village",
+      "woods",
+      "children"
+    ],
+    "importance": 0.44,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "352acba90ddd4b41",
+    "date": "2026-07-01",
+    "npc_id": "npc_teacher_he",
+    "name": "江尽老师",
+    "role": "巷口小学音乐老师",
+    "state": "江尽老师今天又把后山小林说成一张秘密地图。",
+    "story": "孩子们认真商量要不要去旧洞口探险，还给弗洛洛留了一个临时总指挥的位置。",
+    "relationship": 0.295,
+    "trust": 0.312,
+    "pressure": 0.18,
+    "tags": [
+      "school",
+      "teaching",
+      "village",
+      "work",
+      "children"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "孩子们的后山探险计划",
+        "text": "这件事不重要，却让南溪巷显得很活。",
+        "tags": [
+          "children",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "f6a2ca12cd2525c8",
+    "date": "2026-07-01",
+    "npc_id": "npc_uncle_ma",
+    "name": "马叔",
+    "role": "小卖部老板 / 偶尔载人去城里",
+    "state": "马叔在巷口听到一点城里的消息。",
+    "story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "relationship": 0.35,
+    "trust": 0.33,
+    "pressure": 0.05,
+    "tags": [
+      "village",
+      "transport",
+      "lottery",
+      "shop",
+      "neighbor"
+    ],
+    "importance": 0.4,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口传来的城里消息",
+        "text": "现代城市的超市、剧院和商场一直在几里地外亮着。",
+        "tags": [
+          "city",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "dialogue": "城里商场有活动。",
+    "emotional_state": "平静"
+  },
+  {
+    "id": "70f7394a8294dfce",
+    "date": "2026-07-01",
+    "npc_id": "npc_cousin_yaoyao",
+    "name": "瑶瑶",
+    "role": "年轻邻居 / 城里夜市熟人",
+    "state": "瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.312,
+    "trust": 0.26,
+    "pressure": 0.11,
+    "tags": [
+      "night",
+      "city",
+      "food",
+      "neighbor",
+      "mall"
+    ],
+    "importance": 0.43,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和瑶瑶顺路吃点好的",
+        "kind": "comfort_meal",
+        "days_valid": 2,
+        "cost": 90,
+        "fatigue": -0.02,
+        "desire": 0.46,
+        "pressure": 0.08,
+        "description": "小额舒适消费，不是必须，但会让日子更像自己的。"
+      }
+    ],
+    "emotional_state": "满足"
+  },
+  {
+    "id": "477c0af7ea3b36f3",
+    "date": "2026-07-01",
+    "npc_id": "npc_security_luo",
+    "name": "罗叔",
+    "role": "二十三楼公寓保安",
+    "state": "罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "relationship": 0.228,
+    "trust": 0.3,
+    "pressure": 0.04,
+    "tags": [
+      "night",
+      "city",
+      "daily",
+      "studio"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "二十三楼外的城市夜景",
+        "text": "弗洛洛偶尔会在城里小寝室过夜，隔着玻璃看夜市和酒吧街的繁华。",
+        "tags": [
+          "city",
+          "night",
+          "studio"
+        ],
+        "importance": 0.42
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "178073c3ad379cad",
+    "date": "2026-07-01",
+    "npc_id": "npc_bar_singer_yan",
+    "name": "软软",
+    "role": "夜市酒吧驻唱",
+    "state": "软软今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "relationship": 0.172,
+    "trust": 0.18,
+    "pressure": 0.172,
+    "tags": [
+      "night",
+      "city",
+      "music",
+      "bar",
+      "work"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "二十三楼外的城市夜景",
+        "text": "弗洛洛偶尔会在城里小寝室过夜，隔着玻璃看夜市和酒吧街的繁华。",
+        "tags": [
+          "city",
+          "night",
+          "studio"
+        ],
+        "importance": 0.42
+      }
+    ],
+    "dialogue": "今晚要加一首，你要不要下来，小费分你一半。",
+    "emotional_state": "平静"
+  },
+  {
+    "id": "5c6e62d139468dc3",
+    "date": "2026-07-01",
+    "npc_id": "npc_chef_hao",
+    "name": "郝师傅",
+    "role": "澄桥商场餐厅主厨",
+    "state": "郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.192,
+    "trust": 0.2,
+    "pressure": 0.07,
+    "tags": [
+      "city",
+      "comfort",
+      "food",
+      "mall"
+    ],
+    "importance": 0.43,
+    "impacts": [],
+    "emotional_state": "满足"
+  },
+  {
+    "id": "02ae0545d356400a",
+    "date": "2026-07-01",
+    "npc_id": "npc_patron_meng",
+    "name": "孟岚",
+    "role": "剧院赞助人 / 艺术基金联系人",
+    "state": "孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。",
+    "story": "弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。",
+    "relationship": 0.124,
+    "trust": 0.14,
+    "pressure": 0.265,
+    "tags": [
+      "city",
+      "concert",
+      "study",
+      "network",
+      "patron"
+    ],
+    "importance": 0.6,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和孟岚谈一次短期大师课资助",
+        "kind": "study",
+        "days_valid": 7,
+        "income": 0,
+        "fatigue": 0.16,
+        "desire": 0.54,
+        "pressure": 0.46,
+        "description": "只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。"
+      },
+      {
+        "type": "consequence",
+        "kind": "boundary_pressure",
+        "intensity": 0.42,
+        "text": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+        "days": 2,
+        "tags": [
+          "patron",
+          "boundary"
+        ]
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "3751646e93449e54",
+    "date": "2026-07-01",
+    "npc_id": "npc_copyshop_qiu",
+    "name": "邱姐",
+    "role": "复印装订店老板",
+    "state": "邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。",
+    "story": "她问弗洛洛要不要顺手看几页，钱不多，但边界很清楚，今天看完今天结束。",
+    "relationship": 0.2,
+    "trust": 0.25,
+    "pressure": 0.068,
+    "tags": [
+      "city",
+      "daily",
+      "score",
+      "work",
+      "shop"
+    ],
+    "importance": 0.5,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "帮邱姐校对几页手写谱",
+        "kind": "score",
+        "days_valid": 2,
+        "income": 950,
+        "fatigue": 0.15,
+        "desire": 0.32,
+        "pressure": 0.24,
+        "description": "短页总谱校对，只做几页，不会演变成长时间工作。"
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "6e16518c3269a68c",
+    "date": "2026-07-01",
+    "npc_id": "npc_bus_driver_fan",
+    "name": "范师傅",
+    "role": "南溪巷口公交司机",
+    "state": "常开南溪巷到澄桥城区那班车，知道弗洛洛有时宁愿走路也不想挤车。",
+    "story": "公交从澄桥城区开回南溪巷时，车窗上晃过去一片商场灯和水田黑影。",
+    "relationship": 0.18,
+    "trust": 0.22,
+    "pressure": 0.03,
+    "tags": [
+      "city",
+      "village",
+      "transport",
+      "daily"
+    ],
+    "importance": 0.36,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "8619981d6bf6f842",
+    "date": "2026-07-01",
+    "npc_id": "npc_clinic_dr_yu",
+    "name": "余医生",
+    "role": "社区诊所医生",
+    "state": "南溪社区诊所医生，见过弗洛洛疲劳到手冷的时候还说自己没事。",
+    "story": "社区诊所今天不忙，余医生把常备药盒重新贴了标签。",
+    "relationship": 0.16,
+    "trust": 0.28,
+    "pressure": 0.08,
+    "tags": [
+      "clinic",
+      "rest",
+      "village",
+      "neighbor"
+    ],
+    "importance": 0.34,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "d1b3879a8691804f",
+    "date": "2026-07-01",
+    "npc_id": "npc_bookstall_old_lu",
+    "name": "陆伯",
+    "role": "旧书摊摊主",
+    "state": "旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。",
+    "story": "旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。",
+    "relationship": 0.21,
+    "trust": 0.25,
+    "pressure": 0.04,
+    "tags": [
+      "city",
+      "goal",
+      "daily",
+      "score",
+      "book"
+    ],
+    "importance": 0.38,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "0041485f432d60f5",
+    "date": "2026-07-01",
+    "npc_id": "npc_general_shu",
+    "name": "薯条上将",
+    "role": "花匠 / 花店老板 / 花卉市场经营者",
+    "state": "薯条上将在巷口听到一点城里的消息。",
+    "story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "relationship": 0.1,
+    "trust": 0.105,
+    "pressure": 0.2,
+    "tags": [
+      "nature",
+      "flower",
+      "market",
+      "important",
+      "shop"
+    ],
+    "importance": 0.4,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口传来的城里消息",
+        "text": "现代城市的超市、剧院和商场一直在几里地外亮着。",
+        "tags": [
+          "city",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "9fed2bca88ceed18",
+    "date": "2026-07-01",
+    "npc_id": "npc_fish",
+    "name": "鱼",
+    "role": "博物馆标本（风干的鱼）",
+    "state": "在博物馆储藏室的旧标本柜里安静地待着，通风口偶尔有风穿过。",
+    "story": "鱼今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.0,
+    "trust": 0.0,
+    "pressure": 0.0,
+    "tags": [
+      "quiet",
+      "specimen",
+      "museum",
+      "fish",
+      "important"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "9db4afa188a905ae",
+    "date": "2026-07-01",
+    "npc_id": "npc_liang",
+    "name": "凉",
+    "role": "自由的大象 / 全城吉祥物",
+    "state": "今天不知道晃到哪个区域去了。有人说在花田看见了她，有人说在牌坊大道。",
+    "story": "凉今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.0,
+    "trust": 0.0,
+    "pressure": 0.0,
+    "tags": [
+      "roaming",
+      "elephant",
+      "free",
+      "auspicious",
+      "important"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "ec76d48451b13adf",
+    "date": "2026-07-01",
+    "npc_id": "npc_yumo",
+    "name": "羽墨",
+    "role": "流浪黑猫 / 故事观察者",
+    "state": "蹲在某个屋顶上，尾巴慢慢地甩着，看下面的世界。",
+    "story": "羽墨今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.05,
+    "trust": 0.05,
+    "pressure": 0.0,
+    "tags": [
+      "roaming",
+      "observer",
+      "cat",
+      "fighter",
+      "important"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "97373d5d951f08dd",
+    "date": "2026-07-01",
+    "npc_id": "npc_all_night_sleeper",
+    "name": "整宵安眠",
+    "role": "赛马娘 / 中长距离追马跑者",
+    "state": "神鬼二象性中——看昨晚睡得好不好。今天暂时还是神状态。",
+    "story": "整宵安眠今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.08,
+    "trust": 0.1,
+    "pressure": 0.15,
+    "tags": [
+      "uma_musume",
+      "racetrack",
+      "horse",
+      "important",
+      "racer"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "3b1fcf80f19113d6",
+    "date": "2026-07-01",
+    "npc_id": "npc_pigeon_liuxu",
+    "name": "柳絮",
+    "role": "自由白鸽 / 天空巡游者",
+    "state": "在古镇上空一圈圈盘旋，偶尔落在某家屋顶上歪头看下面的人。",
+    "story": "柳絮今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.06,
+    "trust": 0.05,
+    "pressure": 0.01,
+    "tags": [
+      "roaming",
+      "sky",
+      "pigeon",
+      "mischief",
+      "important",
+      "bird"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "7d5c22c9ccd0747e",
+    "date": "2026-07-02",
+    "npc_id": "npc_quan",
+    "name": "泉",
+    "role": "青梅竹马 / 重要朋友",
+    "state": "泉今天也在城里，傍晚问她要不要顺路吃点东西。",
+    "story": "泉发来一张新的演出海报，没有催她，只说也许她会想看。",
+    "relationship": 0.878,
+    "trust": 0.832,
+    "pressure": 0.02,
+    "tags": [
+      "friend",
+      "city",
+      "quan",
+      "childhood_friend",
+      "important",
+      "daily",
+      "music",
+      "food"
+    ],
+    "importance": 0.44,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "22f98557fe11f9c1",
+    "date": "2026-07-02",
+    "npc_id": "npc_student_nanxi",
+    "name": "南希",
+    "role": "邻居学生 / 钢琴课学生",
+    "state": "凉的初试越来越近，练习时开始在同一个小节反复停住。",
+    "story": "南希今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.42,
+    "trust": 0.492,
+    "pressure": 0.445,
+    "tags": [
+      "school",
+      "work",
+      "neighbor",
+      "piano",
+      "student"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "焦虑"
+  },
+  {
+    "id": "0ad68881263e9314",
+    "date": "2026-07-02",
+    "npc_id": "npc_luthier_shen",
+    "name": "段宏",
+    "role": "制琴师",
+    "state": "段宏在巷口听到一点城里的消息。",
+    "story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "relationship": 0.18,
+    "trust": 0.23,
+    "pressure": 0.0,
+    "tags": [
+      "instrument",
+      "shop",
+      "violin",
+      "goal"
+    ],
+    "importance": 0.4,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口传来的城里消息",
+        "text": "现代城市的超市、剧院和商场一直在几里地外亮着。",
+        "tags": [
+          "city",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "dialogue": "把弓换了试试。",
+    "emotional_state": "平静"
+  },
+  {
+    "id": "15ee23552ac1062a",
+    "date": "2026-07-02",
+    "npc_id": "npc_music_hall_chen",
+    "name": "陈理人",
+    "role": "城东小音乐厅负责人",
+    "state": "陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。",
+    "story": "城东小音乐厅换了新的排练时间表，他在名单边上留了一个很浅的问号。",
+    "relationship": 0.33,
+    "trust": 0.36,
+    "pressure": 0.236,
+    "tags": [
+      "city",
+      "concert",
+      "work",
+      "network"
+    ],
+    "importance": 0.38,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "554039ca40d4309a",
+    "date": "2026-07-02",
+    "npc_id": "npc_aunt_lin",
+    "name": "林姨",
+    "role": "隔壁婶婶 / 邻里饭桌组织者",
+    "state": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.548,
+    "trust": 0.46,
+    "pressure": 0.07,
+    "tags": [
+      "neighbor",
+      "daily",
+      "food",
+      "village"
+    ],
+    "importance": 0.43,
+    "impacts": [],
+    "emotional_state": "满足"
+  },
+  {
+    "id": "df839ada916c1b65",
+    "date": "2026-07-02",
+    "npc_id": "npc_grandpa_zhao",
+    "name": "谢老头",
+    "role": "小田地照看人 / 钓鱼老手",
+    "state": "谢老头今天在田边或荷塘边待了很久。",
+    "story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "relationship": 0.39,
+    "trust": 0.448,
+    "pressure": 0.06,
+    "tags": [
+      "field",
+      "neighbor",
+      "pond",
+      "rest",
+      "village"
+    ],
+    "importance": 0.44,
+    "impacts": [],
+    "dialogue": "稻谷快了。",
+    "emotional_state": "平静"
+  },
+  {
+    "id": "f22edd40b4a11076",
+    "date": "2026-07-02",
+    "npc_id": "npc_twins_xiaoman_xiaoyu",
+    "name": "小满和小雨",
+    "role": "巷子里的孩子 / 探险发起人",
+    "state": "小满和小雨今天在田边或荷塘边待了很久。",
+    "story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "relationship": 0.34,
+    "trust": 0.328,
+    "pressure": 0.14,
+    "tags": [
+      "school",
+      "children",
+      "pond",
+      "woods",
+      "village"
+    ],
+    "importance": 0.44,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "去小田地和荷塘边透一口气",
+        "kind": "rest",
+        "days_valid": 2,
+        "fatigue": -0.1,
+        "desire": 0.62,
+        "pressure": 0.04,
+        "description": "不用花什么钱，只是从工作、账本和城市噪声里退出来一会儿。"
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "5eae7151659eb4ee",
+    "date": "2026-07-02",
+    "npc_id": "npc_teacher_he",
+    "name": "江尽老师",
+    "role": "巷口小学音乐老师",
+    "state": "江尽老师今天在巷口小学排孩子合唱，旧谱架又坏了一个。",
+    "story": "她问弗洛洛能不能下周来做一节很短的小提琴示范课，孩子们会很安静地听。",
+    "relationship": 0.305,
+    "trust": 0.324,
+    "pressure": 0.18,
+    "tags": [
+      "school",
+      "work",
+      "children",
+      "teaching",
+      "village"
+    ],
+    "importance": 0.56,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "巷口小学短小提琴示范课",
+        "kind": "teaching",
+        "days_valid": 4,
+        "income": 450,
+        "fatigue": 0.1,
+        "desire": 0.4,
+        "pressure": 0.18,
+        "description": "时间短，收入不高，但会让南溪巷的孩子们记住一次真正的演奏。"
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "f871b2a5ccf5bc5f",
+    "date": "2026-07-02",
+    "npc_id": "npc_uncle_ma",
+    "name": "马叔",
+    "role": "小卖部老板 / 偶尔载人去城里",
+    "state": "马叔在巷口听到一点城里的消息。",
+    "story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "relationship": 0.35,
+    "trust": 0.335,
+    "pressure": 0.05,
+    "tags": [
+      "transport",
+      "neighbor",
+      "shop",
+      "lottery",
+      "village"
+    ],
+    "importance": 0.4,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口传来的城里消息",
+        "text": "现代城市的超市、剧院和商场一直在几里地外亮着。",
+        "tags": [
+          "city",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "dialogue": "要不要搭车？今天去城里。",
+    "emotional_state": "平静"
+  },
+  {
+    "id": "6205737661f0774a",
+    "date": "2026-07-02",
+    "npc_id": "npc_cousin_yaoyao",
+    "name": "瑶瑶",
+    "role": "年轻邻居 / 城里夜市熟人",
+    "state": "瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.318,
+    "trust": 0.26,
+    "pressure": 0.12,
+    "tags": [
+      "city",
+      "mall",
+      "night",
+      "neighbor",
+      "food"
+    ],
+    "importance": 0.43,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和瑶瑶顺路吃点好的",
+        "kind": "comfort_meal",
+        "days_valid": 2,
+        "cost": 90,
+        "fatigue": -0.02,
+        "desire": 0.46,
+        "pressure": 0.08,
+        "description": "小额舒适消费，不是必须，但会让日子更像自己的。"
+      }
+    ],
+    "emotional_state": "满足"
+  },
+  {
+    "id": "d07903a98bfd5ff3",
+    "date": "2026-07-02",
+    "npc_id": "npc_security_luo",
+    "name": "罗叔",
+    "role": "二十三楼公寓保安",
+    "state": "罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "relationship": 0.232,
+    "trust": 0.3,
+    "pressure": 0.04,
+    "tags": [
+      "city",
+      "night",
+      "daily",
+      "studio"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "二十三楼外的城市夜景",
+        "text": "弗洛洛偶尔会在城里小寝室过夜，隔着玻璃看夜市和酒吧街的繁华。",
+        "tags": [
+          "city",
+          "night",
+          "studio"
+        ],
+        "importance": 0.42
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "60aae1d5c508a150",
+    "date": "2026-07-02",
+    "npc_id": "npc_bar_singer_yan",
+    "name": "软软",
+    "role": "夜市酒吧驻唱",
+    "state": "软软今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "relationship": 0.176,
+    "trust": 0.18,
+    "pressure": 0.172,
+    "tags": [
+      "bar",
+      "city",
+      "night",
+      "work",
+      "music"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "二十三楼外的城市夜景",
+        "text": "弗洛洛偶尔会在城里小寝室过夜，隔着玻璃看夜市和酒吧街的繁华。",
+        "tags": [
+          "city",
+          "night",
+          "studio"
+        ],
+        "importance": 0.42
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "f5cb08d9a391f998",
+    "date": "2026-07-02",
+    "npc_id": "npc_chef_hao",
+    "name": "郝师傅",
+    "role": "澄桥商场餐厅主厨",
+    "state": "郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.198,
+    "trust": 0.2,
+    "pressure": 0.07,
+    "tags": [
+      "city",
+      "mall",
+      "comfort",
+      "food"
+    ],
+    "importance": 0.43,
+    "impacts": [],
+    "emotional_state": "满足"
+  },
+  {
+    "id": "46b88dadf8c23f67",
+    "date": "2026-07-02",
+    "npc_id": "npc_patron_meng",
+    "name": "孟岚",
+    "role": "剧院赞助人 / 艺术基金联系人",
+    "state": "孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。",
+    "story": "弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。",
+    "relationship": 0.124,
+    "trust": 0.14,
+    "pressure": 0.29,
+    "tags": [
+      "city",
+      "concert",
+      "patron",
+      "network",
+      "study"
+    ],
+    "importance": 0.6,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和孟岚谈一次短期大师课资助",
+        "kind": "study",
+        "days_valid": 7,
+        "income": 0,
+        "fatigue": 0.16,
+        "desire": 0.54,
+        "pressure": 0.46,
+        "description": "只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。"
+      },
+      {
+        "type": "consequence",
+        "kind": "boundary_pressure",
+        "intensity": 0.42,
+        "text": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+        "days": 2,
+        "tags": [
+          "patron",
+          "boundary"
+        ]
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "8532b837bc0822e6",
+    "date": "2026-07-02",
+    "npc_id": "npc_copyshop_qiu",
+    "name": "邱姐",
+    "role": "复印装订店老板",
+    "state": "邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。",
+    "story": "复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。",
+    "relationship": 0.2,
+    "trust": 0.25,
+    "pressure": 0.068,
+    "tags": [
+      "score",
+      "city",
+      "work",
+      "shop",
+      "daily"
+    ],
+    "importance": 0.38,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "108a94920a45ab06",
+    "date": "2026-07-02",
+    "npc_id": "npc_bus_driver_fan",
+    "name": "范师傅",
+    "role": "南溪巷口公交司机",
+    "state": "常开南溪巷到澄桥城区那班车，知道弗洛洛有时宁愿走路也不想挤车。",
+    "story": "公交从澄桥城区开回南溪巷时，车窗上晃过去一片商场灯和水田黑影。",
+    "relationship": 0.18,
+    "trust": 0.22,
+    "pressure": 0.03,
+    "tags": [
+      "transport",
+      "city",
+      "daily",
+      "village"
+    ],
+    "importance": 0.36,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "1b322370d4b1db02",
+    "date": "2026-07-02",
+    "npc_id": "npc_clinic_dr_yu",
+    "name": "余医生",
+    "role": "社区诊所医生",
+    "state": "南溪社区诊所医生，见过弗洛洛疲劳到手冷的时候还说自己没事。",
+    "story": "社区诊所今天不忙，余医生把常备药盒重新贴了标签。",
+    "relationship": 0.16,
+    "trust": 0.28,
+    "pressure": 0.08,
+    "tags": [
+      "neighbor",
+      "clinic",
+      "rest",
+      "village"
+    ],
+    "importance": 0.34,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "0bf51af152709663",
+    "date": "2026-07-02",
+    "npc_id": "npc_bookstall_old_lu",
+    "name": "陆伯",
+    "role": "旧书摊摊主",
+    "state": "旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。",
+    "story": "旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。",
+    "relationship": 0.21,
+    "trust": 0.25,
+    "pressure": 0.04,
+    "tags": [
+      "score",
+      "book",
+      "city",
+      "daily",
+      "goal"
+    ],
+    "importance": 0.38,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "bda69f2cfd371d55",
+    "date": "2026-07-02",
+    "npc_id": "npc_general_shu",
+    "name": "薯条上将",
+    "role": "花匠 / 花店老板 / 花卉市场经营者",
+    "state": "薯条上将在巷口听到一点城里的消息。",
+    "story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "relationship": 0.1,
+    "trust": 0.11,
+    "pressure": 0.2,
+    "tags": [
+      "flower",
+      "market",
+      "nature",
+      "important",
+      "shop"
+    ],
+    "importance": 0.4,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口传来的城里消息",
+        "text": "现代城市的超市、剧院和商场一直在几里地外亮着。",
+        "tags": [
+          "city",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "27d509f326dac0d8",
+    "date": "2026-07-02",
+    "npc_id": "npc_fish",
+    "name": "鱼",
+    "role": "博物馆标本（风干的鱼）",
+    "state": "在博物馆储藏室的旧标本柜里安静地待着，通风口偶尔有风穿过。",
+    "story": "鱼今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.0,
+    "trust": 0.0,
+    "pressure": 0.0,
+    "tags": [
+      "museum",
+      "quiet",
+      "important",
+      "specimen",
+      "fish"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "8d268d0a8202235a",
+    "date": "2026-07-02",
+    "npc_id": "npc_liang",
+    "name": "凉",
+    "role": "自由的大象 / 全城吉祥物",
+    "state": "今天不知道晃到哪个区域去了。有人说在花田看见了她，有人说在牌坊大道。",
+    "story": "凉今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.0,
+    "trust": 0.0,
+    "pressure": 0.0,
+    "tags": [
+      "elephant",
+      "roaming",
+      "important",
+      "auspicious",
+      "free"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "0ae1eca794eb8c9f",
+    "date": "2026-07-02",
+    "npc_id": "npc_yumo",
+    "name": "羽墨",
+    "role": "流浪黑猫 / 故事观察者",
+    "state": "蹲在某个屋顶上，尾巴慢慢地甩着，看下面的世界。",
+    "story": "羽墨今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.05,
+    "trust": 0.05,
+    "pressure": 0.0,
+    "tags": [
+      "roaming",
+      "cat",
+      "important",
+      "fighter",
+      "observer"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "6246081fbef74b82",
+    "date": "2026-07-02",
+    "npc_id": "npc_all_night_sleeper",
+    "name": "整宵安眠",
+    "role": "赛马娘 / 中长距离追马跑者",
+    "state": "神鬼二象性中——看昨晚睡得好不好。今天暂时还是神状态。",
+    "story": "整宵安眠今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.08,
+    "trust": 0.1,
+    "pressure": 0.15,
+    "tags": [
+      "horse",
+      "important",
+      "racetrack",
+      "uma_musume",
+      "racer"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "d56a6bf999b4a21f",
+    "date": "2026-07-02",
+    "npc_id": "npc_pigeon_liuxu",
+    "name": "柳絮",
+    "role": "自由白鸽 / 天空巡游者",
+    "state": "在古镇上空一圈圈盘旋，偶尔落在某家屋顶上歪头看下面的人。",
+    "story": "柳絮今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.06,
+    "trust": 0.05,
+    "pressure": 0.01,
+    "tags": [
+      "roaming",
+      "pigeon",
+      "bird",
+      "mischief",
+      "important",
+      "sky"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "9c0473dfba48d611",
+    "date": "2026-07-03",
+    "npc_id": "npc_quan",
+    "name": "泉",
+    "role": "青梅竹马 / 重要朋友",
+    "state": "泉今天也在城里，傍晚问她要不要顺路吃点东西。",
+    "story": "他说得很轻，好像只是刚好路过，但其实把餐厅、雨停的时间和回南溪巷的车都看好了。",
+    "relationship": 0.896,
+    "trust": 0.844,
+    "pressure": 0.02,
+    "tags": [
+      "quan",
+      "music",
+      "food",
+      "daily",
+      "childhood_friend",
+      "important",
+      "city",
+      "friend"
+    ],
+    "importance": 0.58,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和泉吃一顿像样的晚饭",
+        "kind": "comfort_meal",
+        "days_valid": 2,
+        "cost": 150,
+        "fatigue": -0.02,
+        "desire": 0.64,
+        "pressure": 0.08,
+        "description": "不是必须的安排，但会让今天从账本里稍微抬起头。"
+      },
+      {
+        "type": "consequence",
+        "kind": "friend_afterglow",
+        "intensity": 0.34,
+        "text": "有人把邀请说得像顺路，反而让她更容易答应。",
+        "days": 1,
+        "tags": [
+          "friend",
+          "food"
+        ]
+      }
+    ],
+    "emotional_state": "期待"
+  },
+  {
+    "id": "0ef257539f602893",
+    "date": "2026-07-03",
+    "npc_id": "npc_student_nanxi",
+    "name": "南希",
+    "role": "邻居学生 / 钢琴课学生",
+    "state": "凉的初试越来越近，练习时开始在同一个小节反复停住。",
+    "story": "南希今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.42,
+    "trust": 0.492,
+    "pressure": 0.445,
+    "tags": [
+      "piano",
+      "neighbor",
+      "student",
+      "school",
+      "work"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "焦虑"
+  },
+  {
+    "id": "6d604f2575236971",
+    "date": "2026-07-03",
+    "npc_id": "npc_luthier_shen",
+    "name": "段宏",
+    "role": "制琴师",
+    "state": "段宏在巷口听到一点城里的消息。",
+    "story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "relationship": 0.18,
+    "trust": 0.235,
+    "pressure": 0.0,
+    "tags": [
+      "instrument",
+      "violin",
+      "shop",
+      "goal"
+    ],
+    "importance": 0.4,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口传来的城里消息",
+        "text": "现代城市的超市、剧院和商场一直在几里地外亮着。",
+        "tags": [
+          "city",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "9203392c87ae197f",
+    "date": "2026-07-03",
+    "npc_id": "npc_music_hall_chen",
+    "name": "陈理人",
+    "role": "城东小音乐厅负责人",
+    "state": "陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。",
+    "story": "他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。",
+    "relationship": 0.34,
+    "trust": 0.37,
+    "pressure": 0.254,
+    "tags": [
+      "network",
+      "concert",
+      "city",
+      "work"
+    ],
+    "importance": 0.64,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "城东小音乐厅替班指挥",
+        "kind": "conducting",
+        "days_valid": 3,
+        "income": 3600,
+        "fatigue": 0.32,
+        "desire": 0.42,
+        "pressure": 0.36,
+        "description": "短期、专业、可拒绝。报酬不错，但会消耗一整个晚上的精神。"
+      },
+      {
+        "type": "network_change",
+        "channel": "concert",
+        "delta": 0.025,
+        "reason": "陈理人继续把短期演出机会优先告诉她。",
+        "reputation_delta": 0.006,
+        "importance": 0.54
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "dffe04d29d30d7e3",
+    "date": "2026-07-03",
+    "npc_id": "npc_aunt_lin",
+    "name": "林姨",
+    "role": "隔壁婶婶 / 邻里饭桌组织者",
+    "state": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.554,
+    "trust": 0.46,
+    "pressure": 0.07,
+    "tags": [
+      "neighbor",
+      "food",
+      "daily",
+      "village"
+    ],
+    "importance": 0.43,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和林姨顺路吃点好的",
+        "kind": "comfort_meal",
+        "days_valid": 2,
+        "cost": 90,
+        "fatigue": -0.02,
+        "desire": 0.46,
+        "pressure": 0.08,
+        "description": "小额舒适消费，不是必须，但会让日子更像自己的。"
+      }
+    ],
+    "emotional_state": "满足"
+  },
+  {
+    "id": "30646fc93505d832",
+    "date": "2026-07-03",
+    "npc_id": "npc_grandpa_zhao",
+    "name": "谢老头",
+    "role": "小田地照看人 / 钓鱼老手",
+    "state": "谢老头今天在田边或荷塘边待了很久。",
+    "story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "relationship": 0.39,
+    "trust": 0.454,
+    "pressure": 0.06,
+    "tags": [
+      "field",
+      "neighbor",
+      "village",
+      "pond",
+      "rest"
+    ],
+    "importance": 0.44,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "去小田地和荷塘边透一口气",
+        "kind": "rest",
+        "days_valid": 2,
+        "fatigue": -0.1,
+        "desire": 0.62,
+        "pressure": 0.04,
+        "description": "不用花什么钱，只是从工作、账本和城市噪声里退出来一会儿。"
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "76f554edaf82b502",
+    "date": "2026-07-03",
+    "npc_id": "npc_twins_xiaoman_xiaoyu",
+    "name": "小满和小雨",
+    "role": "巷子里的孩子 / 探险发起人",
+    "state": "小满和小雨今天在田边或荷塘边待了很久。",
+    "story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "relationship": 0.34,
+    "trust": 0.334,
+    "pressure": 0.14,
+    "tags": [
+      "woods",
+      "children",
+      "school",
+      "village",
+      "pond"
+    ],
+    "importance": 0.44,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "去小田地和荷塘边透一口气",
+        "kind": "rest",
+        "days_valid": 2,
+        "fatigue": -0.1,
+        "desire": 0.62,
+        "pressure": 0.04,
+        "description": "不用花什么钱，只是从工作、账本和城市噪声里退出来一会儿。"
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "abbb35c0d2077171",
+    "date": "2026-07-03",
+    "npc_id": "npc_teacher_he",
+    "name": "江尽老师",
+    "role": "巷口小学音乐老师",
+    "state": "江尽老师今天又把后山小林说成一张秘密地图。",
+    "story": "孩子们认真商量要不要去旧洞口探险，还给弗洛洛留了一个临时总指挥的位置。",
+    "relationship": 0.31,
+    "trust": 0.324,
+    "pressure": 0.18,
+    "tags": [
+      "teaching",
+      "children",
+      "school",
+      "village",
+      "work"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "孩子们的后山探险计划",
+        "text": "这件事不重要，却让南溪巷显得很活。",
+        "tags": [
+          "children",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "964900dd479b8b37",
+    "date": "2026-07-03",
+    "npc_id": "npc_uncle_ma",
+    "name": "马叔",
+    "role": "小卖部老板 / 偶尔载人去城里",
+    "state": "马叔在巷口听到一点城里的消息。",
+    "story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "relationship": 0.35,
+    "trust": 0.34,
+    "pressure": 0.05,
+    "tags": [
+      "lottery",
+      "shop",
+      "neighbor",
+      "transport",
+      "village"
+    ],
+    "importance": 0.4,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口传来的城里消息",
+        "text": "现代城市的超市、剧院和商场一直在几里地外亮着。",
+        "tags": [
+          "city",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "dialogue": "你上次的彩票没中。",
+    "emotional_state": "平静"
+  },
+  {
+    "id": "ffd30bb6a9b3dac8",
+    "date": "2026-07-03",
+    "npc_id": "npc_cousin_yaoyao",
+    "name": "瑶瑶",
+    "role": "年轻邻居 / 城里夜市熟人",
+    "state": "瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.324,
+    "trust": 0.26,
+    "pressure": 0.13,
+    "tags": [
+      "mall",
+      "night",
+      "neighbor",
+      "food",
+      "city"
+    ],
+    "importance": 0.43,
+    "impacts": [],
+    "emotional_state": "满足"
+  },
+  {
+    "id": "43a3317834b5bbc6",
+    "date": "2026-07-03",
+    "npc_id": "npc_security_luo",
+    "name": "罗叔",
+    "role": "二十三楼公寓保安",
+    "state": "罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "relationship": 0.236,
+    "trust": 0.3,
+    "pressure": 0.04,
+    "tags": [
+      "studio",
+      "night",
+      "daily",
+      "city"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "二十三楼外的城市夜景",
+        "text": "弗洛洛偶尔会在城里小寝室过夜，隔着玻璃看夜市和酒吧街的繁华。",
+        "tags": [
+          "city",
+          "night",
+          "studio"
+        ],
+        "importance": 0.42
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "a64df10bb81b9d60",
+    "date": "2026-07-03",
+    "npc_id": "npc_bar_singer_yan",
+    "name": "软软",
+    "role": "夜市酒吧驻唱",
+    "state": "软软今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "relationship": 0.18,
+    "trust": 0.18,
+    "pressure": 0.172,
+    "tags": [
+      "night",
+      "music",
+      "bar",
+      "city",
+      "work"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "二十三楼外的城市夜景",
+        "text": "弗洛洛偶尔会在城里小寝室过夜，隔着玻璃看夜市和酒吧街的繁华。",
+        "tags": [
+          "city",
+          "night",
+          "studio"
+        ],
+        "importance": 0.42
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "e7af92ffd830a463",
+    "date": "2026-07-03",
+    "npc_id": "npc_chef_hao",
+    "name": "郝师傅",
+    "role": "澄桥商场餐厅主厨",
+    "state": "郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "relationship": 0.204,
+    "trust": 0.2,
+    "pressure": 0.07,
+    "tags": [
+      "mall",
+      "food",
+      "comfort",
+      "city"
+    ],
+    "importance": 0.43,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和郝师傅顺路吃点好的",
+        "kind": "comfort_meal",
+        "days_valid": 2,
+        "cost": 90,
+        "fatigue": -0.02,
+        "desire": 0.46,
+        "pressure": 0.08,
+        "description": "小额舒适消费，不是必须，但会让日子更像自己的。"
+      }
+    ],
+    "emotional_state": "满足"
+  },
+  {
+    "id": "313b2625f0d71965",
+    "date": "2026-07-03",
+    "npc_id": "npc_patron_meng",
+    "name": "孟岚",
+    "role": "剧院赞助人 / 艺术基金联系人",
+    "state": "孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。",
+    "story": "弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。",
+    "relationship": 0.124,
+    "trust": 0.14,
+    "pressure": 0.315,
+    "tags": [
+      "network",
+      "study",
+      "concert",
+      "city",
+      "patron"
+    ],
+    "importance": 0.6,
+    "impacts": [
+      {
+        "type": "opportunity",
+        "title": "和孟岚谈一次短期大师课资助",
+        "kind": "study",
+        "days_valid": 7,
+        "income": 0,
+        "fatigue": 0.16,
+        "desire": 0.54,
+        "pressure": 0.46,
+        "description": "只谈一次，不接受模糊绑定。她可以在任何让自己不舒服的地方停下。"
+      },
+      {
+        "type": "consequence",
+        "kind": "boundary_pressure",
+        "intensity": 0.42,
+        "text": "好的机会和不清楚的边界同时出现，让她需要多留一点心。",
+        "days": 2,
+        "tags": [
+          "patron",
+          "boundary"
+        ]
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "0e45c81a730222a1",
+    "date": "2026-07-03",
+    "npc_id": "npc_copyshop_qiu",
+    "name": "邱姐",
+    "role": "复印装订店老板",
+    "state": "邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。",
+    "story": "复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。",
+    "relationship": 0.2,
+    "trust": 0.25,
+    "pressure": 0.068,
+    "tags": [
+      "score",
+      "shop",
+      "daily",
+      "city",
+      "work"
+    ],
+    "importance": 0.38,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "52e6c5435f060574",
+    "date": "2026-07-03",
+    "npc_id": "npc_bus_driver_fan",
+    "name": "范师傅",
+    "role": "南溪巷口公交司机",
+    "state": "范师傅说晚班车今晚可能提前收，去城里最好别拖到太晚。",
+    "story": "这不是大事，却会影响她今天是走路、省钱，还是直接打车回南溪巷。",
+    "relationship": 0.18,
+    "trust": 0.228,
+    "pressure": 0.03,
+    "tags": [
+      "transport",
+      "daily",
+      "village",
+      "city"
+    ],
+    "importance": 0.42,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口公交晚班提醒",
+        "text": "通勤不是背景板。晚班车、雨和疲劳会改变她今天的交通选择。",
+        "tags": [
+          "transport",
+          "village",
+          "city"
+        ],
+        "importance": 0.42
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "d48b8b2a54394bb6",
+    "date": "2026-07-03",
+    "npc_id": "npc_clinic_dr_yu",
+    "name": "余医生",
+    "role": "社区诊所医生",
+    "state": "南溪社区诊所医生，见过弗洛洛疲劳到手冷的时候还说自己没事。",
+    "story": "社区诊所今天不忙，余医生把常备药盒重新贴了标签。",
+    "relationship": 0.16,
+    "trust": 0.28,
+    "pressure": 0.08,
+    "tags": [
+      "neighbor",
+      "village",
+      "clinic",
+      "rest"
+    ],
+    "importance": 0.34,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "0078be371f25bd77",
+    "date": "2026-07-03",
+    "npc_id": "npc_bookstall_old_lu",
+    "name": "陆伯",
+    "role": "旧书摊摊主",
+    "state": "旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。",
+    "story": "旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。",
+    "relationship": 0.21,
+    "trust": 0.25,
+    "pressure": 0.04,
+    "tags": [
+      "score",
+      "daily",
+      "goal",
+      "city",
+      "book"
+    ],
+    "importance": 0.38,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "753f1dd3659eb4c8",
+    "date": "2026-07-03",
+    "npc_id": "npc_general_shu",
+    "name": "薯条上将",
+    "role": "花匠 / 花店老板 / 花卉市场经营者",
+    "state": "薯条上将在巷口听到一点城里的消息。",
+    "story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "relationship": 0.1,
+    "trust": 0.115,
+    "pressure": 0.2,
+    "tags": [
+      "shop",
+      "market",
+      "nature",
+      "important",
+      "flower"
+    ],
+    "importance": 0.4,
+    "impacts": [
+      {
+        "type": "direct",
+        "title": "巷口传来的城里消息",
+        "text": "现代城市的超市、剧院和商场一直在几里地外亮着。",
+        "tags": [
+          "city",
+          "village",
+          "daily"
+        ],
+        "importance": 0.4
+      }
+    ],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "8890bace6ffb10bc",
+    "date": "2026-07-03",
+    "npc_id": "npc_fish",
+    "name": "鱼",
+    "role": "博物馆标本（风干的鱼）",
+    "state": "在博物馆储藏室的旧标本柜里安静地待着，通风口偶尔有风穿过。",
+    "story": "鱼今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.0,
+    "trust": 0.0,
+    "pressure": 0.0,
+    "tags": [
+      "museum",
+      "specimen",
+      "quiet",
+      "fish",
+      "important"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "a0704c5fce3ae3e5",
+    "date": "2026-07-03",
+    "npc_id": "npc_liang",
+    "name": "凉",
+    "role": "自由的大象 / 全城吉祥物",
+    "state": "今天不知道晃到哪个区域去了。有人说在花田看见了她，有人说在牌坊大道。",
+    "story": "凉今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.0,
+    "trust": 0.0,
+    "pressure": 0.0,
+    "tags": [
+      "elephant",
+      "roaming",
+      "important",
+      "free",
+      "auspicious"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "6247799e0c265d09",
+    "date": "2026-07-03",
+    "npc_id": "npc_yumo",
+    "name": "羽墨",
+    "role": "流浪黑猫 / 故事观察者",
+    "state": "蹲在某个屋顶上，尾巴慢慢地甩着，看下面的世界。",
+    "story": "羽墨今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.05,
+    "trust": 0.05,
+    "pressure": 0.0,
+    "tags": [
+      "observer",
+      "cat",
+      "roaming",
+      "important",
+      "fighter"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "0eb49a344b849758",
+    "date": "2026-07-03",
+    "npc_id": "npc_all_night_sleeper",
+    "name": "整宵安眠",
+    "role": "赛马娘 / 中长距离追马跑者",
+    "state": "神鬼二象性中——看昨晚睡得好不好。今天暂时还是神状态。",
+    "story": "整宵安眠今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.08,
+    "trust": 0.1,
+    "pressure": 0.15,
+    "tags": [
+      "uma_musume",
+      "racetrack",
+      "horse",
+      "important",
+      "racer"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  },
+  {
+    "id": "7f5778df2f78ba0a",
+    "date": "2026-07-03",
+    "npc_id": "npc_pigeon_liuxu",
+    "name": "柳絮",
+    "role": "自由白鸽 / 天空巡游者",
+    "state": "在古镇上空一圈圈盘旋，偶尔落在某家屋顶上歪头看下面的人。",
+    "story": "柳絮今天也在自己的生活里轻微移动了一步。",
+    "relationship": 0.06,
+    "trust": 0.05,
+    "pressure": 0.01,
+    "tags": [
+      "mischief",
+      "sky",
+      "bird",
+      "pigeon",
+      "roaming",
+      "important"
+    ],
+    "importance": 0.32,
+    "impacts": [],
+    "emotional_state": "平静"
+  }
+]

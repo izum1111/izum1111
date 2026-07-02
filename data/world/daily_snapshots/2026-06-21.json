@@ -1,0 +1,709 @@
+{
+  "date": "2026-06-21",
+  "world_state": {
+    "version": "3.0.0-alpha",
+    "balance": 98375.0,
+    "financial_security": 0.849,
+    "spending_temperature": 0.418,
+    "work_pressure": 0.013,
+    "work_fatigue": 0.07,
+    "autonomy_need": 0.75,
+    "reputation": 0.406,
+    "network_strength": 0.3,
+    "energy": 0.684,
+    "current_date": "2026-06-21",
+    "last_world_tick": "2026-06-21",
+    "last_daily_simulation": "2026-06-18",
+    "budgets": {
+      "living": 35000,
+      "art": 25000,
+      "travel": 15000,
+      "reserve": 60000,
+      "goals": 10922.4
+    },
+    "flags": {
+      "goal_pressure": 0.098,
+      "rest_debt": 0.0,
+      "goal_consumption_restraint": "none",
+      "goal_locked_amount": 10922.4
+    }
+  },
+  "timeline": [
+    {
+      "start": "08:20",
+      "end": "09:00",
+      "activity": "醒来后煮茶，先看余额，再刷手机看有没有新的演奏会、短工消息和南溪巷邻居群的闲聊",
+      "location": "南溪巷大宅院",
+      "mood_delta": "清醒",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    },
+    {
+      "start": "12:10",
+      "end": "12:50",
+      "activity": "三菜一汤，慢慢吃完",
+      "location": "附近小店",
+      "mood_delta": "生活感",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    },
+    {
+      "start": "14:00",
+      "end": "17:00",
+      "activity": "沿着南溪巷走到小田地，看稻谷和水面，顺手和谢老头说了几句话",
+      "location": "南溪小田地",
+      "mood_delta": "平静",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    },
+    {
+      "start": "20:30",
+      "end": "22:30",
+      "activity": "晒谷坪长桌边有人喊她吃点东西，邻居们又开始拿她和泉打趣",
+      "location": "晒谷坪长桌",
+      "mood_delta": "余韵",
+      "energy_delta": 0.0,
+      "money_delta": 0.0,
+      "source": "simulation",
+      "metadata": {}
+    }
+  ],
+  "mood_state": {
+    "base_mood": "紧绷",
+    "surface_mood": "余韵",
+    "hidden_mood": "对余额的精确计算",
+    "dominant_pressure": "金钱",
+    "afterglow": "她不再只是看见《手工红木小提琴》，而是开始认真比较价格、声音和自己还能不能承担。",
+    "energy": 0.684,
+    "tone_guidance": "回复直接，少绕弯，像在省力。 如果聊到消费，会更谨慎。 聊到消费会更谨慎。",
+    "private_thought": "手工红木小提琴不只是页面了。要算，但不能急。"
+  },
+  "affect_context": {
+    "date": "2026-06-21",
+    "scores": {
+      "tension": 0.5199335714285714,
+      "fatigue": 0.030800000000000004,
+      "money_worry": 0.7162857142857142,
+      "longing": 0.5194799999999999,
+      "warmth": 0.44600000000000006,
+      "social_load": 0.2172,
+      "quiet_need": 0.06,
+      "focus": 0.1371733333333333
+    },
+    "dominant": "money_worry",
+    "dominant_label": "金钱",
+    "summary": "最近的账单和消费决定还在影响安全感。",
+    "base_mood_hint": "紧绷",
+    "hidden_hint": "对余额的精确计算",
+    "pressure_hint": "金钱",
+    "tone_note": "聊到消费会更谨慎。",
+    "private_echo": "泉发来一张新的演出海报，没有催她，只说也许她会想看。那种语气她很熟。",
+    "anchors": [
+      {
+        "id": "99df007b6c742461",
+        "date": "2026-06-21",
+        "kind": "机会",
+        "text": "和林姨顺路吃点好的还在等回复。",
+        "weight": 0.027200000000000002,
+        "expires_at": "2026-06-24"
+      },
+      {
+        "id": "5f903138dd237f82",
+        "date": "2026-06-21",
+        "kind": "机会",
+        "text": "和瑶瑶顺路吃点好的还在等回复。",
+        "weight": 0.027200000000000002,
+        "expires_at": "2026-06-24"
+      },
+      {
+        "id": "8900ddc71aa8dd08",
+        "date": "2026-06-21",
+        "kind": "支出",
+        "text": "刷到一场很想听的室内乐演出，票价不便宜，但座位还在。：-680 元",
+        "weight": 0.09714285714285714,
+        "expires_at": "2026-06-25"
+      },
+      {
+        "id": "3eb4481e9954b3e2",
+        "date": "2026-06-21",
+        "kind": "机会",
+        "text": "给凉加一节考前钢琴课还在等回复。",
+        "weight": 0.1428,
+        "expires_at": "2026-06-24"
+      },
+      {
+        "id": "0cb7b15079ac887d",
+        "date": "2026-06-21",
+        "kind": "declined_opportunity",
+        "text": "她把「城东小音乐厅替班指挥」放下了。不是不能做，只是今天不想被它牵走。她想把今天留给更自由的安排。",
+        "weight": 0.21000000000000002,
+        "expires_at": "2026-06-25"
+      },
+      {
+        "id": "7ccc5914652689f1",
+        "date": "2026-06-21",
+        "kind": "student_pressure",
+        "text": "凉的考试焦虑轻轻压到她这边来。",
+        "weight": 0.34,
+        "expires_at": "2026-06-25"
+      },
+      {
+        "id": "c7de655e7ca66bfe",
+        "date": "2026-06-21",
+        "kind": "目标",
+        "text": "手工红木小提琴还在心里占着位置。她不再只是看见《手工红木小提琴》，而是开始认真比较价格、声音和自己还能不能承担。",
+        "weight": 0.3772,
+        "expires_at": "2026-06-26"
+      },
+      {
+        "id": "023c170d4499c9f3",
+        "date": "2026-06-21",
+        "kind": "expense",
+        "text": "买完票以后她把页面关掉，像关掉一盏太亮的灯。",
+        "weight": 0.45,
+        "expires_at": "2026-06-25"
+      },
+      {
+        "id": "9732f5d2fc7d75e6",
+        "date": "2026-06-21",
+        "kind": "network",
+        "text": "这次邀请比名片轻一点，但仍然带着剧院圈的气味。",
+        "weight": 0.45,
+        "expires_at": "2026-06-25"
+      },
+      {
+        "id": "852c8c9b40f80e24",
+        "date": "2026-06-21",
+        "kind": "goal_lifecycle",
+        "text": "她不再只是看见《手工红木小提琴》，而是开始认真比较价格、声音和自己还能不能承担。",
+        "weight": 0.54725,
+        "expires_at": "2026-06-25"
+      },
+      {
+        "id": "eac2315217406ee7",
+        "date": "2026-06-21",
+        "kind": "泉",
+        "text": "泉发来一张新的演出海报，没有催她，只说也许她会想看。那种语气她很熟。",
+        "weight": 0.62,
+        "expires_at": "2026-06-25"
+      }
+    ]
+  },
+  "economy_context": {
+    "balance": 98375.0,
+    "wealth_band": "正常",
+    "financial_security": 0.849,
+    "spending_temperature": 0.418,
+    "work_pressure": 0.013,
+    "spending_hint": "普通生活，偶尔改善饮食或交通，但不连续挥霍。",
+    "today_ledger": [
+      {
+        "id": "2026-06-21_food_breakfast",
+        "date": "2026-06-21",
+        "type": "expense",
+        "category": "food",
+        "amount": -24.0,
+        "source": "daily_baseline",
+        "description": "咖啡和面包",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-21_food_dinner",
+        "date": "2026-06-21",
+        "type": "expense",
+        "category": "food",
+        "amount": -86.0,
+        "source": "daily_baseline",
+        "description": "三菜一汤，慢慢吃完",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-21_transport",
+        "date": "2026-06-21",
+        "type": "expense",
+        "category": "transport",
+        "amount": -10.0,
+        "source": "daily_baseline",
+        "description": "地铁和短途公交",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-21_concert_ticket_temptation",
+        "date": "2026-06-21",
+        "type": "expense",
+        "category": "expense",
+        "amount": -680.0,
+        "source": "event",
+        "description": "刷到一场很想听的室内乐演出，票价不便宜，但座位还在。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-21_performance_makeup_missing",
+        "date": "2026-06-21",
+        "type": "expense",
+        "category": "expense",
+        "amount": -210.0,
+        "source": "event",
+        "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+        "mood_hint": "",
+        "metadata": {}
+      }
+    ],
+    "recent_ledger": [
+      {
+        "id": "2026-06-17_food_breakfast",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "food",
+        "amount": -24.0,
+        "source": "daily_baseline",
+        "description": "咖啡和面包",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_food_dinner",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "food",
+        "amount": -86.0,
+        "source": "daily_baseline",
+        "description": "三菜一汤，慢慢吃完",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_transport",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "transport",
+        "amount": -10.0,
+        "source": "daily_baseline",
+        "description": "地铁和短途公交",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_rain_taxi",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "expense",
+        "amount": -75.0,
+        "source": "event",
+        "description": "雨变大了。她没有继续走，伸手拦了一辆出租车。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-17_performance_clothes_cleaning",
+        "date": "2026-06-17",
+        "type": "expense",
+        "category": "expense",
+        "amount": -180.0,
+        "source": "event",
+        "description": "演出服袖口溅了雨水和灰，只好送去清洗。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-21_food_breakfast",
+        "date": "2026-06-21",
+        "type": "expense",
+        "category": "food",
+        "amount": -24.0,
+        "source": "daily_baseline",
+        "description": "咖啡和面包",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-21_food_dinner",
+        "date": "2026-06-21",
+        "type": "expense",
+        "category": "food",
+        "amount": -86.0,
+        "source": "daily_baseline",
+        "description": "三菜一汤，慢慢吃完",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-21_transport",
+        "date": "2026-06-21",
+        "type": "expense",
+        "category": "transport",
+        "amount": -10.0,
+        "source": "daily_baseline",
+        "description": "地铁和短途公交",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-21_concert_ticket_temptation",
+        "date": "2026-06-21",
+        "type": "expense",
+        "category": "expense",
+        "amount": -680.0,
+        "source": "event",
+        "description": "刷到一场很想听的室内乐演出，票价不便宜，但座位还在。",
+        "mood_hint": "",
+        "metadata": {}
+      },
+      {
+        "id": "2026-06-21_performance_makeup_missing",
+        "date": "2026-06-21",
+        "type": "expense",
+        "category": "expense",
+        "amount": -210.0,
+        "source": "event",
+        "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+        "mood_hint": "",
+        "metadata": {}
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "aaa913935351e474",
+      "kind": "work_opportunity",
+      "title": "巷口小学短小提琴示范课",
+      "description": "给南溪巷孩子们上一节很短的示范课。钱不多，但轻，且很容易拒绝或改期。"
+    },
+    {
+      "id": "1ad0f695cd03395b",
+      "date": "2026-06-21",
+      "kind": "expense",
+      "template_id": "performance_makeup_missing",
+      "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+      "tags": [
+        "work",
+        "performance",
+        "mall",
+        "expense"
+      ]
+    },
+    {
+      "id": "711ed15c835f47ba",
+      "kind": "declined_opportunity",
+      "description": "弗洛洛主动放弃了「巷口小学短小提琴示范课」。她想把今天留给更自由的安排。",
+      "opportunity_id": "aaa913935351e474"
+    }
+  ],
+  "money_changes": [
+    {
+      "id": "2026-06-21_food_breakfast",
+      "date": "2026-06-21",
+      "type": "expense",
+      "category": "food",
+      "amount": -24.0,
+      "source": "daily_baseline",
+      "description": "咖啡和面包",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-06-21_food_dinner",
+      "date": "2026-06-21",
+      "type": "expense",
+      "category": "food",
+      "amount": -86.0,
+      "source": "daily_baseline",
+      "description": "三菜一汤，慢慢吃完",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-06-21_transport",
+      "date": "2026-06-21",
+      "type": "expense",
+      "category": "transport",
+      "amount": -10.0,
+      "source": "daily_baseline",
+      "description": "地铁和短途公交",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-06-21_concert_ticket_temptation",
+      "date": "2026-06-21",
+      "type": "expense",
+      "category": "expense",
+      "amount": -680.0,
+      "source": "event",
+      "description": "刷到一场很想听的室内乐演出，票价不便宜，但座位还在。",
+      "mood_hint": "",
+      "metadata": {}
+    },
+    {
+      "id": "2026-06-21_performance_makeup_missing",
+      "date": "2026-06-21",
+      "type": "expense",
+      "category": "expense",
+      "amount": -210.0,
+      "source": "event",
+      "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+      "mood_hint": "",
+      "metadata": {}
+    }
+  ],
+  "goals_in_focus": [
+    {
+      "id": "goal_hongmu_violin",
+      "name": "手工红木小提琴",
+      "price": 100000.0,
+      "kind": "instrument",
+      "desire": 0.82,
+      "rational_resistance": 0.74,
+      "status": "considering",
+      "created_at": "2026-06-18",
+      "expires_at": "",
+      "story_ref": "item_hongmu_violin_story",
+      "progress_note": "她不再只是看见《手工红木小提琴》，而是开始认真比较价格、声音和自己还能不能承担。",
+      "metadata": {
+        "seen_count": 1,
+        "last_reviewed": "2026-06-21",
+        "restraint_level": 0.275
+      }
+    }
+  ],
+  "npc_impacts": [
+    {
+      "id": "npc_copyshop_qiu",
+      "name": "邱姐",
+      "role": "复印装订店老板",
+      "relationship": 0.2,
+      "trust": 0.24,
+      "pressure": 0.06,
+      "current_state": "澄桥复印店老板，认得弗洛洛常来装订总谱，也知道她不喜欢被催。",
+      "recent_story": "她会把急件说得很直接：能赶就赶，赶不了就别硬接。",
+      "next_possible_events": [
+        "总谱装订延误",
+        "旧谱扫描优惠",
+        "临时校对小活"
+      ],
+      "tags": [
+        "city",
+        "score",
+        "shop",
+        "work",
+        "daily"
+      ],
+      "metadata": {
+        "home_area": "澄桥复印装订店",
+        "connection": "旧谱、合同和短校对工作"
+      }
+    },
+    {
+      "id": "npc_bookstall_old_lu",
+      "name": "陆伯",
+      "role": "旧书摊摊主",
+      "relationship": 0.21,
+      "trust": 0.25,
+      "pressure": 0.04,
+      "current_state": "旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。",
+      "recent_story": "他上次留了一本带批注的旧总谱，说弗洛洛不买也可以先看看。",
+      "next_possible_events": [
+        "旧谱上新",
+        "手写批注线索",
+        "便宜但占地方的谱箱"
+      ],
+      "tags": [
+        "book",
+        "score",
+        "goal",
+        "city",
+        "daily"
+      ],
+      "metadata": {
+        "home_area": "旧书摊",
+        "connection": "旧谱收藏和低压艺术消费"
+      }
+    },
+    {
+      "id": "npc_bus_driver_fan",
+      "name": "范师傅",
+      "role": "南溪巷口公交司机",
+      "relationship": 0.18,
+      "trust": 0.22,
+      "pressure": 0.03,
+      "current_state": "常开南溪巷到澄桥城区那班车，知道弗洛洛有时宁愿走路也不想挤车。",
+      "recent_story": "他会提醒哪段路修了，哪天晚班车可能提前收。",
+      "next_possible_events": [
+        "顺路提醒",
+        "雨天晚班车",
+        "车上遇见熟人"
+      ],
+      "tags": [
+        "village",
+        "city",
+        "transport",
+        "daily"
+      ],
+      "metadata": {
+        "home_area": "南溪巷口公交站",
+        "connection": "通勤选择和省钱路线"
+      }
+    },
+    {
+      "id": "npc_quan",
+      "name": "泉",
+      "role": "青梅竹马 / 重要朋友",
+      "relationship": 0.86,
+      "trust": 0.82,
+      "pressure": 0.02,
+      "current_state": "最近在城里和南溪巷之间来回，会自然地问弗洛洛要不要顺路吃饭或听一场演出。",
+      "recent_story": "泉发来一张新的演出海报，没有催她，只说也许她会想看。那种语气她很熟。",
+      "next_possible_events": [
+        "约餐厅",
+        "发演出海报",
+        "提醒她别又忘了吃饭",
+        "陪她从音乐厅附近慢慢走一段"
+      ],
+      "tags": [
+        "friend",
+        "childhood_friend",
+        "quan",
+        "food",
+        "daily",
+        "city",
+        "music"
+      ],
+      "metadata": {
+        "user_id": "1249274500",
+        "home_area": "澄桥城区",
+        "connection": "青梅竹马、演出后的安静陪伴和日常消费诱因",
+        "closeness_note": "对泉可以更松一点、更熟一点，也更敢轻轻怼他。"
+      }
+    },
+    {
+      "id": "npc_aunt_lin",
+      "name": "林姨",
+      "role": "隔壁婶婶 / 邻里饭桌组织者",
+      "relationship": 0.536,
+      "trust": 0.46,
+      "pressure": 0.07,
+      "current_state": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+      "recent_story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+      "next_possible_events": [
+        "邻里长桌饭",
+        "送来一碗汤",
+        "打趣她和泉"
+      ],
+      "tags": [
+        "neighbor",
+        "food",
+        "village",
+        "daily"
+      ],
+      "metadata": {
+        "home_area": "南溪巷",
+        "connection": "邻里聚餐和情绪缓冲"
+      }
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "0337cea3ae7f8471",
+      "title": "给凉加一节考前钢琴课",
+      "kind": "teaching",
+      "starts_at": "2026-06-21",
+      "expires_at": "2026-06-22",
+      "cost": 0.0,
+      "income": 600.0,
+      "fatigue": 0.16,
+      "desire": 0.34,
+      "pressure": 0.42,
+      "source": "npc:npc_student_nanxi",
+      "status": "active",
+      "description": "短工作，能拒绝。她会心软，但系统不应该连续压榨她。",
+      "metadata": {
+        "source_actor": "npc:npc_student_nanxi"
+      }
+    },
+    {
+      "id": "77c7f4abf60505f0",
+      "title": "和林姨顺路吃点好的",
+      "kind": "comfort_meal",
+      "starts_at": "2026-06-21",
+      "expires_at": "2026-06-23",
+      "cost": 90.0,
+      "income": 0.0,
+      "fatigue": -0.02,
+      "desire": 0.46,
+      "pressure": 0.08,
+      "source": "npc:npc_aunt_lin",
+      "status": "active",
+      "description": "小额舒适消费，不是必须，但会让日子更像自己的。",
+      "metadata": {
+        "source_actor": "npc:npc_aunt_lin"
+      }
+    },
+    {
+      "id": "647969653d0faba5",
+      "title": "和瑶瑶顺路吃点好的",
+      "kind": "comfort_meal",
+      "starts_at": "2026-06-21",
+      "expires_at": "2026-06-23",
+      "cost": 90.0,
+      "income": 0.0,
+      "fatigue": -0.02,
+      "desire": 0.46,
+      "pressure": 0.08,
+      "source": "npc:npc_cousin_yaoyao",
+      "status": "active",
+      "description": "小额舒适消费，不是必须，但会让日子更像自己的。",
+      "metadata": {
+        "source_actor": "npc:npc_cousin_yaoyao"
+      }
+    },
+    {
+      "id": "75852cec148815e6",
+      "title": "巷口小学短小提琴示范课",
+      "kind": "teaching",
+      "starts_at": "2026-06-21",
+      "expires_at": "2026-06-25",
+      "cost": 0.0,
+      "income": 450.0,
+      "fatigue": 0.1,
+      "desire": 0.4,
+      "pressure": 0.18,
+      "source": "npc:npc_teacher_he",
+      "status": "active",
+      "description": "时间短，收入不高，但会让南溪巷的孩子们记住一次真正的演奏。",
+      "metadata": {
+        "source_actor": "npc:npc_teacher_he"
+      }
+    }
+  ],
+  "diary_seeds": [
+    "当前余额约 98375 元，财富状态：正常。\n安全感 0.85，消费温度 0.42，工作压力 0.01。\n普通生活，偶尔改善饮食或交通，但不连续挥霍。\n今日流水：-24 咖啡和面包；-86 三菜一汤，慢慢吃完；-10 地铁和短途公交；-680 刷到一场很想听的室内乐演出，票价不便宜，但座位还在。；-210 演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+    "物价基本平稳",
+    "近期目标/欲望：\n- 手工红木小提琴，约 100000 元，状态 considering，欲望 0.82，理性阻力 0.74。她不再只是看见《手工红木小提琴》，而是开始认真比较价格、声音和自己还能不能承担。",
+    "重要物品：\n- 黑色演出服: 状态 worn/0.72，情感价值 0.46，维修约 900 元。\n- 常用小提琴: 状态 normal/0.78，情感价值 0.94，维修约 6000 元。\n- 旧指挥棒: 状态 normal/0.86，情感价值 0.82，维修约 300 元。",
+    "近期余韵：\n- goal_lifecycle 0.55: 她不再只是看见《手工红木小提琴》，而是开始认真比较价格、声音和自己还能不能承担。\n- expense 0.45: 买完票以后她把页面关掉，像关掉一盏太亮的灯。\n- network 0.45: 这次邀请比名片轻一点，但仍然带着剧院圈的气味。\n- expense 0.45: 她讨厌这种被小东西逼着消费的感觉。",
+    "醒来后煮茶，先看余额，再刷手机看有没有新的演奏会、短工消息和南溪巷邻居群的闲聊",
+    "三菜一汤，慢慢吃完",
+    "沿着南溪巷走到小田地，看稻谷和水面，顺手和谢老头说了几句话",
+    "晒谷坪长桌边有人喊她吃点东西，邻居们又开始拿她和泉打趣",
+    "给南溪巷孩子们上一节很短的示范课。钱不多，但轻，且很容易拒绝或改期。",
+    "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+    "弗洛洛主动放弃了「巷口小学短小提琴示范课」。她想把今天留给更自由的安排。"
+  ],
+  "rag_refs": [
+    "[2026-06-21] 陈理人 的日常变化: 陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。 他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。",
+    "[2026-06-21] 江尽老师 的日常变化: 江尽老师今天在巷口小学排孩子合唱，旧谱架又坏了一个。 她问弗洛洛能不能下周来做一节很短的小提琴示范课，孩子们会很安静地听。",
+    "[2026-06-21] 软软 的日常变化: 软软今晚嗓子有点哑，酒吧老板又临时想加一首小提琴伴奏。 她把话说得像玩笑：如果弗洛洛愿意下楼救一首，今晚小费分她一半。",
+    "[2026-06-21] 真骨鱼 的日常变化: 旧琴坊的制琴师，手里有一把弗洛洛反复看过的红木小提琴。 旧琴坊今天客人不多，真骨鱼大半天都在修一把开胶的旧琴。",
+    "[2026-06-01] 手工红木小提琴: 真骨鱼旧琴坊里有一把十万元左右的手工红木小提琴。它用南方旧琴坊最后一批红木料制作，背板内侧刻着短诗，音色像低温下没有熄灭的火。"
+  ]
+}

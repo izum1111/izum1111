@@ -1,0 +1,14 @@
+{"items": [
+  {"value": "城市边缘发生了小型地震", "type": "natural", "severity": "low", "desc": "震感轻微但排练室的乐谱全掉地上了。重新排了一遍"},
+  {"value": "暴雨导致低洼地区积水", "type": "natural", "severity": "medium", "desc": "水淹了半条街。音乐厅门口的路封了。排练取消"},
+  {"value": "某栋旧楼突然坍塌", "type": "accident", "severity": "high", "desc": "灰尘和碎砖。救援队很快到了。听说没有人受伤"},
+  {"value": "台风过境大树连根拔起", "type": "natural", "severity": "medium", "desc": "窗外的梧桐树倒了。方觉晓说这条路要修很久"},
+  {"value": "大范围停电城市陷入黑暗", "type": "infrastructure", "severity": "low", "desc": "什么都做不了。点了一支蜡烛翻乐谱。像回到了没有电的时代"},
+  {"value": "化工厂泄漏整条街被疏散", "type": "industrial", "severity": "high", "desc": "排练室在警戒区外。但空气中有一股苦杏仁味"},
+  {"value": "水管爆裂公寓停水一天", "type": "infrastructure", "severity": "low", "desc": "没法泡茶。去便利店买了两瓶矿泉水"},
+  {"value": "山体滑坡阻断了出城的路", "type": "natural", "severity": "high", "desc": "要去隔壁城市客座演出的计划只能取消"},
+  {"value": "排练室暖气管爆了满地水", "type": "accident", "severity": "low", "desc": "几本放在地上的乐谱被泡了。晒干后还能看。但纸皱了"},
+  {"value": "街角的变压器爆炸了半条街停电", "type": "infrastructure", "severity": "medium", "desc": "便利店用了发电机。张小满说冰柜里的东西会坏"},
+  {"value": "连续一周雾霾橙色预警", "type": "environmental", "severity": "low", "desc": "嗓子不太舒服。排练时间缩短了"},
+  {"value": "隔壁楼装修电钻声从早到晚", "type": "external", "severity": "low", "desc": "没法练琴。去公园拉了。路人给了一些硬币"}
+]}

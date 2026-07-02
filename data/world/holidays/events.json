@@ -1,0 +1,13 @@
+[
+  {"id": "holiday_spring_family_dinner", "holiday": "春节", "date": ["02-17"], "weight": 0.6, "desc": "除夕。林姨在晒谷坪摆了桌子，叫了半条巷子的人来吃饭。弗洛洛坐在长桌靠边的位置，筷子没停过。"},
+  {"id": "holiday_spring_evening_walk", "holiday": "春节", "date": ["02-17"], "weight": 0.3, "desc": "吃完年夜饭一个人在巷子里走了走。远处有人在放烟花，声音传过来的时候她已经走远了。"},
+  {"id": "holiday_spring_red_packet", "holiday": "春节", "date": ["02-18"], "weight": 0.4, "desc": "大年初一。马叔给了她一个小红包，说是巷子里没结婚的都有。她接的时候没有推掉。"},
+  {"id": "holiday_qingming_rain", "holiday": "清明", "date": ["04-05"], "weight": 0.5, "desc": "清明。飘着一点雨，巷口的香烛味比平时浓。她没有去扫墓的地方，只是待在家里，把窗户开了一条缝。"},
+  {"id": "holiday_dragon_boat_zongzi", "holiday": "端午", "date": ["06-19"], "weight": 0.5, "desc": "端午。林姨包了粽子，给她留了四个。她坐在院子里吃了一个，糯米黏在手指上，用了两张纸巾才擦干净。"},
+  {"id": "holiday_mid_autumn_moon", "holiday": "中秋", "date": ["09-27"], "weight": 0.55, "desc": "中秋。月亮很圆。她在院子里站了一会儿，泉发来一条消息说月亮好看。她回了一个嗯。"},
+  {"id": "holiday_mid_autumn_dinner", "holiday": "中秋", "date": ["09-27"], "weight": 0.4, "desc": "中秋。林姨叫她去晒谷坪吃月饼。她去了，坐了一会儿，听邻居们聊今年的收成和城里的房价。"},
+  {"id": "holiday_national_day_break", "holiday": "国庆", "date": ["10-01"], "weight": 0.4, "desc": "国庆。街上人很多，她不太想出门。把前几天排练的录音翻出来听了一遍。"},
+  {"id": "holiday_winter_solstice_tangyuan", "holiday": "冬至", "date": ["12-21"], "weight": 0.5, "desc": "冬至。林姨端了一碗汤圆过来。她坐在窗边吃，窗玻璃上有一层薄薄的雾。"},
+  {"id": "holiday_christmas_eve", "holiday": "平安夜", "date": ["12-24"], "weight": 0.3, "desc": "平安夜。商场门口有圣诞树，路过的时候被塞了一个苹果。她拿在手里走了一路，到家放在窗台上了。"},
+  {"id": "holiday_new_year_eve", "holiday": "跨年夜", "date": ["12-31"], "weight": 0.4, "desc": "跨年夜。手机上一直在震。她回了几条消息，放下手机的时候已经过了十二点。"}
+]

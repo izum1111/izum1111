@@ -1,0 +1,82 @@
+[
+  {
+    "id": "change_nanxi_grape_01",
+    "date": "2026-05-20",
+    "location_id": "loc_nanxi_courtyard",
+    "location_name": "南溪巷大宅院",
+    "change": "葡萄架上的藤蔓比去年密了，新叶盖住了半边架子。",
+    "impact": "夏天的院子更荫凉了，邻居们更爱在葡萄架下坐着说话。"
+  },
+  {
+    "id": "change_luthier_window_01",
+    "date": "2026-06-01",
+    "location_id": "loc_luthier_shop",
+    "location_name": "真骨鱼的旧琴坊",
+    "change": "真骨鱼在窗边挂了一把修好的旧琴，琴头对着街面。",
+    "impact": "路过的人会多看一眼，偶尔有人被引进来问价。"
+  },
+  {
+    "id": "change_lane_light_01",
+    "date": "2026-06-10",
+    "location_id": "loc_nanxi_lane",
+    "location_name": "南溪巷",
+    "change": "巷口有人新挂了一串小灯，晚上邻居聊天会多停一会儿。",
+    "impact": "巷子晚上的氛围更柔和了，饭后散步的人也变多了。"
+  },
+  {
+    "id": "change_piano_room_ac_01",
+    "date": "2026-06-15",
+    "location_id": "loc_south_piano_room",
+    "location_name": "城南琴房",
+    "change": "琴房空调修好了，但制冷时有一阵一阵的低频震动。",
+    "impact": "弗洛洛偶尔会嫌那个声音干扰音准判断，不过夏天不开也不行。"
+  },
+  {
+    "id": "change_mall_concert_01",
+    "date": "2026-06-18",
+    "location_id": "loc_city_mall_complex",
+    "location_name": "澄桥剧院商场",
+    "change": "商场更新了演出排期，下半年有好几场室内乐和大师课。",
+    "impact": "弗洛洛刷到信息后可能心痒，也可能因为票价或时间犹豫。"
+  },
+  {
+    "id": "change_new_ad_screen_01",
+    "date": "2026-06-21",
+    "location_id": "loc_city_studio_23f",
+    "location_name": "城里二十三楼小寝室",
+    "change": "二十三楼小寝室窗外新换了广告屏，夜里霓虹更亮。",
+    "impact": "下班晚住城里时，城市繁华会更强烈地压到窗前。"
+  },
+  {
+    "id": "change_pond_reed_01",
+    "date": "2026-06-22",
+    "location_id": "loc_lotus_pond",
+    "location_name": "小荷塘",
+    "change": "荷塘边新长了一丛芦苇，孩子们开始在那里钓小龙虾。",
+    "impact": "小满和小雨待在荷塘边的时间更长了。"
+  },
+  {
+    "id": "change_bookstall_umbrella_01",
+    "date": "2026-06-22",
+    "location_id": "loc_old_bookstall",
+    "location_name": "旧书摊",
+    "change": "陆伯换了把更大的遮阳伞，书架也重新摆过位置。",
+    "impact": "翻书更从容了，旧谱也更容易被发现。"
+  },
+  {
+    "id": "c9eeb2b95f91e7b3",
+    "date": "2026-07-01",
+    "location_id": "loc_city_mall_complex",
+    "location_name": "澄桥剧院商场",
+    "change": "澄桥剧院商场挂出新一季演出和餐厅活动海报。",
+    "impact": "她更容易刷到想看的演出，也更容易出现舒适消费。"
+  },
+  {
+    "id": "4d350abae781f4e7",
+    "date": "2026-07-02",
+    "location_id": "loc_city_studio_23f",
+    "location_name": "城里二十三楼小寝室",
+    "change": "二十三楼小寝室窗外新换了广告屏，夜里霓虹更亮。",
+    "impact": "下班晚住城里时，城市繁华会更强烈地压到窗前。"
+  }
+]

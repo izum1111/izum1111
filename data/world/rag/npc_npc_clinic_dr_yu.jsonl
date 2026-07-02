@@ -1,0 +1,1 @@
+{"id": "0c3a44abdf6f215f", "date": "2026-07-03", "kind": "npc_daily_story", "title": "余医生 的日常变化", "text": "南溪社区诊所医生，见过弗洛洛疲劳到手冷的时候还说自己没事。 社区诊所今天不忙，余医生把常备药盒重新贴了标签。", "tags": ["neighbor", "daily", "village", "npc", "clinic", "rest"], "refs": {"npc_id": "npc_clinic_dr_yu"}, "importance": 0.34, "scope": "npc:npc_clinic_dr_yu"}

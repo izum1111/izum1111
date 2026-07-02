@@ -1,0 +1,37 @@
+{
+  "version": "3.0.0-alpha",
+  "balance": 93583.0,
+  "financial_security": 0.811,
+  "spending_temperature": 0.421,
+  "work_pressure": 0.05,
+  "work_fatigue": 0.08,
+  "autonomy_need": 0.75,
+  "reputation": 0.418,
+  "network_strength": 0.3,
+  "energy": 0.892,
+  "current_date": "2026-07-03",
+  "last_world_tick": "2026-07-03",
+  "last_daily_simulation": "2026-07-03",
+  "budgets": {
+    "living": 35000,
+    "art": 25000,
+    "travel": 15000,
+    "reserve": 60000,
+    "goals": 10922.4
+  },
+  "flags": {
+    "goal_pressure": 0.087,
+    "rest_debt": 0.08,
+    "goal_consumption_restraint": "none",
+    "goal_locked_amount": 10922.4,
+    "work_streak": 1,
+    "last_work_date": "2026-07-02"
+  },
+  "skills": {
+    "violin_skill": 62,
+    "conducting_skill": 55,
+    "teaching_skill": 48,
+    "music_theory": 70,
+    "improvisation": 30
+  }
+}

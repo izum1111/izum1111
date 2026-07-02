@@ -1,0 +1,851 @@
+﻿18:class CalendarManager:
+19:    def __init__(self, data_dir: str):
+27:    def _init_calendar(self):
+34:    def _load(self) -> dict:
+38:    def _save(self, data: dict):
+42:    def in_range(self, date: str) -> bool:
+46:    def add_event(self, date: str, name: str, description: str = "",
+63:    def remove_event(self, date: str, index: int) -> bool:
+73:    def get_events(self, date: str) -> list:
+79:    def _load_library(self) -> list:
+84:    def _template_allowed(self, template: dict) -> bool:
+90:    def list_templates(self) -> list:
+103:    def generate_event(self, start_date: str, days: int = None,
+209:    def view_month(self, year: int, month: int) -> str:
+247:    def view_week(self, date_str: str = None) -> str:
+266:    def get_active_event_for_injection(self, date: str) -> dict | None:
+287:    def get_calendar_context_for_diary(self, date: str) -> str | None:
+15:class ConversationRecord:
+16:    def __init__(self, role: str, content: str, timestamp: float = None, metadata: dict = None):
+22:    def to_dict(self) -> dict:
+27:    def from_dict(cls, data: dict) -> "ConversationRecord":
+33:    def date_str(self) -> str:
+37:    def days_ago(self) -> int:
+41:class ContextManager:
+45:    def __init__(self, context_dir: str, diary_generator: DiaryGenerator):
+52:    def add_conversation(self, role: str, content: str, metadata: dict = None):
+59:    def add_user_message(self, content: str, user_name: str = None):
+62:    def add_bot_message(self, content: str):
+65:    def clear_old_conversations(self, keep_days: int = 30):
+72:    def compress_recent(self, records: list[ConversationRecord]) -> str:
+84:    def compress_medium(self, records: list[ConversationRecord]) -> str:
+99:    def compress_old(self, records: list[ConversationRecord]) -> str:
+126:    def _extract_topic(self, content: str) -> str:
+147:    def build_injection_context(self) -> str:
+184:    def get_injection_prompt(self) -> str:
+191:    def _save_conversations(self):
+196:    def _load_conversations(self):
+205:    def get_stats(self) -> dict:
+17:class DiaryEntry:
+18:    def __init__(self, date: str, content: str, metadata: dict = None):
+23:    def to_dict(self) -> dict:
+27:    def from_dict(cls, data: dict) -> "DiaryEntry":
+35:class DiaryGenerator:
+36:    def __init__(self, var_lib_manager, diary_dir: str, context):
+89:    def get_entry(self, date: str) -> Optional[DiaryEntry]:
+96:    def get_recent_entries(self, days: int = 7) -> list[DiaryEntry]:
+105:    def get_all_dates(self) -> list[str]:
+114:    def search_diary(self, keyword: str) -> list[DiaryEntry]:
+128:    def delete_entry(self, date: str) -> bool:
+135:    def _save_entry(self, entry: DiaryEntry):
+141:    def _clean_llm_output(text: str) -> str:
+151:    def _validate_diary(content: str) -> bool:
+33:class PhrolovaLifeSim(Star):
+36:    def __init__(self, context: Context, config=None):
+104:    def config_value(self, path: str, default=None):
+107:    def get_runtime_config(self) -> dict:
+111:    def update_runtime_config(self, patch: dict | None) -> dict:
+118:    def _persist_plugin_config(self) -> bool:
+200:    def _speaker_relationship_prompt(self, event: AstrMessageEvent) -> str:
+266:    def _is_date(self, s: str) -> bool:
+318:    def _inject_diary_to_context(self, event: AstrMessageEvent):
+338:    def _get_recent_diary_summary(self):
+498:    def _recent_sessions(self, max_age: int = 3600) -> list:
+508:    def _diary_mood_injection(self) -> str:
+778:    def _life_core_ready(self) -> bool:
+45:class NicknameManager:
+46:    def __init__(self, context, calendar_manager, diary_generator):
+63:    def _pick_nickname(self, today: str) -> str | None:
+21:def _load_json(path: Path) -> dict:
+28:def _save_json(path: Path, data: dict) -> None:
+36:def _stable_short_id(*parts, length: int = 12) -> str:
+41:def _clean_date(value) -> str:
+52:def _date_list_from_body(body: dict | None) -> list[str]:
+69:def _clip_text(value, limit: int = 180) -> str:
+76:def _load_list_json(path: Path) -> list:
+88:def _template_payload(body: dict | None) -> dict:
+94:def _normalize_world_event_template(template: dict) -> dict:
+113:def _normalize_work_template(template: dict) -> dict:
+132:def _normalize_goal_template(template: dict) -> dict:
+163:def _upsert_template(path: Path, body: dict | None, normalizer) -> dict:
+184:def _delete_template(path: Path, body: dict | None) -> dict:
+197:def _coerce_arg(value, default):
+236:def api_diary_dates():
+246:def api_diary_read(date: str = ""):
+260:def api_diary_search(q: str = ""):
+278:def api_diary_delete(date: str = ""):
+289:def api_diary_delete_many(body: dict | None = None):
+310:def api_diary_clear(body: dict | None = None):
+323:def api_varlibs_list():
+335:def api_varlibs_view(lib: str = ""):
+345:def api_varlibs_manage(body: dict):
+372:def api_calendar_view(year: int = 0, month: int = 0):
+385:def api_calendar_manage(body: dict):
+411:def api_calendar_clear(body: dict | None = None):
+425:def api_calendar_delete_many(body: dict | None = None):
+461:def api_schedule_list():
+469:def api_schedule_detail(event_id: str = ""):
+478:def api_schedule_delete(event_id: str = ""):
+494:def api_events_templates():
+502:def api_world_event_templates():
+515:def api_world_event_template_save(body: dict | None = None):
+519:def api_world_event_template_delete(body: dict | None = None):
+523:def api_world_work_templates():
+542:def api_world_work_template_save(body: dict | None = None):
+546:def api_world_work_template_delete(body: dict | None = None):
+550:def api_world_goal_templates():
+569:def api_world_goal_template_save(body: dict | None = None):
+573:def api_world_goal_template_delete(body: dict | None = None):
+579:def api_nickname_status():
+589:def api_world_state():
+593:def api_world_current():
+597:def api_world_snapshot(date: str = ""):
+607:def api_world_snapshot_dates():
+618:def api_world_ledger(date: str = ""):
+626:def api_world_goals():
+633:def api_world_goal_lifecycle(limit: int = 30):
+647:def api_world_assets():
+651:def api_world_npcs():
+661:def api_world_npc_update(body: dict):
+707:def api_world_npc_storylines(npc_id: str = "", limit: int = 50):
+720:def api_world_npc_profile(npc_id: str = "", limit: int = 40):
+762:def api_world_fatigue(limit: int = 30):
+775:def api_world_opportunities(status: str = "active"):
+783:def api_world_choices():
+792:def api_world_summary():
+819:def _detail_row(kind: str, title: str, text: str = "", meta: str = "", refs: dict | None = None) -> dict:
+829:def _money_summary(row: dict) -> str:
+842:def _world_update_details(changes: dict, applied: dict) -> list[dict]:
+979:def api_world_update_log(limit: int = 30):
+1033:def api_world_rag(q: str = "", limit: int = 20):
+1099:def _guess_temperature(weather: str, date_str: str = "") -> str:
+1107:def _guess_wind(weather: str) -> str:
+1111:def api_world_weather_today(date: str = ""):
+1132:def api_world_weather_forecast(days: int = 7):
+1156:def _move_roaming_npcs():
+1210:def api_npc_map():
+1254:def api_npc_grid(coord: str = ""):
+1274:def api_npc_important_list():
+1281:def api_npc_important_add(body: dict | None = None):
+1310:def api_npc_outline_set(body: dict | None = None):
+1333:def api_npc_outline_get(npc_id: str = ""):
+1338:def api_npc_outline_clear(body: dict | None = None):
+1353:def api_npc_outline_set_joint(body: dict | None = None):
+1371:def api_npc_add_building(body: dict | None = None):
+1396:def api_npc_diary_read(npc_id: str = "", date: str = ""):
+1406:def api_npc_event_lib(npc_id: str = "", category: str = ""):
+1422:def api_npc_event_lib_save(body: dict | None = None):
+1445:def api_npc_event_lib_delete(body: dict | None = None):
+1460:def api_activity_lib(category: str = "weekday"):
+1467:def api_activity_lib_save(body: dict | None = None):
+1487:def api_activity_lib_delete(body: dict | None = None):
+1500:def api_npc_important_toggle(body: dict | None = None):
+1520:def register_all_api(plugin, logger=None):
+1528:    def _life_core():
+1538:    def _runtime_config() -> dict:
+1547:    def _world_actions_allowed() -> bool:
+1550:    def _blocked_world_action() -> dict:
+1553:    def api_config_runtime(body: dict | None = None):
+1604:    def api_world_opportunity_action(body: dict):
+1623:    def api_world_choice_resolve(body: dict):
+1637:    def api_world_tick_action(body: dict):
+1660:    def api_world_maintain_action(body: dict | None = None):
+1673:    def api_world_health(body: dict | None = None, repair: bool = False):
+1687:    def api_world_backups(body: dict | None = None, create: bool = False, limit: int = 30):
+1708:    def api_world_npc_update_action(body: dict):
+1719:    def api_world_event_template_save_action(body: dict | None = None):
+1724:    def api_world_event_template_delete_action(body: dict | None = None):
+1729:    def api_world_work_template_save_action(body: dict | None = None):
+1734:    def api_world_work_template_delete_action(body: dict | None = None):
+1739:    def api_world_goal_template_save_action(body: dict | None = None):
+1744:    def api_world_goal_template_delete_action(body: dict | None = None):
+1880:    def _wrap_handler(handler):
+58:def deep_merge(base: dict[str, Any], override: dict[str, Any] | None) -> dict[str, Any]:
+70:def _known_only(data: dict[str, Any], schema: dict[str, Any]) -> dict[str, Any]:
+85:def normalize_config(raw: Any) -> dict[str, Any]:
+100:def get_path(data: dict[str, Any], path: str, default: Any = None) -> Any:
+109:def set_path(data: dict[str, Any], path: str, value: Any) -> None:
+119:def as_float(value: Any, default: float) -> float:
+128:def as_int(value: Any, default: int) -> int:
+153:def apply_preset(name: str, config: dict) -> dict:
+18:class ScheduleEntry:
+20:    def __init__(self, event_id: str, name: str, event_type: str,
+33:    def end_date(self):
+37:    def contains_date(self, date: str) -> bool:
+40:    def get_plan_for_date(self, date: str) -> Optional[dict]:
+57:    def to_dict(self):
+66:    def from_dict(cls, data: dict):
+75:class ScheduleManager:
+78:    def __init__(self, data_dir: str):
+90:    def add_schedule(self, name: str, event_type: str, start_date: str,
+105:    def get_schedule(self, event_id: str) -> Optional[ScheduleEntry]:
+111:    def delete_schedule(self, event_id: str) -> bool:
+121:    def update_schedule(self, event_id: str, **kwargs) -> bool:
+131:    def get_active_on_date(self, date: str) -> Optional[ScheduleEntry]:
+138:    def get_schedules_in_range(self, date_from: str = None,
+148:    def get_all_schedules(self) -> list:
+154:    def auto_generate(self, year: int = None, month: int = None,
+210:    def _assemble_plans(self, template: dict, duration: int) -> list:
+236:    def _allocate_phases(self, phases: dict, total_days: int) -> list:
+288:    def get_schedule_context_for_date(self, date: str) -> Optional[dict]:
+332:    def list_templates(self) -> list:
+345:    def get_template(self, template_id: str) -> Optional[dict]:
+351:    def _load_templates(self):
+363:    def _template_allowed(self, template: dict) -> bool:
+371:    def _save_entry(self, entry: ScheduleEntry):
+376:    def _load_schedules(self):
+33:def _item_allowed(item: dict) -> bool:
+38:class VarLib:
+41:    def __init__(self, name: str, filepath: str):
+47:    def _load(self):
+62:    def _save(self):
+68:    def add(self, item: dict) -> int:
+74:    def add_batch(self, items: list[dict]):
+79:    def remove(self, index: int) -> bool:
+87:    def edit(self, index: int, item: dict) -> bool:
+95:    def get(self, index: int) -> Optional[dict]:
+101:    def get_random(self, count: int = 1) -> list[dict]:
+108:    def get_random_value(self, field: str = "value") -> Any:
+116:    def search(self, keyword: str) -> list[dict]:
+125:    def count(self) -> int:
+129:    def list_all(self) -> list[dict]:
+134:class VarLibManager:
+323:    def __init__(self, data_dir: str):
+329:    def _init_all_libs(self):
+340:    def get_lib(self, name: str) -> Optional[VarLib]:
+344:    def create_lib(self, name: str, items: list[dict] = None) -> VarLib:
+355:    def delete_lib(self, name: str) -> bool:
+367:    def list_libs(self) -> dict[str, int]:
+371:    def _get_default_items(self, lib_name: str) -> list[dict]:
+30:class AffectManager:
+31:    def __init__(self, store: JsonStore):
+35:    def ensure_defaults(self) -> None:
+39:    def _empty_state(self) -> dict[str, Any]:
+47:    def current(self, date: str | None = None) -> dict[str, Any]:
+60:    def has_record(self, date: str) -> bool:
+64:    def ensure_from_snapshot(self, snapshot: LifeSnapshot) -> dict[str, Any]:
+81:    def update_from_inputs(
+149:    def context_for_prompt(self, date: str | None = None) -> str:
+156:    def _scores(self, data: Any) -> dict[str, float]:
+160:    def _gap_days(self, last: str, date: str) -> int:
+170:    def _decayed_scores(self, scores: dict[str, float], days: int) -> dict[str, float]:
+176:    def _active_anchors(self, anchors: Any, date: str) -> list[dict]:
+188:    def _apply_world_pressure(self, scores: dict[str, float], state: WorldState) -> None:
+201:    def _apply_timeline(self, scores: dict[str, float], timeline: list[TimelineBlock]) -> None:
+216:    def _apply_events(self, scores: dict[str, float], anchors: list[dict], date: str, events: list[dict]) -> None:
+233:    def _apply_money(self, scores: dict[str, float], anchors: list[dict], date: str, money_changes: list[dict]) -> None:
+248:    def _apply_goals(
+267:    def _apply_opportunities(self, scores: dict[str, float], anchors: list[dict], date: str, opps: list[dict]) -> None:
+285:    def _apply_npcs(self, scores: dict[str, float], anchors: list[dict], date: str, npcs: list[dict]) -> None:
+307:    def _apply_consequences(
+333:    def _interpret(self, date: str, scores: dict[str, float], anchors: list[dict]) -> dict[str, Any]:
+423:    def _add_anchor(self, anchors: list[dict], date: str, kind: str, text: str, weight: float, days: int) -> None:
+436:    def _dedupe_anchors(self, anchors: list[dict]) -> list[dict]:
+447:    def _bump(self, scores: dict[str, float], key: str, amount: float) -> None:
+450:    def _clamp(self, value: Any) -> float:
+51:def get_holiday(date_str: str) -> dict | None:
+72:def get_ritual(date_str: str, season: str) -> dict | None:
+85:def annual_summary(date_str: str) -> str | None:
+92:def personal_anniversary(date_str: str, birth_date: str = "12-17") -> str | None:
+46:def _looks_corrupt(row: dict) -> bool:
+51:class AssetManager:
+52:    def __init__(self, store: JsonStore):
+56:    def ensure_defaults(self) -> None:
+87:    def assets(self) -> list[Asset]:
+91:    def get(self, asset_id: str) -> Asset | None:
+97:    def upsert(self, asset: Asset) -> None:
+100:    def acquire(
+129:    def damage(self, date: str, asset_id: str, amount: float, reason: str) -> Asset | None:
+142:    def repair(self, date: str, asset_id: str, amount: float, cost: float, reason: str) -> Asset | None:
+152:    def apply_update(self, date: str, update: dict) -> Asset | None:
+168:    def maintenance_needs(self, limit: int = 3) -> list[dict]:
+186:    def vulnerable_assets(self, limit: int = 3) -> list[Asset]:
+191:    def context_for_prompt(self) -> str:
+201:    def _log(
+41:class CalendarEventProvider:
+78:    def weekday_cn(date_str: str) -> str:
+86:    def is_weekend(date_str: str) -> bool:
+93:    def holiday_for_date(self, date_str: str) -> dict | None:
+114:    def holiday_phrase(self, date_str: str, name: str, kind: str) -> str:
+119:    def context_block(self, date_str: str) -> str:
+10:class LifeClock:
+11:    def __init__(self, now_fn=None):
+14:    def now(self) -> datetime:
+17:    def today(self) -> str:
+20:    def yesterday(self) -> str:
+24:    def parse_date(date_str: str) -> datetime:
+28:    def add_days(date_str: str, days: int) -> str:
+32:    def date_range(start_date: str, end_date: str) -> list[str]:
+44:    def missing_tick_dates(self, last_tick: str, until: str | None = None) -> list[str]:
+52:    def time_to_minutes(value: str) -> int:
+57:    def minutes_to_time(value: int) -> str:
+61:    def current_time_str(self) -> str:
+64:    def current_minutes(self) -> int:
+67:    def period_of_day(self, time_str: str | None = None) -> str:
+12:class ConsequenceManager:
+13:    def __init__(self, store: JsonStore):
+17:    def ensure_defaults(self) -> None:
+21:    def active(self, date: str | None = None) -> list[Consequence]:
+31:    def add(
+52:    def expire(self, date: str) -> list[Consequence]:
+70:    def dominant(self, date: str | None = None) -> Consequence | None:
+77:    def context_for_prompt(self, date: str | None = None) -> str:
+36:class CrisisManager:
+39:    def __init__(self, store: JsonStore):
+43:    def load_state(self) -> dict:
+46:    def save_state(self, data: dict) -> None:
+49:    def check_trigger(self, date: str, world_state) -> dict | None:
+86:    def tick(self, date: str) -> dict | None:
+104:    def current(self) -> dict | None:
+108:    def affect_impact(self) -> dict[str, float]:
+21:class CurrentStateEngine:
+22:    def __init__(
+42:    def get(self, date: str | None = None, time_str: str | None = None) -> CurrentSnapshot:
+86:    def _block_for_time(self, timeline: list[TimelineBlock], time_str: str) -> TimelineBlock:
+98:    def _adjust_mood(self, mood: MoodState, block: TimelineBlock) -> MoodState:
+106:    def _apply_live_pressure(
+160:    def _apply_affect_context(self, mood: MoodState, affect_context: dict) -> MoodState:
+183:    def _public_status(self, block: TimelineBlock, mood: MoodState) -> str:
+8:class DiaryContextBuilder:
+9:    def build(
+66:    def _world_state(self, snapshot: LifeSnapshot) -> str:
+74:    def _timeline(self, snapshot: LifeSnapshot) -> str:
+80:    def _affect(self, snapshot: LifeSnapshot) -> str:
+94:    def _economy(self, snapshot: LifeSnapshot) -> str:
+103:    def _goals_and_opportunities(self, snapshot: LifeSnapshot) -> str:
+115:    def _npcs(self, snapshot: LifeSnapshot) -> str:
+127:    def _rag(self, snapshot: LifeSnapshot) -> str:
+144:def style_evolution(days_passed: int, milestones: int = 0) -> dict:
+154:def style_prompt_hint(style_params: dict) -> str:
+42:class DreamGenerator:
+47:    def __init__(self, rag_store=None):
+50:    def should_have_dream(self, date: str, affect_context: dict | None = None) -> bool:
+62:    def generate(self, date: str, base_mood: str = "骞抽潤",
+94:    def context_block(self, date: str, base_mood: str = "骞抽潤",
+17:class EconomyManager:
+18:    def __init__(self, store: JsonStore):
+22:    def economy_config(self) -> dict[str, float]:
+33:    def ensure_defaults(self) -> None:
+57:    def load_state(self) -> WorldState:
+61:    def save_state(self, state: WorldState) -> None:
+67:    def wealth_band(self, balance: float | None = None) -> str:
+87:    def compute_financial_security(self, state: WorldState) -> float:
+95:    def compute_spending_temperature(self, state: WorldState) -> float:
+111:    def compute_work_pressure(self, state: WorldState) -> float:
+119:    def ledger(self) -> list[LedgerEntry]:
+127:    def ledger_for_date(self, date: str) -> list[LedgerEntry]:
+130:    def add_ledger_entry(
+166:    def _update_monthly_summary(self, entry: LedgerEntry) -> None:
+179:    def apply_daily_baseline(self, date: str, lifestyle_hint: str = "") -> list[LedgerEntry]:
+226:    def context_for_prompt(self, date: str | None = None) -> dict[str, Any]:
+249:    def human_summary(self, date: str | None = None) -> str:
+263:    def migrate_legacy_balance(self, balance: float | None = None) -> WorldState:
+276:    def consumption_summary(self, date: str, days: int = 30) -> dict:
+428:def _looks_corrupt(row: dict) -> bool:
+433:class EventEngine:
+434:    def __init__(
+453:    def ensure_defaults(self) -> None:
+482:    def default_templates(self) -> list[dict[str, Any]]:
+485:    def roll_daily_events(self, date: str, state: WorldState, limit: int = 2) -> list[dict[str, Any]]:
+519:    def pending_choices(self) -> list[dict[str, Any]]:
+526:    def resolve_pending_choice(self, date: str, choice_id: str, option_id: str) -> dict[str, Any]:
+617:    def _adjusted_weights(self, templates: list[dict], state: WorldState) -> dict[str, float]:
+636:    def _apply_template(self, date: str, template: dict, event_id: str) -> dict[str, Any]:
+696:    def _pending_choice_from_template(self, date: str, template: dict, event_id: str) -> dict[str, Any] | None:
+855:    def _normalize_template(self, row: dict) -> dict:
+221:def _looks_corrupt(row: dict) -> bool:
+226:class GoalManager:
+227:    def __init__(self, store: JsonStore, rag_store=None):
+232:    def _safety_reserve(self) -> float:
+237:    def _base_balance(self) -> float:
+242:    def ensure_defaults(self) -> None:
+248:    def _ensure_goal_templates(self) -> None:
+274:    def goal_templates(self) -> list[dict]:
+281:    def all_goals(self) -> list[Goal]:
+285:    def active_goals(self) -> list[Goal]:
+288:    def upsert_goal(self, goal: Goal) -> None:
+291:    def add_goal(
+321:    def update_status(self, goal_id: str, status: str, date: str, note: str = "") -> bool:
+336:    def maybe_seed_goal_candidate(self, date: str, state: WorldState) -> dict | None:
+402:    def advance_lifecycle(self, date: str, state: WorldState) -> list[dict[str, Any]]:
+551:    def apply_goal_budget_lock(self, date: str, state: WorldState) -> tuple[WorldState, dict[str, Any]]:
+582:    def apply_update(self, date: str, update: dict, state: WorldState | None = None) -> Goal | None:
+644:    def review_goals(self, date: str, state: WorldState) -> list[dict]:
+661:    def goal_pressure(self, state: WorldState | None = None) -> float:
+672:    def focus_goals(self, state: WorldState | None = None, limit: int = 3) -> list[Goal]:
+685:    def context_for_prompt(self, state: WorldState | None = None) -> str:
+696:    def lifecycle_summary(self, limit: int = 8) -> dict[str, Any]:
+703:    def _history(self, date: str, action: str, goal: Goal, note: str = "") -> None:
+717:    def _days_between(self, start: str, end: str) -> int:
+723:    def _normalize_template(self, row: dict) -> dict:
+21:class Building:
+34:    def to_dict(self) -> dict:
+43:    def from_dict(cls, d: dict) -> "Building":
+55:class GridCell:
+74:    def coord(self) -> str:
+77:    def to_dict(self) -> dict:
+90:    def from_dict(cls, d: dict) -> "GridCell":
+114:def _b(id_: str, name: str, purpose: str, **kw) -> Building:
+118:def _cell(row: int, col: int, name: str, kind: str, *,
+135:def _build_default_grids() -> dict[str, dict]:
+455:class GridMapManager:
+458:    def __init__(self, store: JsonStore):
+464:    def ensure_defaults(self) -> None:
+488:    def _load(self) -> dict:
+491:    def _save(self, data: dict) -> None:
+497:    def get_cell(self, row: int, col: int) -> dict | None:
+501:    def get_cell_by_coord(self, coord: str) -> dict | None:
+505:    def get_all_cells(self) -> dict[str, dict]:
+509:    def get_cell_by_npc(self, npc_id: str) -> dict | None:
+516:    def get_building(self, building_id: str) -> dict | None:
+526:    def manhattan(self, a: str, b: str) -> int:
+531:    def walk_time_estimate(self, a: str, b: str) -> str:
+536:    def get_surrounding(self, coord: str, radius: int = 1) -> list[dict]:
+547:    def get_phrolova_default_area(self) -> list[dict]:
+551:    def is_in_phrolova_area(self, coord: str) -> bool:
+556:    def add_building(self, coord: str, name: str, purpose: str,
+570:    def remove_building(self, building_id: str) -> bool:
+581:    def list_buildings(self, coord: str) -> list[dict]:
+587:    def set_npc_position(self, npc_id: str, coord: str) -> bool:
+593:    def get_roaming_position(self, npc_id: str) -> str | None:
+597:    def move_random_adjacent(self, npc_id: str) -> str | None:
+614:    def get_encounter_pool(self, coord: str) -> list[str]:
+632:    def render_ascii_map(self) -> str:
+672:    def render_cell_detail(self, coord: str) -> str:
+24:class HealthManager:
+27:    def __init__(self, store: JsonStore):
+30:    def ensure_defaults(self) -> None:
+39:    def load(self) -> dict:
+47:    def save(self, state: dict, date: str) -> None:
+51:    def apply_daily(self, date: str, hours_practice: float = 1.5,
+82:    def eye_strain_hint(self, state: dict) -> str:
+89:    def hand_hint(self, state: dict) -> str:
+96:    def sleep_hint(self, state: dict) -> str:
+106:    def context_block(self, date: str) -> str:
+116:class WorldHealthChecker:
+119:    def __init__(self, store: JsonStore):
+122:    def check(self, repair: bool = False) -> dict:
+233:    def create_backup(self, note: str = "") -> dict:
+261:    def list_backups(self, limit: int = 30) -> dict:
+16:class ImpactResolver:
+17:    def __init__(self):
+62:    def normalize_world_changes(self, date: str, changes: dict) -> dict:
+115:    def score_direct_impacts(self, impacts: list[dict]) -> list[dict]:
+129:    def _limit_list(self, items: list, key: str) -> list:
+135:    def _unwrap_changes(self, changes: Any) -> dict:
+144:    def _as_list(self, value: Any) -> list:
+151:    def _normalize_npc_update(self, item: Any) -> dict | None:
+165:    def _normalize_market_change(self, item: Any) -> dict | None:
+177:    def _normalize_location_change(self, item: Any) -> dict | None:
+193:    def _normalize_network_change(self, item: Any) -> dict | None:
+208:    def _normalize_goal_update(self, item: Any) -> dict | None:
+231:    def _normalize_asset_update(self, item: Any) -> dict | None:
+252:    def _normalize_opportunities(self, items: list[Any]) -> tuple[list[dict], list[dict]]:
+263:    def _normalize_opportunity(self, item: Any) -> tuple[dict | None, dict | None]:
+309:    def _blocked_work_rejection_impact(
+349:    def _normalize_memory_item(self, item: Any, fallback_title: str, fallback_tags: list[str]) -> dict | None:
+364:    def _normalize_direct_impact(self, item: Any) -> dict | None:
+391:    def _bounded_money_delta(self, value: Any, category: Any) -> float:
+418:    def _bounded_opportunity_cost(self, value: Any, kind: str) -> float:
+433:    def _bounded_opportunity_income(self, value: Any, kind: str) -> float:
+447:    def _contains_blocked_work(self, text: str) -> bool:
+450:    def _looks_like_interview_scene(self, text: str) -> bool:
+465:    def _float(self, value: Any, default: float, low: float, high: float) -> float:
+472:    def _text(self, value: Any, limit: int, default: str = "") -> str:
+482:    def _tags(self, value: Any, fallback: list[str]) -> list[str]:
+493:    def _refs(self, value: Any) -> dict[str, str]:
+21:class LivingMemoryResult:
+28:class LivingMemoryBridge:
+29:    def __init__(
+41:    def resolve_version(self) -> str:
+55:    def get_plugin_state(self) -> tuple[Any | None, bool, Any | None, Any | None]:
+98:    def available(self) -> bool:
+187:    def format_results(self, results: list[LivingMemoryResult]) -> list[str]:
+198:    def _normalize_result(self, item) -> LivingMemoryResult:
+188:def _looks_corrupt(row: dict) -> bool:
+193:class LocationManager:
+194:    def __init__(self, store: JsonStore):
+198:    def ensure_defaults(self) -> None:
+226:    def locations(self) -> list[dict]:
+230:    def get(self, location_id: str) -> dict | None:
+236:    def by_tags(self, tags: list[str], limit: int = 3) -> list[dict]:
+241:    def record_change(self, date: str, location_id: str, change: str, impact: str = "") -> dict:
+254:    def apply_change(
+284:    def recent_changes(self, limit: int = 5) -> list[dict]:
+288:    def context_for_prompt(self, tags: list[str] | None = None) -> str:
+13:class MarketManager:
+14:    def __init__(self, store: JsonStore):
+18:    def ensure_defaults(self) -> None:
+35:    def load(self) -> dict:
+39:    def save(self, data: dict) -> None:
+42:    def price(self, key: str, category: str | None = None) -> float:
+50:    def _category_for_key(self, key: str) -> str:
+63:    def adjust_index(self, date: str, category: str, delta: float, reason: str) -> dict:
+82:    def context_for_prompt(self) -> str:
+13:class WorldMemorySync:
+14:    def __init__(self, store: JsonStore, rag: RAGStore, bridge: LivingMemoryBridge):
+20:    def _load_sync_state(self) -> dict:
+23:    def _save_sync_state(self, data: dict) -> None:
+17:def _dict(data: dict | None) -> dict:
+21:def _list(data: list | None) -> list:
+26:class WorldState:
+44:    def from_dict(cls, data: dict | None) -> "WorldState":
+54:    def to_dict(self) -> dict:
+59:class LedgerEntry:
+71:    def from_dict(cls, data: dict) -> "LedgerEntry":
+84:    def to_dict(self) -> dict:
+89:class MoodState:
+100:    def from_dict(cls, data: dict | None) -> "MoodState":
+108:    def to_dict(self) -> dict:
+113:class TimelineBlock:
+125:    def from_dict(cls, data: dict) -> "TimelineBlock":
+138:    def to_dict(self) -> dict:
+143:class Goal:
+158:    def from_dict(cls, data: dict) -> "Goal":
+174:    def to_dict(self) -> dict:
+179:class Asset:
+191:    def from_dict(cls, data: dict) -> "Asset":
+204:    def to_dict(self) -> dict:
+209:class NPC:
+242:    def from_dict(cls, data: dict) -> "NPC":
+274:    def to_dict(self) -> dict:
+279:class Opportunity:
+296:    def from_dict(cls, data: dict) -> "Opportunity":
+314:    def to_dict(self) -> dict:
+319:class Consequence:
+330:    def from_dict(cls, data: dict) -> "Consequence":
+342:    def to_dict(self) -> dict:
+347:class RAGEntry:
+358:    def from_dict(cls, data: dict) -> "RAGEntry":
+370:    def to_dict(self) -> dict:
+375:class LifeSnapshot:
+391:    def from_dict(cls, data: dict) -> "LifeSnapshot":
+408:    def to_dict(self) -> dict:
+417:class CurrentSnapshot:
+436:    def from_dict(cls, data: dict) -> "CurrentSnapshot":
+456:    def to_dict(self) -> dict:
+45:class MusicManager:
+56:    def __init__(self, store: JsonStore):
+59:    def ensure_defaults(self) -> None:
+69:    def repertoire(self) -> list[dict]:
+72:    def update_mastery(self, piece_id: str, delta: float) -> None:
+80:    def add_practice_note(self, date: str, note: str = "") -> str:
+89:    def add_milestone(self, date: str, kind: str, title: str, text: str) -> None:
+97:    def daily_practice_segment(self, date: str) -> str:
+105:    def context_block(self, date: str) -> str:
+118:    def skills(self) -> dict[str, int]:
+121:    def update_skill(self, skill_name: str, delta: float) -> float:
+131:    def skill_decay(self, days_idle: int) -> dict[str, float]:
+149:    def skill_milestone_check(self, skills: dict[str, int]) -> list[str]:
+165:    def affect_vector(self, piece_id: str) -> dict[str, float]:
+168:    def daily_affect_from_music(self, date: str) -> dict[str, float]:
+182:    def _mastery_hint(mastery: float, rng: random.Random) -> str:
+28:class NetworkManager:
+29:    def __init__(self, store: JsonStore):
+33:    def ensure_defaults(self) -> None:
+49:    def _looks_corrupt(self, row: dict) -> bool:
+53:    def apply_reputation_change(self, date: str, state: WorldState, delta: float, reason: str) -> WorldState:
+68:    def apply_channel_change(self, date: str, channel: str, delta: float, reason: str) -> dict:
+92:    def add_debt_or_favor(
+115:    def strongest_channels(self, limit: int = 3) -> list[dict]:
+126:    def context_for_prompt(self) -> str:
+17:def _clamp(value: float, low: float = 0.0, high: float = 1.0) -> float:
+403:def _text_corrupt(text: Any) -> bool:
+408:def _row_corrupt(row: dict) -> bool:
+413:class NPCManager:
+414:    def __init__(self, store: JsonStore):
+418:    def ensure_defaults(self) -> None:
+451:    def _merge_builtin_row(self, old: dict, default: dict) -> dict:
+469:    def npcs(self) -> list[NPC]:
+473:    def get(self, npc_id: str) -> NPC | None:
+479:    def upsert(self, npc: NPC) -> None:
+482:    def profiles(self) -> dict[str, Any]:
+486:    def rename(self, npc_id: str, name: str) -> dict[str, Any]:
+526:    def update_story(self, date: str, npc_id: str, state: str = "", story: str = "",
+562:    def daily_story_updates(self, date: str, world_state: WorldState) -> list[dict[str, Any]]:
+617:    def _dialogue_for_npc(self, npc: NPC, date: str, event: dict) -> str:
+684:    def _emotional_state_for_npc(self, npc: NPC, event: dict) -> str:
+705:    def _daily_event_for(self, npc: NPC, date: str, state: WorldState) -> dict[str, Any] | None:
+960:    def _generic_tag_event(self, npc: NPC, roll: float, state: WorldState) -> dict[str, Any]:
+1063:    def _background_event(self, npc: NPC, key: str, story: str, importance: float) -> dict[str, Any]:
+1073:    def _append_storyline(self, npc_id: str, record: dict[str, Any]) -> None:
+1093:    def _sync_profiles_from_rows(self, rows: list[dict]) -> None:
+1116:    def _touch_profile(self, npc: NPC, date: str, record: dict | None = None) -> None:
+1140:    def _profile_from_npc(self, npc: NPC, old: dict | None = None) -> dict:
+1170:    def _default_profile_note(self, npc: NPC) -> str:
+1184:    def related(self, tags: list[str] | None = None, limit: int = 4) -> list[NPC]:
+1199:    def context_for_prompt(self, tags: list[str] | None = None) -> str:
+1214:    def update_npc_after_interaction(self, npc_id: str, date: str, interaction_type: str = "social") -> NPC | None:
+1233:    def _record_interaction(self, npc_id: str, date: str, itype: str, rel_delta: float, trust_delta: float) -> None:
+1246:    def get_relationship(self, npc_id: str) -> dict:
+58:def _classify_npc(npc_id: str) -> str:
+68:class NPCDiaryPipeline:
+71:    def __init__(
+154:    def _tick_world_events(self, date: str) -> None:
+163:    def _move_roaming(self, npc: NPC) -> None:
+202:    def _move_passive(self, npc: NPC, date: str) -> None:
+232:    def _append_roam_history(npc: NPC, coord: str) -> None:
+241:    def _build_material(self, npc: NPC, date: str) -> str:
+275:    def _format_template(self, template: dict) -> str:
+290:    def _load_prompt(self, npc_id: str) -> str | None:
+298:    def _fill_prompt(prompt: str, vars_dict: dict[str, str]) -> str:
+317:    def _save_diary(self, npc_id: str, date: str, content: str, metadata: dict) -> None:
+323:    def _has_diary(self, npc_id: str, date: str) -> bool:
+326:    def get_diary(self, npc_id: str, date: str) -> dict | None:
+333:    def list_diary_dates(self, npc_id: str) -> list[str]:
+341:    def _advance_outlines(self) -> None:
+351:    def _get_weather(self, date: str) -> str:
+354:    def _get_wind(self, date: str) -> str:
+357:    def _get_wind_float(self, date: str) -> float:
+361:    def _wind_from_weather(w: str) -> tuple:
+370:    def _weather_aftermath_block(self, date: str) -> str:
+387:    def _get_observation_target(self, npc_id: str) -> str:
+393:    def _get_sleep_status(npc: NPC) -> str:
+400:    def _get_schedule(npc: NPC) -> str:
+47:class NPCMeetSystem:
+50:    def __init__(self, npc_manager: NPCManager, grid_map: GridMapManager):
+54:    def should_encounter(self, phrolova_coord: str,
+86:    def manual_meet(self, npc_id: str) -> dict:
+101:    def _generate_encounter(self, coord: str, guaranteed: bool = False) -> dict | None:
+137:    def _roaming_at(self, coord: str) -> list[str]:
+24:class NPCEventLibrary:
+30:    def __init__(self, data_dir: str | Path):
+34:    def _path(self, npc_id: str) -> Path:
+37:    def load(self, npc_id: str) -> dict[str, Any]:
+45:    def save(self, npc_id: str, library: dict[str, Any]) -> None:
+52:    def _empty_library(self, npc_id: str) -> dict[str, Any]:
+67:    def get_template(self, npc_id: str, template_id: str) -> dict[str, Any] | None:
+76:    def add_template(self, npc_id: str, category: str, template: dict[str, Any]) -> bool:
+86:    def edit_template(self, npc_id: str, template_id: str, updates: dict[str, Any]) -> bool:
+97:    def delete_template(self, npc_id: str, template_id: str) -> bool:
+109:    def list_templates(self, npc_id: str, category: str = "") -> list[dict[str, Any]]:
+120:    def exists(self, npc_id: str) -> bool:
+125:    def sample(self, npc_id: str, date: str = "", weekday: int = 0) -> dict[str, Any] | None:
+140:    def sample_special(self, npc_id: str, weather: dict[str, Any] | None = None,
+153:    def sample_with_outline(self, npc: "NPC", outline: str) -> dict[str, Any]:
+174:    def _pick_weighted(templates: list[dict[str, Any]]) -> dict[str, Any] | None:
+189:    def create_default(self, npc_id: str, npc_name: str) -> dict[str, Any]:
+230:class DailyActivityLibrary:
+236:    def __init__(self, data_dir: str | Path):
+239:    def load(self) -> dict[str, Any]:
+245:    def save(self, data: dict[str, Any]) -> None:
+251:    def _empty() -> dict[str, Any]:
+260:    def sample_weekday(self) -> dict[str, Any] | None:
+266:    def sample_weekend(self) -> dict[str, Any] | None:
+272:    def sample(self, weekday: int) -> dict[str, Any] | None:
+279:    def add_template(self, category: str, template: dict[str, Any]) -> bool:
+288:    def edit_template(self, template_id: str, updates: dict[str, Any]) -> bool:
+298:    def delete_template(self, template_id: str) -> bool:
+309:    def list_templates(self, category: str = "") -> list[dict[str, Any]]:
+33:class OutlineManager:
+39:    def __init__(self, npc_manager: NPCManager):
+42:    def set_today_outline(self, npc_id: str, outline: str) -> dict:
+54:    def set_tomorrow_outline(self, npc_id: str, outline: str) -> dict:
+65:    def set_joint_outline(self, npc_ids: list[str], outline: str) -> dict:
+84:    def get_outline(self, npc_id: str) -> dict:
+98:    def clear_outline(self, npc_id: str, slot: str = "all") -> dict:
+113:    def resolve_npc_id(self, name_or_id: str) -> str | None:
+127:    def parse_joint_targets(self, text: str) -> list[str]:
+139:class OutlineCoordinator:
+145:    def __init__(self, npc_manager: NPCManager):
+148:    def build_coordinated_prompt(
+178:    def _extract_event_core(outline: str) -> str:
+185:    def validate_consistency(self, diaries: dict[str, str], npc_ids: list[str]) -> list[str]:
+13:class OpportunityManager:
+14:    def __init__(self, store: JsonStore):
+19:    def ensure_defaults(self) -> None:
+25:    def active(self, date: str | None = None) -> list[Opportunity]:
+35:    def add(self, opportunity: Opportunity) -> bool:
+41:    def resolve_active(self, opportunity_id: str) -> Opportunity | None:
+53:    def create(
+86:    def expire_old(self, date: str) -> list[Opportunity]:
+107:    def accept(self, date: str, opportunity_id: str, note: str = "") -> Opportunity | None:
+132:    def decline(self, date: str, opportunity_id: str, note: str = "") -> Opportunity | None:
+157:    def ranked_for_state(self, state: WorldState, date: str | None = None, limit: int = 4) -> list[Opportunity]:
+160:        def score(opp: Opportunity) -> float:
+178:    def context_for_prompt(self, state: WorldState, date: str | None = None) -> str:
+17:class Planner:
+18:    def __init__(self, store: JsonStore, opportunities: OpportunityManager):
+22:    def _wealthy_balance(self) -> float:
+27:    def planning_bias(self, state: WorldState) -> dict:
+76:    def maybe_seed_opportunities(
+140:    def create_maintenance_opportunities(
+174:    def future_calendar_plan(self, start_date: str, state: WorldState, days: int = 14) -> list[dict]:
+207:    def context_for_prompt(self, state: WorldState) -> str:
+15:class PromptBuilder:
+16:    def __init__(self, prompt_dir: str | Path):
+20:    def read_template(self, name: str, fallback: str = "") -> str:
+26:    def build_diary_prompt(
+64:    def build_chat_injection(
+116:    def build_world_tick_prompt(
+11:class RAGIndex:
+12:    def __init__(self, store: JsonStore, rag: RAGStore | None = None):
+16:    def rebuild(self) -> dict:
+27:    def stats(self) -> dict:
+20:class RAGStore:
+21:    def __init__(self, store: JsonStore):
+25:    def ensure_defaults(self) -> None:
+40:    def add_entry(
+70:    def entries(self) -> list[RAGEntry]:
+74:    def compact(
+179:    def rebuild_index(self) -> dict:
+191:    def search(
+217:    def context_block(
+229:    def _exists(self, entry_id: str) -> bool:
+232:    def _seed_default_entries(self) -> None:
+268:    def _update_index(self, entry: RAGEntry) -> None:
+277:    def _terms(self, text: str) -> list[str]:
+13:class SeasonManager:
+86:    def season_for_date(date_str: str) -> str:
+101:    def cn(self, date_str: str) -> str:
+104:    def sensory(self, date_str: str) -> str:
+107:    def activity(self, date_str: str) -> str:
+111:    def food_hint(self, date_str: str) -> str:
+115:    def mood_bias(self, date_str: str) -> str:
+118:    def context_block(self, date_str: str) -> str:
+35:class DailySimulator:
+36:    def __init__(
+75:    def _runtime_enabled(self, path: str, default: bool = True) -> bool:
+80:    def run(self, date: str | None = None, force: bool = False) -> LifeSnapshot:
+175:    def _auto_decide_opportunity(self, date: str, state: WorldState, rng: random.Random) -> dict | None:
+215:    def _accept_opportunity_choice(self, date: str, opportunity: Opportunity, reason: str) -> dict | None:
+304:    def _decline_opportunity_choice(self, date: str, opportunity: Opportunity, reason: str) -> dict | None:
+341:    def _defer_opportunity_choice(self, date: str, opportunity: Opportunity, reason: str) -> dict:
+376:    def _append_opportunity_decision_history(self, date: str, decision: dict) -> None:
+415:    def _opportunity_income_category(self, kind: str) -> str:
+430:    def _accept_reason(self, opportunity: Opportunity, state: WorldState) -> str:
+441:    def _decline_reason(self, opportunity: Opportunity, state: WorldState) -> str:
+452:    def _defer_reason(self, opportunity: Opportunity, state: WorldState) -> str:
+461:    def _accepted_opportunity_consequence(self, opportunity: dict) -> str:
+474:    def _build_timeline(self, date: str, state: WorldState, accepted: dict | None, rng: random.Random) -> list[TimelineBlock]:
+648:    def _food_for_mood(self, date: str, state: WorldState, rng: random.Random) -> dict | None:
+670:    def _location_for_kind(self, kind: str) -> str:
+685:    def _derive_mood(
+874:    def _private_thought(
+933:    def _rag_refs_for_snapshot(self, date: str, goals: list[dict], npcs: list[dict]) -> list[str]:
+944:    def _diary_seeds(self, date: str, state: WorldState, timeline: list[TimelineBlock], events: list[dict]) -> list[str]:
+36:class SocialLifeManager:
+38:    def __init__(self, store: JsonStore):
+41:    def phone_scroll_moment(self, date: str) -> str:
+45:    def city_rumor(self, date: str) -> str:
+49:    def daily_context_block(self, date: str) -> str:
+62:    def relationship_matrix(self) -> dict:
+70:    def update_relation(self, npc_a: str, npc_b: str, delta: float) -> None:
+77:    def relation_impact(self, npc_id: str, all_npcs: list) -> dict:
+90:    def _default_matrix(self) -> dict:
+14:def stable_id(*parts: Any, length: int = 16) -> str:
+19:class JsonStore:
+20:    def __init__(self, root: str | Path):
+24:    def path(self, *parts: str) -> Path:
+27:    def ensure_dir(self, *parts: str) -> Path:
+32:    def read_json(self, *parts: str, default: Any = None) -> Any:
+39:    def write_json(self, *parts: str, data: Any) -> None:
+47:    def ensure_json(self, *parts: str, default: Any) -> Any:
+54:    def update_json(
+65:    def read_jsonl(self, *parts: str) -> list[dict]:
+78:    def append_jsonl(self, *parts: str, row: dict) -> None:
+84:    def id_exists(self, *parts: str, item_id: str, key: str = "id") -> bool:
+92:    def upsert_list_item(self, *parts: str, item: dict, key: str = "id") -> None:
+113:    def append_unique_list_item(self, *parts: str, item: dict, key: str = "id") -> bool:
+84:class StoryChainManager:
+87:    def __init__(self, store: JsonStore):
+90:    def ensure_defaults(self) -> None:
+94:    def active_chains(self) -> list[dict]:
+97:    def spawn_if_needed(self, date: str, state) -> list[dict]:
+145:    def progress_chains(self, date: str) -> list[dict]:
+177:    def context_block(self, date: str) -> str:
+190:    def _days_between(d1: str, d2: str) -> int:
+207:def generate_dynamic_arc(date, state=None):
+15:class WorldSummarizer:
+16:    def __init__(self, store: JsonStore):
+19:    def summarize_rag_by_kind(self) -> dict:
+35:    def summarize_world_history(self, limit: int = 30) -> str:
+54:    def build_digest(self, limit: int = 8) -> dict:
+55:class LifeCoreSystem:
+56:    def __init__(self, data_dir: str | Path, prompt_dir: str | Path, context=None):
+169:    def apply_runtime_config(self, config: dict | None) -> dict:
+191:    def runtime_config(self) -> dict:
+200:    def runtime_get(self, path: str, default=None):
+203:    def ensure_defaults(self) -> None:
+246:    def health_check(self, repair: bool = False) -> dict:
+263:    def create_backup(self, note: str = "") -> dict:
+267:    def list_backups(self, limit: int = 30) -> dict:
+270:    def tick_and_simulate(self, date: str | None = None, force_simulation: bool = False):
+281:    def build_world_tick_prompt(self, date: str | None = None) -> str:
+318:    def maintain_world(self, date: str | None = None) -> dict:
+343:    def settings(self) -> dict:
+347:    def set_auto_llm_world_tick(self, enabled: bool) -> dict:
+387:    def pending_event_choices(self) -> list[dict]:
+391:    def resolve_event_choice(
+415:    def build_future_calendar_plan(self, start_date: str | None = None, days: int = 14) -> list[dict]:
+421:    def apply_future_calendar_plan(self, calendar_manager, start_date: str | None = None, days: int = 14) -> dict:
+449:    def world_digest(self) -> dict:
+456:    def opportunity_choices(self, status: str = "active", date: str | None = None) -> list[dict]:
+464:    def rename_npc(self, npc_id: str, name: str) -> dict:
+476:    def accept_opportunity(self, opportunity_id: str, date: str | None = None, note: str = "") -> dict:
+577:    def decline_opportunity(self, opportunity_id: str, date: str | None = None, note: str = "") -> dict:
+613:    def _accepted_opportunity_consequence(self, opportunity: dict) -> str:
+626:    def build_diary_prompt(self, date: str | None = None, force_simulation: bool = False) -> str:
+646:    def build_current_chat_injection(self, date: str | None = None, time_str: str | None = None) -> str:
+16:class UserInteraction:
+19:    def __init__(self, npc_manager=None, affect_manager=None, asset_manager=None, rag_store=None):
+25:    def process_suggestion(self, text: str, date: str) -> dict:
+46:    def receive_gift(self, gift_desc: str, date: str) -> dict:
+73:    def trigger_event(self, text: str, date: str) -> str | None:
+87:    def _classify_suggestion(text: str) -> str:
+17:class WeatherManager:
+173:    def __init__(self) -> None:
+178:    def roll_weather(self, date_str: str) -> str:
+196:    def mood_hint(self, weather: str) -> str:
+199:    def activity_hint(self, date_str: str) -> str:
+204:    def affects_outdoor(self, weather: str) -> bool:
+207:    def should_cancel_outdoor(self, weather: str) -> bool:
+210:    def context_block(self, date_str: str) -> str:
+227:    def is_extreme(self, weather: str) -> bool:
+231:    def aftermath_days(self, weather: str) -> int:
+246:    def aftermath_description(self, weather: str, day: int = 1) -> str:
+262:    def affects_outdoor(self, weather: str) -> bool:
+265:    def should_cancel_outdoor(self, weather: str) -> bool:
+168:def _looks_corrupt(row: dict) -> bool:
+173:class WorkManager:
+174:    def __init__(self, store: JsonStore):
+178:    def fatigue_config(self) -> dict:
+192:    def ensure_defaults(self) -> None:
+236:    def work_templates(self) -> list[dict]:
+244:    def work_probability(self, state: WorldState) -> float:
+254:    def choose_template(self, state: WorldState) -> dict:
+273:    def generate_work_opportunity(self, date: str, state: WorldState) -> Opportunity:
+290:    def generate_emergency_job(self, date: str, balance: float) -> Opportunity | None:
+324:    def _recent_emergency_jobs(self) -> list:
+340:    def apply_work_fatigue(
+393:    def recover(self, state: WorldState, rest_quality: float = 0.15) -> WorldState:
+398:    def apply_daily_recovery(self, date: str, state: WorldState) -> tuple[WorldState, dict]:
+460:    def should_rest(self, state: WorldState, fatigue_state: dict | None = None) -> bool:
+470:    def fatigue_context(self) -> dict:
+474:    def _is_next_day(self, start: str, end: str) -> bool:
+482:    def _date_lte(self, maybe_date: str, date: str) -> bool:
+490:    def _add_days(self, date: str, days: int) -> str:
+496:    def _normalize_template(self, row: dict) -> dict:
+34:class WorldTick:
+35:    def __init__(
+70:    def _runtime_enabled(self, path: str, default: bool = True) -> bool:
+75:    def ensure_defaults(self) -> None:
+91:    def run(
+124:    def _apply_pre_tick_maintenance(self, date: str, state: WorldState) -> dict:
+156:    def _merge_applied(self, target: dict, extra: dict) -> None:
+163:    def catch_up(self, until: str | None = None) -> list[dict]:
+168:    def _deterministic_changes(self, date: str, state: WorldState) -> dict:
+399:    def _parse_llm_changes(self, raw: dict | str) -> dict:
+417:    def _apply_changes(self, date: str, changes: dict, state: WorldState) -> dict:
+722:    def _apply_indirect_impacts(
+814:    def _append_history(self, date: str, changes: dict, applied: dict) -> list[dict]:

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "13b08926cffd05b5",
+    "template_id": "chain_student_exam",
+    "name": "凉的音乐学院考试",
+    "start_date": "2026-07-03",
+    "current_stage": 0,
+    "total_stages": 5,
+    "stages": [
+      "考试临近，练习强度变高",
+      "发现自己有一段曲子一直过不去",
+      "焦虑感上升，开始频繁确认时间",
+      "考试前一天，反复练同一段",
+      "考试当天"
+    ],
+    "npc_ids": [
+      "npc_student_nanxi"
+    ],
+    "goal_ids": [],
+    "duration_days": 21,
+    "last_progress_date": "2026-07-03"
+  }
+]

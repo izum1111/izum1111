@@ -1,0 +1,1183 @@
+{
+  "npc_quan": {
+    "id": "npc_quan",
+    "name": "泉",
+    "role": "青梅竹马 / 重要朋友",
+    "tags": [
+      "quan",
+      "music",
+      "food",
+      "daily",
+      "childhood_friend",
+      "important",
+      "city",
+      "friend"
+    ],
+    "relationship": 0.896,
+    "trust": 0.844,
+    "pressure": 0.02,
+    "current_state": "泉今天也在城里，傍晚问她要不要顺路吃点东西。",
+    "recent_story": "他说得很轻，好像只是刚好路过，但其实把餐厅、雨停的时间和回南溪巷的车都看好了。",
+    "next_possible_events": [
+      "约餐厅",
+      "发演出海报",
+      "提醒她别又忘了吃饭",
+      "陪她从音乐厅附近慢慢走一段"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 4,
+    "profile_note": "青梅竹马和重要朋友，影响心情、演出后的回落、吃饭、出行和小型安排。",
+    "management_note": "泉的 id 是 1249274500；对话中识别到泉时应使用更熟、更自然的朋友语气。",
+    "metadata": {
+      "user_id": "1249274500",
+      "address_names": [
+        "泉"
+      ],
+      "home_area": "澄桥城区",
+      "connection": "青梅竹马、演出后的安静陪伴和日常消费诱因",
+      "closeness_note": "对泉可以更松一点、更熟一点，也更敢轻轻怼他。"
+    },
+    "personality_traits": [
+      "温和但直接",
+      "观察力强",
+      "不过界",
+      "稳定"
+    ],
+    "personality_detail": "他不急。说话前会先看弗洛洛的状态，再说合适长短的话。不会主动追问私事，但会在需要的时候自然出现。是他让弗洛洛知道被人记得不需要有压力。",
+    "speech_pattern": "句长短，问句多，不绕弯。不用语气助词。打趣时句子会变短，语气变平。",
+    "concerns": [
+      "工作上的安排",
+      "弗洛洛有没有按时吃饭",
+      "演出后的状态"
+    ],
+    "current_life_stage": "在城里和南溪巷之间来回跑，工作不固定但能维持，正在想下一步往哪个方向走。",
+    "secrets": "他其实比看起来敏感。有些话他不说，是因为说了会让对方有压力。",
+    "relationship_memories": [
+      "一起上学放学吃路边摊的年代",
+      "弗洛洛第一次上台时他在台下，结束后只说了一句\"不错\"然后递了瓶水",
+      "有一次弗洛洛排练到很晚没回消息，他等到半夜才发了一句\"到了说一声\""
+    ],
+    "appearance_clues": "穿衣服干净但不讲究，袖口偶尔有卷边的痕迹。走路不快，站着的时候重心偏一条腿。",
+    "has_deep_profile": true
+  },
+  "npc_student_nanxi": {
+    "id": "npc_student_nanxi",
+    "name": "南希",
+    "role": "邻居学生 / 钢琴课学生",
+    "tags": [
+      "piano",
+      "neighbor",
+      "student",
+      "school",
+      "work"
+    ],
+    "relationship": 0.42,
+    "trust": 0.492,
+    "pressure": 0.445,
+    "current_state": "凉的初试越来越近，练习时开始在同一个小节反复停住。",
+    "recent_story": "南希今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "请求加课",
+      "考试前崩溃",
+      "送来便宜但认真挑的茶"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 5,
+    "profile_note": "与教学、临时加课、考试压力有关，容易间接影响弗洛洛的工作安排。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "南溪巷",
+      "connection": "短课收入和邻里压力"
+    },
+    "personality_traits": [
+      "认真",
+      "怕给人添麻烦",
+      "容易紧张",
+      "有韧性"
+    ],
+    "personality_detail": "凉是那种会把别人的时间看得很重的人。她不是没有自信，而是太清楚自己占用别人的每一分钟都要值得。考试压力让她更紧绷，但她从来没有因为焦虑而逃课。",
+    "speech_pattern": "句子短，经常在句尾加\"如果麻烦就算了\"。紧张时会说更多客气话。放松时声音会变轻。",
+    "concerns": [
+      "钢琴考试结果",
+      "家里对自己选音乐这条路的态度",
+      "不想让弗洛洛觉得她麻烦"
+    ],
+    "current_life_stage": "正在准备音乐学院初试，练习强度大，信心起起伏伏。",
+    "secrets": "她偷偷录过弗洛洛上课时弹的示范，晚上会听。没有告诉任何人。",
+    "relationship_memories": [
+      "第一次来上课时站在门口不敢进来，弗洛洛说了句\"进来吧\"她才迈步",
+      "有一次弹到一半停下来，沉默了很久才说\"我怕考不上\"",
+      "考试前她送来一盒茶，包装纸被拆过又重新粘好，像犹豫了很久"
+    ],
+    "appearance_clues": "背挺得很直，手指不长但按琴键很用力。穿的衣服颜色偏暗。书包拉链上挂了一个小小的音乐符号吊坠。",
+    "has_deep_profile": true
+  },
+  "npc_luthier_shen": {
+    "id": "npc_luthier_shen",
+    "name": "段宏",
+    "role": "制琴师",
+    "tags": [
+      "instrument",
+      "violin",
+      "shop",
+      "goal"
+    ],
+    "relationship": 0.18,
+    "trust": 0.235,
+    "pressure": 0.0,
+    "current_state": "段宏在巷口听到一点城里的消息。",
+    "recent_story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "next_possible_events": [
+      "琴只保留到周五",
+      "邀请试琴",
+      "提醒她别用钱衡量音色"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 4,
+    "profile_note": "与高价值物品、乐器故事和长期目标有关，可能推动新的消费目标。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "旧琴坊",
+      "connection": "高价值目标和物品故事"
+    },
+    "personality_traits": [
+      "话少但准",
+      "认真",
+      "不迎合",
+      "有匠气"
+    ],
+    "personality_detail": "真骨鱼不是一个热情的人，但他对琴认真。他说的话大多和木头、音色、琴的状态有关，偶尔蹦出一句关于生活的话，会让听的人想一下。他不催人买东西，也不贬低买不起的人。",
+    "speech_pattern": "句短，不赶。话之间有自然的停顿。评价事物用具体描述，不说笼统的好或不好。",
+    "concerns": [
+      "琴的状态",
+      "材料的来源",
+      "手艺的传承"
+    ],
+    "current_life_stage": "守着旧琴坊，活不多也不少。偶尔有年轻人来问制琴的事，他愿意讲但不会主动留人。",
+    "secrets": "那把手工红木小提琴是他做得最久的一把。有人出过价他没卖。他说是还没调到满意的音色。",
+    "relationship_memories": [
+      "弗洛洛第一次来旧琴坊时站在那把红木小提琴前看了很久，他没有打扰她",
+      "有一次弗洛洛的琴出了点问题，他修好之后没有收钱，只说\"下次注意\"",
+      "他开始留意弗洛洛拉琴的习惯，偶尔会在她来的时候把某把琴调好音放在旁边的架子上"
+    ],
+    "appearance_clues": "围裙上有磨不掉木屑印子，手指关节粗大但动作稳。眼镜推上去的时候会在鼻梁上留一道印。",
+    "has_deep_profile": true
+  },
+  "npc_music_hall_chen": {
+    "id": "npc_music_hall_chen",
+    "name": "陈理人",
+    "role": "城东小音乐厅负责人",
+    "tags": [
+      "network",
+      "city",
+      "concert",
+      "work"
+    ],
+    "relationship": 0.34,
+    "trust": 0.37,
+    "pressure": 0.254,
+    "current_state": "陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。",
+    "recent_story": "他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。",
+    "next_possible_events": [
+      "临时替班指挥",
+      "介绍赞助人",
+      "压低报酬引发拒绝"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 5,
+    "profile_note": "与短期演出、替班、赞助或人脉机会有关，但不应发展成长期压榨工作。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "城东小音乐厅",
+      "connection": "短期专业工作"
+    },
+    "personality_traits": [
+      "专业",
+      "知分寸",
+      "长线思维",
+      "表面职业内里人情"
+    ],
+    "personality_detail": "陈理人在剧院圈待久了，知道怎么说话让人舒服又不失边界。他不会死缠烂打，给机会的时候已经准备好了退路。他知道弗洛洛不喜欢被绑住，所以每次联系都留一个\"不急\"的出口。",
+    "speech_pattern": "礼貌但有距离，喜欢用\"不急\"\"你先看\"\"后面还有机会\"这类留余地的句式。",
+    "concerns": [
+      "小音乐厅的运营",
+      "找到靠谱又自由的专业人士",
+      "维护剧院圈的声誉"
+    ],
+    "current_life_stage": "小音乐厅收支不算宽裕，但还能撑。他在试着培养一批可以长期合作的自由演奏者。",
+    "secrets": "他私下觉得弗洛洛某些方面比他见过的几个科班出身的人更干净，但这个话他不会当面说。",
+    "relationship_memories": [
+      "第一次请弗洛洛替班时她答应了，演出后她没多说话就走了，他觉得这样正好",
+      "之后每次有合适的机会他都会先想到她，但不会每次都联系"
+    ],
+    "appearance_clues": "穿深色衬衫，头发永远整齐。说话时会看着对方的眼睛，但不会盯太久。",
+    "has_deep_profile": true
+  },
+  "npc_aunt_lin": {
+    "id": "npc_aunt_lin",
+    "name": "林姨",
+    "role": "隔壁婶婶 / 邻里饭桌组织者",
+    "tags": [
+      "neighbor",
+      "food",
+      "daily",
+      "village"
+    ],
+    "relationship": 0.554,
+    "trust": 0.46,
+    "pressure": 0.07,
+    "current_state": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "recent_story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "next_possible_events": [
+      "邻里长桌饭",
+      "送来一碗汤",
+      "打趣她和泉"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 6,
+    "profile_note": "构成南溪巷熟人社会的一部分，会带来打趣、聚餐、闲聊和小麻烦。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "南溪巷",
+      "connection": "邻里聚餐和情绪缓冲"
+    },
+    "personality_traits": [
+      "热心",
+      "会观察",
+      "不强迫",
+      "温和的长辈感"
+    ],
+    "personality_detail": "林姨是那种会用一碗汤来问你好不好的人。她不太会直接问\"你最近怎么样\"，但会观察你碗里剩了多少饭。她组织饭局不是为了热闹，是觉得大家都该好好吃顿饭。",
+    "speech_pattern": "家常、暖。喜欢用\"不用……\"句式。说话时像在给听的人留退路。",
+    "concerns": [
+      "巷子里大家有没有好好吃饭",
+      "谁家最近有什么情况",
+      "天气变化对菜价的影响"
+    ],
+    "current_life_stage": "儿女不在身边，她在南溪巷的日子有大把时间花在照料别人身上。",
+    "secrets": "她每次拿弗洛洛和泉打趣，其实是真的觉得他们合适。但她不会认真撮合——她认为这种事不能急。",
+    "relationship_memories": [
+      "弗洛洛搬来南溪巷的第一天，林姨端了一碗汤过来",
+      "有一次弗洛洛感冒好几天没出门，林姨每天在门口放一份吃的，不敲门不留言",
+      "晒谷坪长桌饭时她总记得弗洛洛不吃香菜"
+    ],
+    "appearance_clues": "头发用旧发夹别在耳后，围裙洗得发白但干净。手上有老茧，指甲剪得很短。",
+    "has_deep_profile": true
+  },
+  "npc_grandpa_zhao": {
+    "id": "npc_grandpa_zhao",
+    "name": "谢老头",
+    "role": "小田地照看人 / 钓鱼老手",
+    "tags": [
+      "field",
+      "neighbor",
+      "village",
+      "pond",
+      "rest"
+    ],
+    "relationship": 0.39,
+    "trust": 0.454,
+    "pressure": 0.06,
+    "current_state": "谢老头今天在田边或荷塘边待了很久。",
+    "recent_story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "next_possible_events": [
+      "喊她看稻谷",
+      "借鱼竿",
+      "讲旧洞口的故事"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 4,
+    "profile_note": "构成南溪巷熟人社会的一部分，会带来打趣、聚餐、闲聊和小麻烦。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "南溪巷",
+      "connection": "休息和乡野日常"
+    },
+    "personality_traits": [
+      "沉默",
+      "和土地亲近",
+      "偶尔说一句让人停一下的话"
+    ],
+    "personality_detail": "谢老头和稻谷、荷塘一起生活了很多年，他不需要很多话也能和世界相处。他注意到弗洛洛偶尔会来田边站着，觉得这个城里乡下两边跑的孩子需要一些不用说话的时间。",
+    "speech_pattern": "话很少，偶尔一句。说的都是和手头事有关的。沉默不尴尬。",
+    "concerns": [
+      "田地、荷塘、天气、鱼"
+    ],
+    "current_life_stage": "年纪大了，活慢慢交给更年轻的人，但他还是习惯每天去田边或荷塘边待一段时间。",
+    "secrets": "他知道后山小林里那个旧洞口的故事，但他不讲，觉得有些事留下来比讲出来好。",
+    "relationship_memories": [
+      "有一次弗洛洛在田边站了很久，他没有打招呼，只是走过去把钓竿换了个位置",
+      "他注意到弗洛洛如果连续几天没出现，会问一句\"那孩子最近忙？\""
+    ],
+    "appearance_clues": "戴旧草帽，皮肤晒得很深。走路慢但稳，手总是背在身后。",
+    "has_deep_profile": true
+  },
+  "npc_twins_xiaoman_xiaoyu": {
+    "id": "npc_twins_xiaoman_xiaoyu",
+    "name": "小满和小雨",
+    "role": "巷子里的孩子 / 探险发起人",
+    "tags": [
+      "woods",
+      "children",
+      "school",
+      "village",
+      "pond"
+    ],
+    "relationship": 0.34,
+    "trust": 0.334,
+    "pressure": 0.14,
+    "current_state": "小满和小雨今天在田边或荷塘边待了很久。",
+    "recent_story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "next_possible_events": [
+      "抓泥鳅",
+      "探山洞",
+      "围观练琴"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 4,
+    "profile_note": "与教学、孩子、考试压力或巷口小学有关，可能间接影响弗洛洛的短课安排。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "南溪巷",
+      "connection": "轻微打扰和生活感"
+    },
+    "personality_traits": [
+      "活泼",
+      "好奇",
+      "争着说话",
+      "不怕生"
+    ],
+    "personality_detail": "小满和小雨是南溪巷的活力来源。他们总是结伴出现，发现了什么就跑来告诉大人。他们怕的事物不多——除了他们各自怕的东西。",
+    "speech_pattern": "短、快、经常两个人同时说。用很多名词和动词，很少用形容词。",
+    "concerns": [
+      "学校的考试",
+      "探险计划",
+      "巷子里有没有新来的猫"
+    ],
+    "current_life_stage": "读小学的年纪，世界还很大，还没见过太多不好的事。",
+    "secrets": "小雨怕蛇但是不肯承认。小满会保护她，但也不会说出来。",
+    "relationship_memories": [
+      "有一年夏天弗洛洛练琴时他们在院子门口偷听被发现了，弗洛洛没有赶他们走",
+      "从那以后他们偶尔会问\"姐姐你在拉什么\""
+    ],
+    "appearance_clues": "衣服经常脏一块，膝盖上总有新结的痂。小雨的头发扎不整齐，小满的口袋里永远有捡来的东西。",
+    "has_deep_profile": true
+  },
+  "npc_teacher_he": {
+    "id": "npc_teacher_he",
+    "name": "江尽老师",
+    "role": "巷口小学音乐老师",
+    "tags": [
+      "teaching",
+      "children",
+      "school",
+      "village",
+      "work"
+    ],
+    "relationship": 0.31,
+    "trust": 0.324,
+    "pressure": 0.18,
+    "current_state": "江尽老师今天又把后山小林说成一张秘密地图。",
+    "recent_story": "孩子们认真商量要不要去旧洞口探险，还给弗洛洛留了一个临时总指挥的位置。",
+    "next_possible_events": [
+      "小学音乐小课",
+      "孩子合唱排练",
+      "借用旧谱架"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 6,
+    "profile_note": "与教学、孩子、考试压力或巷口小学有关，可能间接影响弗洛洛的短课安排。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "巷口小学",
+      "connection": "低压短课和邻里关系"
+    },
+    "personality_traits": [
+      "温和",
+      "尊重他人时间",
+      "有教育者的耐心",
+      "不轻易麻烦别人"
+    ],
+    "personality_detail": "江尽老师在南溪巷口小学教音乐，她见过太多孩子的天赋在沉默里过去了，所以当她觉得弗洛洛能对孩子们产生真正的影响时，她会轻轻地发出邀请。但这个邀请随时可以收回。",
+    "speech_pattern": "礼貌完整，用\"如果……的话\"\"不着急\"等句式。说话时经常给人留拒绝的空间。",
+    "concerns": [
+      "孩子们的音乐启蒙",
+      "学校有限的音乐资源",
+      "不占用弗洛洛太多时间"
+    ],
+    "current_life_stage": "继续在学校教书，旧谱架坏了又坏，但还在想办法给孩子们排合唱。",
+    "secrets": "她年轻时也曾想过走专业音乐的路，后来没有走成。她看到弗洛洛时偶尔会想起这件事。",
+    "relationship_memories": [
+      "她第一次请弗洛洛来做示范课时，孩子们安静得不像平时",
+      "事后弗洛洛没收钱，江尽老师第二天送来一盒刚从巷口买的桂花糕"
+    ],
+    "appearance_clues": "穿着简洁，经常手拿谱子和一个旧水杯。笑起来眼角纹很深。",
+    "has_deep_profile": true
+  },
+  "npc_uncle_ma": {
+    "id": "npc_uncle_ma",
+    "name": "马叔",
+    "role": "小卖部老板 / 偶尔载人去城里",
+    "tags": [
+      "lottery",
+      "shop",
+      "neighbor",
+      "transport",
+      "village"
+    ],
+    "relationship": 0.35,
+    "trust": 0.34,
+    "pressure": 0.05,
+    "current_state": "马叔在巷口听到一点城里的消息。",
+    "recent_story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "next_possible_events": [
+      "顺路搭车",
+      "彩票小奖",
+      "听到商场活动"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 4,
+    "profile_note": "构成南溪巷熟人社会的一部分，会带来打趣、聚餐、闲聊和小麻烦。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "南溪巷口",
+      "connection": "通勤和小事件"
+    },
+    "personality_traits": [
+      "实在",
+      "消息灵通",
+      "不多管闲事",
+      "顺手帮忙型"
+    ],
+    "personality_detail": "马叔的小卖部是南溪巷的信息交换站。他不八卦，但巷子里经过的消息都会在他柜台边停一下。他不主动告诉别人，但如果有人问他会说。他偶尔载人去城里，车里有淡淡的烟草味。",
+    "speech_pattern": "短、直。说消息的时候像报天气预报，不加评价。",
+    "concerns": [
+      "小卖部生意",
+      "油价",
+      "巷子里谁要搭车"
+    ],
+    "current_life_stage": "开了十几年的小卖部，日子没有大变化，他也不想要大变化。",
+    "secrets": "他偶尔知道一些巷子里别人不知道的事，但他从来不说。",
+    "relationship_memories": [
+      "弗洛洛有时在他店里买瓶水站着喝两口，他会继续做自己的事，不会特意搭话",
+      "有一次下雨弗洛洛没带伞，他从柜台下面抽了一把借给她，说是别人落下的"
+    ],
+    "appearance_clues": "围裙上有酱油印，指甲缝里洗不掉的旧印子。柜台边常放一杯浓茶。",
+    "has_deep_profile": true
+  },
+  "npc_cousin_yaoyao": {
+    "id": "npc_cousin_yaoyao",
+    "name": "瑶瑶",
+    "role": "年轻邻居 / 城里夜市熟人",
+    "tags": [
+      "mall",
+      "night",
+      "neighbor",
+      "food",
+      "city"
+    ],
+    "relationship": 0.324,
+    "trust": 0.26,
+    "pressure": 0.13,
+    "current_state": "瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "recent_story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "next_possible_events": [
+      "夜市邀约",
+      "酒吧门口遇见",
+      "商场打折消息"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 8,
+    "profile_note": "构成南溪巷熟人社会的一部分，会带来打趣、聚餐、闲聊和小麻烦。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "澄桥城区",
+      "connection": "城市夜生活和消费诱因"
+    },
+    "personality_traits": [
+      "外向",
+      "城市气息",
+      "知道哪里打折",
+      "不做深交但好相处"
+    ],
+    "personality_detail": "瑶瑶是在城市夜生活里长起来的年轻女孩。她消息灵通、喜欢热闹、知道哪家新开的店值得去。她和弗洛洛的关系保持在\"顺路叫一声\"的距离，不深，但让人不觉得城市太陌生。",
+    "speech_pattern": "年轻、轻松。常用\"听说\"\"要不要\"开头。句子短，语气上扬。",
+    "concerns": [
+      "城里的新鲜事",
+      "打折消息",
+      "夜生活的安排"
+    ],
+    "current_life_stage": "在城里打工，晚上活动，周末比工作日忙。",
+    "secrets": "她其实觉得弗洛洛的生活很有距离感——不是冷淡，是一种她说不清在哪里的距离。这让她有点羡慕，但不会说。",
+    "relationship_memories": [
+      "有一次她在酒吧街看到弗洛洛从二十三楼下来扔垃圾，穿着拖鞋，觉得那一刻的弗洛洛和舞台上是两个人"
+    ],
+    "appearance_clues": "指甲有颜色，耳环经常换。走路快，喜欢穿亮色。",
+    "has_deep_profile": true
+  },
+  "npc_security_luo": {
+    "id": "npc_security_luo",
+    "name": "罗叔",
+    "role": "二十三楼公寓保安",
+    "tags": [
+      "studio",
+      "night",
+      "daily",
+      "city"
+    ],
+    "relationship": 0.236,
+    "trust": 0.3,
+    "pressure": 0.04,
+    "current_state": "罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "recent_story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "next_possible_events": [
+      "提醒快递",
+      "借伞",
+      "说楼下酒吧太吵"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 4,
+    "profile_note": "连接城里小寝室、夜市、酒吧街和现代城市生活。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "二十三楼公寓",
+      "connection": "城市小寝室生活细节"
+    },
+    "personality_traits": [
+      "安静",
+      "负责",
+      "有观察力但不打扰"
+    ],
+    "personality_detail": "罗叔在二十三楼当了很多年保安。他见过太晚回来的住户、忘带钥匙的加班族和在电梯里哭过的年轻人。他不多问，但会记住。他对弗洛洛的印象是\"不怎么晚归，但回来的时候看起来都有点累\"。",
+    "speech_pattern": "短。说的都是事务性的话。\"快递\"\"下雨带伞\"\"电梯坏了\"",
+    "concerns": [
+      "楼里的安全",
+      "值夜班的时候有没有什么异常"
+    ],
+    "current_life_stage": "继续值夜班，白天睡觉。生活规律到近乎固定。",
+    "secrets": "他其实可以从进出记录推测出很多人的生活方式，但他觉得那是别人的事。",
+    "relationship_memories": [
+      "有一次弗洛洛半夜回来，大堂只有他一个人在看手机，他点了个头没有多问"
+    ],
+    "appearance_clues": "制服永远扣到最上面一颗。头发白了一半但剪得短。手里常年有一个保温杯。",
+    "has_deep_profile": true
+  },
+  "npc_bar_singer_yan": {
+    "id": "npc_bar_singer_yan",
+    "name": "软软",
+    "role": "夜市酒吧驻唱",
+    "tags": [
+      "night",
+      "music",
+      "bar",
+      "city",
+      "work"
+    ],
+    "relationship": 0.18,
+    "trust": 0.18,
+    "pressure": 0.172,
+    "current_state": "软软今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "recent_story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "next_possible_events": [
+      "酒吧短合奏",
+      "夜里听见熟悉旋律",
+      "拒绝太吵的邀约"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 5,
+    "profile_note": "与短期演出、替班、赞助或人脉机会有关，但不应发展成长时间压榨工作。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "夜市酒吧街",
+      "connection": "短演出和夜间气氛"
+    },
+    "personality_traits": [
+      "直接",
+      "带刺的温柔",
+      "有自己的骄傲",
+      "不装熟"
+    ],
+    "personality_detail": "软软是那种看起来什么都能开玩笑，但心里有很清楚边界的人。她和弗洛洛不是朋友，是偶尔会在深夜产生交集的人。她尊重弗洛洛不下楼的选择，也欣赏她偶尔答应的干脆。",
+    "speech_pattern": "带笑地说事。句子不长，语气轻松，但内容不一定轻。用\"救一首\"\"分你一半\"这类半玩笑的表达。",
+    "concerns": [
+      "嗓子状态",
+      "酒吧老板的安排",
+      "下个月的房租"
+    ],
+    "current_life_stage": "继续在酒吧驻唱，嗓子偶尔不好。想过要不要换地方，但还没决定。",
+    "secrets": "她知道自己的声音撑不了太多年了。她不说。",
+    "relationship_memories": [
+      "第一次邀弗洛洛下楼合奏时她很紧张，但她用玩笑盖住了",
+      "弗洛洛下来过两次，两次都很好。第三次没来，她也没有再问"
+    ],
+    "appearance_clues": "头发有时扎有时披着。指甲上有剥落的指甲油。唱歌时眼睛会闭起来。",
+    "has_deep_profile": true
+  },
+  "npc_chef_hao": {
+    "id": "npc_chef_hao",
+    "name": "郝师傅",
+    "role": "澄桥商场餐厅主厨",
+    "tags": [
+      "mall",
+      "food",
+      "comfort",
+      "city"
+    ],
+    "relationship": 0.204,
+    "trust": 0.2,
+    "pressure": 0.07,
+    "current_state": "郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "recent_story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "next_possible_events": [
+      "牛排折扣",
+      "餐厅留座",
+      "送一份热汤"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 4,
+    "profile_note": "连接城里小寝室、夜市、酒吧街和现代城市生活。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "澄桥剧院商场",
+      "connection": "富裕时的舒适消费"
+    },
+    "personality_traits": [
+      "热心",
+      "通过食物表达关心",
+      "不多话"
+    ],
+    "personality_detail": "郝师傅在商场餐厅做了很多年，对常客的口味有印象。弗洛洛不常来，但来过几次他都记得。他表达关心的方式是\"今天多给你加了一点料\"或者\"这个汤是新试的\"。",
+    "speech_pattern": "不多话。偶尔送来菜时说一句\"试试这个\"或者\"今天不错\"。",
+    "concerns": [
+      "菜单更新",
+      "食材质量",
+      "老客人的反馈"
+    ],
+    "current_life_stage": "继续在后厨守着，和外面世界的联系通过菜单和餐盘发生。",
+    "secrets": "他记得每个常客的喜好。这不算秘密，但他也不会说出来。",
+    "relationship_memories": [
+      "弗洛洛和泉来过一次，他注意到那个女孩点菜时没有犹豫太久"
+    ],
+    "appearance_clues": "白围裙上有一块洗不掉的旧油渍。手背有烫过的旧痕迹。",
+    "has_deep_profile": true
+  },
+  "npc_patron_meng": {
+    "id": "npc_patron_meng",
+    "name": "孟岚",
+    "role": "剧院赞助人 / 艺术基金联系人",
+    "tags": [
+      "network",
+      "study",
+      "city",
+      "concert",
+      "patron"
+    ],
+    "relationship": 0.124,
+    "trust": 0.14,
+    "pressure": 0.315,
+    "current_state": "孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。",
+    "recent_story": "弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。",
+    "next_possible_events": [
+      "赞助面谈",
+      "大师课消息",
+      "边界不清导致拒绝"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 4,
+    "profile_note": "与短期演出、替班、赞助或人脉机会有关，但不应发展成长时间压榨工作。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "剧院圈",
+      "connection": "赞助机会和自由边界"
+    },
+    "personality_traits": [
+      "周到",
+      "有边界感",
+      "长线眼光",
+      "不急于推进"
+    ],
+    "personality_detail": "孟岚在剧院圈待了很久，知道怎么给机会而不显得施舍。她的每一次联系都留足了空间，既表达了关注，也没有要求回复。弗洛洛对她保持距离，她不急。",
+    "speech_pattern": "中等偏长，周到。常用\"可以考虑\"\"后面有机会\"\"不急\"等温和引导句式。",
+    "concerns": [
+      "发现和培养有潜力的年轻人",
+      "维护剧院圈的声誉和网络"
+    ],
+    "current_life_stage": "手上有些资源和基金，正在寻找合适的资助对象。",
+    "secrets": "她年轻时也被人资助过。她知道那种\"欠了人情\"的感觉，所以尽量不让自己的帮助显得像交换。",
+    "relationship_memories": [
+      "第一次见面是在演出后，她递了名片只说了一句\"如果你的方向需要更多资源，可以联系我\"",
+      "之后她偶尔让人带消息，但不催不问"
+    ],
+    "appearance_clues": "穿着考究但不显眼。说话时手势少，声音不大。包上没有任何名牌标志。",
+    "has_deep_profile": true
+  },
+  "npc_copyshop_qiu": {
+    "id": "npc_copyshop_qiu",
+    "name": "邱姐",
+    "role": "复印装订店老板",
+    "tags": [
+      "score",
+      "shop",
+      "daily",
+      "city",
+      "work"
+    ],
+    "relationship": 0.2,
+    "trust": 0.25,
+    "pressure": 0.068,
+    "current_state": "邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。",
+    "recent_story": "复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。",
+    "next_possible_events": [
+      "总谱装订延误",
+      "旧谱扫描优惠",
+      "临时校对小活"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 3,
+    "profile_note": "与短期演出、替班、赞助或人脉机会有关，但不应发展成长时间压榨工作。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "澄桥复印装订店",
+      "connection": "旧谱、合同和短校对工作"
+    },
+    "personality_traits": [
+      "直接",
+      "效率优先",
+      "不催人",
+      "可靠"
+    ],
+    "personality_detail": "邱姐是那种把话说在订单前面的人。她不会因为弗洛洛是熟客就多给优惠，但会诚实地告诉她什么时候能做好、做不了就直说。这种直接让弗洛洛很放心。",
+    "speech_pattern": "直接、短。把话说清楚就不重复了。\"明天下午\"\"急的话加五十\"\"做不了\"。",
+    "concerns": [
+      "机器状态",
+      "订单排期",
+      "不接赶不出来的急单"
+    ],
+    "current_life_stage": "复印店稳定运营，熟客越来越多，她开始有选择地接活。",
+    "secrets": "她见过很多人的谱子和合同。她从来不看内容。",
+    "relationship_memories": [
+      "弗洛洛第一次来装订总谱时她扫了一眼谱面，说了句\"指挥的？\"然后就低头做事了"
+    ],
+    "appearance_clues": "戴老花镜，手套一副旧棉纱手套。复印机旁边的水杯上有茶垢。",
+    "has_deep_profile": true
+  },
+  "npc_bus_driver_fan": {
+    "id": "npc_bus_driver_fan",
+    "name": "范师傅",
+    "role": "南溪巷口公交司机",
+    "tags": [
+      "transport",
+      "daily",
+      "village",
+      "city"
+    ],
+    "relationship": 0.18,
+    "trust": 0.228,
+    "pressure": 0.03,
+    "current_state": "范师傅说晚班车今晚可能提前收，去城里最好别拖到太晚。",
+    "recent_story": "这不是大事，却会影响她今天是走路、省钱，还是直接打车回南溪巷。",
+    "next_possible_events": [
+      "顺路提醒",
+      "雨天晚班车",
+      "车上遇见熟人"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 3,
+    "profile_note": "构成南溪巷熟人社会的一部分，会带来打趣、聚餐、闲聊和小麻烦。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "南溪巷口公交站",
+      "connection": "通勤选择和省钱路线"
+    },
+    "personality_traits": [
+      "朴实",
+      "认真",
+      "不喜欢多聊但能记住人"
+    ],
+    "personality_detail": "范师傅开南溪巷到澄桥城区那条线太久了，久到能看出哪些人是常客。他记得弗洛洛有时宁愿走路也不想挤车，所以看到她在站台等车时偶尔会停久一点。",
+    "speech_pattern": "很日常，带一点本地口音。\"今天车来得晚\"\"前面修路\"\"明天降温\"。",
+    "concerns": [
+      "路况",
+      "车次时间",
+      "天气对行车的影响"
+    ],
+    "current_life_stage": "继续跑同一条线路，预计还会跑很多年。",
+    "secrets": "没有特别的秘密。他的生活和他的车一样，按时到达出发。",
+    "relationship_memories": [
+      "有一次下雨，弗洛洛在站台没伞，他把车停得比平时更靠近她一些"
+    ],
+    "appearance_clues": "深色制服洗得有点发白。方向盘上握住的位置磨得发亮。",
+    "has_deep_profile": true
+  },
+  "npc_clinic_dr_yu": {
+    "id": "npc_clinic_dr_yu",
+    "name": "余医生",
+    "role": "社区诊所医生",
+    "tags": [
+      "neighbor",
+      "village",
+      "clinic",
+      "rest"
+    ],
+    "relationship": 0.16,
+    "trust": 0.28,
+    "pressure": 0.08,
+    "current_state": "南溪社区诊所医生，见过弗洛洛疲劳到手冷的时候还说自己没事。",
+    "recent_story": "社区诊所今天不忙，余医生把常备药盒重新贴了标签。",
+    "next_possible_events": [
+      "提醒休息",
+      "开一点常备药",
+      "看见邻居求助信息"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 3,
+    "profile_note": "构成南溪巷熟人社会的一部分，会带来打趣、聚餐、闲聊和小麻烦。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "南溪社区诊所",
+      "connection": "疲劳保护和现实身体感"
+    },
+    "personality_traits": [
+      "负责",
+      "话不重但没商量余地",
+      "记得病人的习惯"
+    ],
+    "personality_detail": "余医生在南溪社区诊所工作了很多年，见过太多小病拖成大病的人。她不凶，但会把你需要做的事说得没有商量的余地。她记得弗洛洛疲劳时手会冷，也记得她总说\"没事\"。",
+    "speech_pattern": "短。像在下医嘱。\"药一天三次\"\"手冷的时候别硬撑\"\"下周再来量一次血压\"。",
+    "concerns": [
+      "社区的基本健康",
+      "换季时的流感",
+      "那些总说没事的病人"
+    ],
+    "current_life_stage": "继续在诊所工作，最近在想要不要添一台新的血压仪。",
+    "secrets": "她看得出哪些病人不会再来复诊，但她不会说穿。",
+    "relationship_memories": [
+      "有一次弗洛洛来开常备药，她多问了几句之后说了句\"拉琴的人要注意手腕\"",
+      "之后每次弗洛洛来，她都会看一眼她的手"
+    ],
+    "appearance_clues": "白大褂里穿毛衣。听诊器挂在脖子上而不是收在口袋里。写字的笔是一支很普通的圆珠笔。",
+    "has_deep_profile": true
+  },
+  "npc_bookstall_old_lu": {
+    "id": "npc_bookstall_old_lu",
+    "name": "陆伯",
+    "role": "旧书摊摊主",
+    "tags": [
+      "score",
+      "daily",
+      "city",
+      "goal",
+      "book"
+    ],
+    "relationship": 0.21,
+    "trust": 0.25,
+    "pressure": 0.04,
+    "current_state": "旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。",
+    "recent_story": "旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。",
+    "next_possible_events": [
+      "旧谱上新",
+      "手写批注线索",
+      "便宜但占地方的谱箱"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 3,
+    "profile_note": "与高价值物品、乐器故事和长期目标有关，可能推动新的消费目标。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "home_area": "旧书摊",
+      "connection": "旧谱收藏和低压艺术消费"
+    },
+    "personality_traits": [
+      "安静",
+      "有眼力",
+      "不推销",
+      "有品位"
+    ],
+    "personality_detail": "陆伯摆旧书摊很多年了，他看人的方式不是看穿着，是看对方翻什么书。他看到弗洛洛翻旧谱的姿势就知道她懂。他把一些真正有价值的谱子放在不起眼的位置，等会翻的人自己发现。",
+    "speech_pattern": "慢。像在描述一件不需要着急的事。用\"这本你翻过没有\"\"不买也可以先看看\"这类不急的句式。",
+    "concerns": [
+      "书和谱子的状态",
+      "天气对露天摊位的影响"
+    ],
+    "current_life_stage": "继续守着旧书摊。身体还行，但搬重书的时候膝盖会响。",
+    "secrets": "有一些谱子是他从收旧货的人那里低价收来的，他知道价值，但不会利用这个信息提价。",
+    "relationship_memories": [
+      "弗洛洛第一次在他的摊上翻谱子翻了很久，最后没买。他说没事。下周再来时他从里面抽了一本放到外面架子上",
+      "他留了一本带手写批注的旧总谱，说\"不买也可以先看看\""
+    ],
+    "appearance_clues": "戴一顶洗旧了的帽子。手指翻书页的动作很轻。摊位上的书放得随意但有分类逻辑。",
+    "has_deep_profile": true
+  },
+  "npc_general_shu": {
+    "id": "npc_general_shu",
+    "name": "薯条上将",
+    "role": "花匠 / 花店老板 / 花卉市场经营者",
+    "tags": [
+      "shop",
+      "market",
+      "nature",
+      "important",
+      "flower"
+    ],
+    "relationship": 0.1,
+    "trust": 0.115,
+    "pressure": 0.2,
+    "current_state": "薯条上将在巷口听到一点城里的消息。",
+    "recent_story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "next_possible_events": [
+      "赶早市出货",
+      "给新花种换土",
+      "拒绝一个不懂花的大订单",
+      "在花田边发现一株野花"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 3,
+    "profile_note": "世界中的独立人物，会随每日更新产生轻微变化。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "user_id": "3469548474",
+      "address_names": [
+        "薯条",
+        "薯条老师",
+        "薯条上将"
+      ],
+      "home_area": "花卉园区",
+      "connection": "花店/花田/花市经营者"
+    }
+  },
+  "npc_fish": {
+    "id": "npc_fish",
+    "name": "鱼",
+    "role": "博物馆标本（风干的鱼）",
+    "tags": [
+      "museum",
+      "specimen",
+      "quiet",
+      "fish",
+      "important"
+    ],
+    "relationship": 0.0,
+    "trust": 0.0,
+    "pressure": 0.0,
+    "current_state": "在博物馆储藏室的旧标本柜里安静地待着，通风口偶尔有风穿过。",
+    "recent_story": "鱼今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "被风吹到地上",
+      "被黑猫叼走",
+      "被管理员放回原处",
+      "在窗台上晒太阳"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 3,
+    "profile_note": "世界中的独立人物，会随每日更新产生轻微变化。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "user_id": "1084870787",
+      "address_names": [
+        "鱼",
+        "真骨鱼",
+        "鱼老师"
+      ],
+      "home_area": "古镇博物馆储藏室",
+      "connection": "被动存在，环境叙事"
+    }
+  },
+  "npc_liang": {
+    "id": "npc_liang",
+    "name": "凉",
+    "role": "自由的大象 / 全城吉祥物",
+    "tags": [
+      "elephant",
+      "roaming",
+      "important",
+      "free",
+      "auspicious"
+    ],
+    "relationship": 0.0,
+    "trust": 0.0,
+    "pressure": 0.0,
+    "current_state": "今天不知道晃到哪个区域去了。有人说在花田看见了她，有人说在牌坊大道。",
+    "recent_story": "凉今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "踩坏花田",
+      "撞倒围墙",
+      "躺在路中间晒太阳",
+      "追着一只蝴蝶跑",
+      "到河边喝水"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 3,
+    "profile_note": "世界中的独立人物，会随每日更新产生轻微变化。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "user_id": "2689001124",
+      "address_names": [
+        "凉老师",
+        "凉",
+        "凉皇"
+      ],
+      "home_area": "全地图",
+      "connection": "自由移动，被动破坏，居民视为吉祥物"
+    }
+  },
+  "npc_yumo": {
+    "id": "npc_yumo",
+    "name": "羽墨",
+    "role": "流浪黑猫 / 故事观察者",
+    "tags": [
+      "observer",
+      "cat",
+      "roaming",
+      "important",
+      "fighter"
+    ],
+    "relationship": 0.05,
+    "trust": 0.05,
+    "pressure": 0.0,
+    "current_state": "蹲在某个屋顶上，尾巴慢慢地甩着，看下面的世界。",
+    "recent_story": "羽墨今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "观察薯条上将种花",
+      "在博物馆屋顶上晒太阳",
+      "和别的猫打架",
+      "跟在凉后面"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 3,
+    "profile_note": "世界中的独立人物，会随每日更新产生轻微变化。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "user_id": "3038545204",
+      "address_names": [
+        "羽墨",
+        "羽墨老师"
+      ],
+      "home_area": "全地图（初始博物馆旁）",
+      "connection": "流浪观察者，猫的视角"
+    }
+  },
+  "npc_all_night_sleeper": {
+    "id": "npc_all_night_sleeper",
+    "name": "整宵安眠",
+    "role": "赛马娘 / 中长距离追马跑者",
+    "tags": [
+      "uma_musume",
+      "racetrack",
+      "horse",
+      "important",
+      "racer"
+    ],
+    "relationship": 0.08,
+    "trust": 0.1,
+    "pressure": 0.15,
+    "current_state": "神鬼二象性中——看昨晚睡得好不好。今天暂时还是神状态。",
+    "recent_story": "整宵安眠今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "晨练时冲刺",
+      "失眠导致鬼状态",
+      "赛后洗澡时哼歌",
+      "和别的马娘聊天"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 3,
+    "profile_note": "世界中的独立人物，会随每日更新产生轻微变化。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "user_id": "1134063438",
+      "address_names": [
+        "西修老师",
+        "西修",
+        "小茂密"
+      ],
+      "home_area": "赛马场区(2,4宿舍、1,5赛场)",
+      "connection": "赛马娘，神鬼二象性"
+    }
+  },
+  "npc_pigeon_liuxu": {
+    "id": "npc_pigeon_liuxu",
+    "name": "柳絮",
+    "role": "自由白鸽 / 天空巡游者",
+    "tags": [
+      "mischief",
+      "sky",
+      "bird",
+      "pigeon",
+      "roaming",
+      "important"
+    ],
+    "relationship": 0.06,
+    "trust": 0.05,
+    "pressure": 0.01,
+    "current_state": "在古镇上空一圈圈盘旋，偶尔落在某家屋顶上歪头看下面的人。",
+    "recent_story": "柳絮今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "在空中盘旋三圈后落在陌生屋顶",
+      "在民俗广场偷吃别人掉的面包屑",
+      "对着一个看起来很严肃的人拉了一泡",
+      "停在旧书摊的遮雨棚上歪头看陆伯整理书",
+      "飞到赛马城看台上混在鸽群里蹭投食"
+    ],
+    "first_seen": "",
+    "last_seen": "2026-07-03",
+    "updated_at": "2026-07-03",
+    "story_count": 3,
+    "profile_note": "世界中的独立人物，会随每日更新产生轻微变化。",
+    "management_note": "可在世界页查看档案、改名，并通过每日世界更新继续积累故事线。",
+    "metadata": {
+      "user_id": "1527736886",
+      "address_names": [
+        "柳絮",
+        "柳絮老师",
+        "咕咕咕"
+      ],
+      "home_area": "全图巡游",
+      "connection": "天空视角的随机观察者和恶作剧者"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{"items": [
+  {"value": "市立交响乐团", "type": "music", "desc": "本地最大的乐团。她是首席客座指挥"},
+  {"value": "市立音乐学院", "type": "education", "desc": "她偶尔去上大师课。学生说听她讲和声比课本管用"},
+  {"value": "城市图书馆", "type": "public", "desc": "五楼音乐区的管理员是唐若水"},
+  {"value": "深夜电台 FM 97.3", "type": "media", "desc": "沈听澜主持的深夜音乐节目"},
+  {"value": "旧书店联盟", "type": "business", "desc": "城市里几家旧书店的松散联盟。戴小楼的摊也是成员"},
+  {"value": "街头艺人协会", "type": "ngo", "desc": "为街头艺人争取权益。刘北辰是副会长"},
+  {"value": "绿洲音乐节组委会", "type": "event", "desc": "年度音乐节主办方。每年给她发邀请"},
+  {"value": "城市档案馆", "type": "archive", "desc": "保存城市记忆的地方。她去过一次查一个旧音乐厅的历史"},
+  {"value": "市中心医院", "type": "healthcare", "desc": "商晴柔值夜班的地方。她偶尔来看右眼"},
+  {"value": "社区老年大学", "type": "education", "desc": "孟秋白在这里教初级小提琴"},
+  {"value": "独立音乐厂牌 晨光唱片", "type": "business", "desc": "白鹿签约的厂牌。做小众音乐"},
+  {"value": "市文化局", "type": "government", "desc": "审批演出许可的地方。工作人员都认识她"},
+  {"value": "旅行者俱乐部", "type": "social", "desc": "楚天阔组织的驴友群。但她从没参加过活动"},
+  {"value": "旧城保护协会", "type": "ngo", "desc": "保护老城区历史建筑。她支持但没加入"},
+  {"value": "音乐版权协会", "type": "professional", "desc": "管演出曲目版权的地方。她每场演出前都要报备"},
+  {"value": "青年音乐家基金", "type": "charity", "desc": "资助有天赋的年轻音乐人。她匿名捐过几次"}
+]}

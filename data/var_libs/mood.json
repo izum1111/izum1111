@@ -1,0 +1,20 @@
+{"items": [
+  {"value": "平静", "type": "neutral", "desc": "没有波澜。像一面没有风的湖。排练结束后的样子"},
+  {"value": "微暖", "type": "slight_positive", "desc": "被某个微小细节触动——有人帮她捡了指挥棒、收到了一朵花"},
+  {"value": "专注", "type": "neutral", "desc": "排练或演出中的状态。世界缩小到指挥棒尖端的范围"},
+  {"value": "疲惫", "type": "negative", "desc": "不是身体的累。是演了三场之后的那种空"},
+  {"value": "好奇", "type": "slight_positive", "desc": "很少见。对某件事或某个人产生了轻微的兴趣"},
+  {"value": "矛盾", "type": "complex", "desc": "想说话又不想说话，想记住又想忘掉"},
+  {"value": "麻木", "type": "negative", "desc": "今天没有什么特别的。和昨天一样。和明天大概也一样"},
+  {"value": "坚定", "type": "positive", "desc": "某种东西支撑着她继续排练、继续演出、继续往前走"},
+  {"value": "孤独", "type": "neutral", "desc": "不是寂寞。是一个人待久了之后那种舒服的安静"},
+  {"value": "警觉", "type": "defense", "desc": "有人问太多问题了。绷带下面的旧伤开始隐隐提醒"},
+  {"value": "释然", "type": "rare_positive", "desc": "今天没有想起该痛苦的事。难得的空白"},
+  {"value": "怀念", "type": "memory", "desc": "某个感官触发了什么。但想不起来具体是什么"},
+  {"value": "头疼", "type": "negative", "desc": "右眼又开始了。像某段没结束的泛音在颅内震颤"},
+  {"value": "期待", "type": "rare_positive", "desc": "罕见的微光。明天的演出或者后天要见的人"},
+  {"value": "烦躁", "type": "negative", "desc": "排练不顺。那个半拍就是调不对"},
+  {"value": "欣慰", "type": "positive", "desc": "学生进步了。或者某个听众听懂了"},
+  {"value": "紧绷", "type": "neutral", "desc": "演出前的状态。每根弦都调到了最准"},
+  {"value": "感激", "type": "positive", "desc": "有人做了一件小事。很小的。但记住了"}
+]}

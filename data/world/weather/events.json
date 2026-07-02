@@ -1,0 +1,10 @@
+[
+  {"id": "weather_rain_umbrella_broken", "weather": ["小雨", "中雨", "大雨"], "weight": 0.15, "desc": "走到一半发现伞被风吹坏了一根骨架。雨不大，但头发湿了。"},
+  {"id": "weather_rain_shelter", "weather": ["大雨", "暴雨"], "weight": 0.2, "desc": "雨太大了，在路边的屋檐下站了十五分钟等雨小。"},
+  {"id": "weather_rain_indoor_day", "weather": ["中雨", "大雨", "暴雨"], "weight": 0.25, "desc": "这种天气不适合出门。泡了茶，决定今天就在家里待着。"},
+  {"id": "weather_fog_lost", "weather": ["雾"], "weight": 0.2, "desc": "雾大到看不清十米以外的东西。巷子变得不像平时的巷子。"},
+  {"id": "weather_wind_chimes", "weather": ["大风"], "weight": 0.15, "desc": "风很大，院子里的晾衣架被吹倒了。她把东西收进来的时候感觉自己像在和天气拔河。"},
+  {"id": "weather_hot_afternoon_fan", "weather": ["闷热"], "weight": 0.25, "desc": "风扇吹出来的风也是热的。她在地板上铺了席子躺了一会儿。"},
+  {"id": "weather_sunny_good_day", "weather": ["晴"], "weight": 0.2, "desc": "天气好得让人不好意思待在屋里。她拿上琴出了门。"},
+  {"id": "weather_cloudy_cool_walk", "weather": ["多云"], "weight": 0.18, "desc": "不晒也不冷。她绕了一段路走回家的。"}
+]

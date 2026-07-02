@@ -1,0 +1,1 @@
+{"id": "f71bc69c706e81c9", "date": "2026-07-03", "kind": "npc_daily_story", "title": "孟岚 的日常变化", "text": "孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。 弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。", "tags": ["daily", "network", "study", "city", "concert", "npc", "patron"], "refs": {"npc_id": "npc_patron_meng"}, "importance": 0.6, "scope": "npc:npc_patron_meng"}

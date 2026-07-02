@@ -1,0 +1,44 @@
+[
+  {
+    "id": "3b141b0a43e671c5",
+    "title": "送修南溪巷旧钢琴",
+    "kind": "instrument_repair",
+    "starts_at": "2026-06-29",
+    "expires_at": "2026-07-04",
+    "cost": 3500.0,
+    "income": 0.0,
+    "fatigue": 0.08,
+    "desire": 0.6275,
+    "pressure": 0.555,
+    "source": "planner_asset_maintenance",
+    "status": "accepted",
+    "description": "南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。",
+    "metadata": {
+      "asset_id": "asset_old_piano",
+      "repair_condition_delta": 0.18
+    },
+    "accepted_at": "2026-07-02",
+    "accept_note": "daily_simulator_auto_choice: 这件事对关系或后续安排有压力，她决定先接住一次。"
+  },
+  {
+    "id": "32968fea33f6dc44",
+    "title": "送修南溪巷旧钢琴",
+    "kind": "instrument_repair",
+    "starts_at": "2026-06-30",
+    "expires_at": "2026-07-05",
+    "cost": 3500.0,
+    "income": 0.0,
+    "fatigue": 0.08,
+    "desire": 0.6275,
+    "pressure": 0.555,
+    "source": "planner_asset_maintenance",
+    "status": "accepted",
+    "description": "南溪巷旧钢琴状态 0.62，继续拖着会让她练习时分心。",
+    "metadata": {
+      "asset_id": "asset_old_piano",
+      "repair_condition_delta": 0.18
+    },
+    "accepted_at": "2026-07-02",
+    "accept_note": "daily_simulator_auto_choice: 这件事对关系或后续安排有压力，她决定先接住一次。"
+  }
+]

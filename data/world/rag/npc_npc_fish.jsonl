@@ -1,0 +1,1 @@
+{"id": "7c913cda4e0a2989", "date": "2026-07-03", "kind": "npc_daily_story", "title": "鱼 的日常变化", "text": "在博物馆储藏室的旧标本柜里安静地待着，通风口偶尔有风穿过。 鱼今天也在自己的生活里轻微移动了一步。", "tags": ["museum", "specimen", "quiet", "fish", "daily", "important", "npc"], "refs": {"npc_id": "npc_fish"}, "importance": 0.32, "scope": "npc:npc_fish"}

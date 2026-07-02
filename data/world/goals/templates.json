@@ -1,0 +1,670 @@
+[
+  {
+    "id": "goal_hongmu_violin",
+    "name": "手工红木小提琴",
+    "price": 100000.0,
+    "kind": "instrument",
+    "desire": 0.82,
+    "rational_resistance": 0.74,
+    "story_ref": "item_hongmu_violin_story",
+    "weight": 1.0,
+    "source_hook": "旧琴坊、段宏、红木背板短诗",
+    "note": "太贵了。先记下来，不看第二遍。可她还是会看。",
+    "tags": [
+      "instrument",
+      "violin",
+      "high_value"
+    ]
+  },
+  {
+    "id": "goal_old_french_bow",
+    "name": "旧法国琴弓",
+    "price": 42000.0,
+    "kind": "instrument_accessory",
+    "desire": 0.62,
+    "rational_resistance": 0.68,
+    "story_ref": "item_old_french_bow_story",
+    "weight": 0.72,
+    "source_hook": "二手乐器店、试弓、音色变亮",
+    "note": "它不如一把琴那样夸张，但价格仍然会让她把页面关掉。",
+    "tags": [
+      "instrument",
+      "bow",
+      "high_value"
+    ]
+  },
+  {
+    "id": "goal_vienna_masterclass_trip",
+    "name": "维也纳大师课短期行程",
+    "price": 68000.0,
+    "kind": "study_trip",
+    "desire": 0.7,
+    "rational_resistance": 0.76,
+    "story_ref": "study_vienna_masterclass_story",
+    "weight": 0.58,
+    "source_hook": "赞助人名片、大师课、短期出国学习",
+    "note": "她想去，但不想把自己交给任何长期绑定的安排。",
+    "tags": [
+      "study",
+      "travel",
+      "high_value"
+    ]
+  },
+  {
+    "id": "goal_chamber_music_festival",
+    "name": "外地室内乐节全程票和旅费",
+    "price": 18000.0,
+    "kind": "concert_trip",
+    "desire": 0.66,
+    "rational_resistance": 0.48,
+    "story_ref": "concert_trip_chamber_festival",
+    "weight": 0.8,
+    "source_hook": "演出海报、想听的曲目、外地旅行",
+    "note": "不算买不起，但她知道这会让接下来几天的消费变得谨慎。",
+    "tags": [
+      "concert",
+      "travel",
+      "high_value"
+    ]
+  },
+  {
+    "id": "goal_private_score_collection",
+    "name": "私人旧谱收藏",
+    "price": 26000.0,
+    "kind": "score_collection",
+    "desire": 0.58,
+    "rational_resistance": 0.62,
+    "story_ref": "score_collection_story",
+    "weight": 0.54,
+    "source_hook": "旧书摊、手写批注、没人要的乐谱",
+    "note": "她说只是看一看，手指却已经把价格截了图。",
+    "tags": [
+      "score",
+      "archive",
+      "high_value"
+    ]
+  },
+  {
+    "id": "goal_courtyard_music_shed",
+    "name": "南溪大宅院露天小演奏棚",
+    "price": 32000.0,
+    "kind": "home_music_space",
+    "desire": 0.56,
+    "rational_resistance": 0.58,
+    "story_ref": "nanxi_courtyard_music_shed",
+    "weight": 0.46,
+    "source_hook": "晒谷坪长桌、邻里聚餐、院子里的雨棚和小型音响",
+    "note": "如果院子里能有一个不怕小雨的演奏角，邻居和孩子们大概会常来听。",
+    "tags": [
+      "home",
+      "village",
+      "music_space",
+      "high_value"
+    ]
+  },
+  {
+    "id": "goal_city_studio_keyboard",
+    "name": "城里小寝室静音电钢琴",
+    "price": 12000.0,
+    "kind": "home_instrument",
+    "desire": 0.52,
+    "rational_resistance": 0.46,
+    "story_ref": "city_studio_keyboard",
+    "weight": 0.5,
+    "source_hook": "二十三楼小寝室、夜里不想扰民、临时练习",
+    "note": "不算奢侈，但会让城里那个小房间更像真正能过夜的地方。",
+    "tags": [
+      "city",
+      "studio",
+      "instrument"
+    ]
+  },
+  {
+    "id": "goal_recording_microphone_set",
+    "name": "小型录音麦克风套装",
+    "price": 18500.0,
+    "kind": "recording_equipment",
+    "desire": 0.54,
+    "rational_resistance": 0.55,
+    "story_ref": "recording_microphone_set",
+    "weight": 0.48,
+    "source_hook": "录音棚、夜里想记录一段旋律、城里小寝室",
+    "note": "它会让很多短小念头被留下，但价格仍然不是随手能买。",
+    "tags": [
+      "recording",
+      "city",
+      "equipment",
+      "high_value"
+    ]
+  },
+  {
+    "id": "goal_weatherproof_violin_case",
+    "name": "防潮轻量琴盒",
+    "price": 9600.0,
+    "kind": "instrument_care",
+    "desire": 0.5,
+    "rational_resistance": 0.42,
+    "story_ref": "weatherproof_violin_case",
+    "weight": 0.62,
+    "source_hook": "南溪巷雨季、城里通勤、琴盒被撞过一次",
+    "note": "比起奢侈品，它更像给常用小提琴买一层安心。",
+    "tags": [
+      "instrument",
+      "maintenance",
+      "rain",
+      "travel"
+    ]
+  },
+  {
+    "id": "goal_night_train_concert_trip",
+    "name": "夜车去外城听一场现场",
+    "price": 7800.0,
+    "kind": "concert_trip",
+    "desire": 0.68,
+    "rational_resistance": 0.4,
+    "story_ref": "night_train_concert_trip",
+    "weight": 0.7,
+    "source_hook": "刷手机看到只演一晚的曲目、夜车、临时旅行",
+    "note": "如果真的很想听，她会去，只是订票时心里会沉一下。",
+    "tags": [
+      "concert",
+      "travel",
+      "desire"
+    ]
+  },
+  {
+    "id": "goal_nanxi_piano_corner",
+    "name": "南溪大宅院小琴角改造",
+    "price": 24000.0,
+    "kind": "home_music_space",
+    "desire": 0.57,
+    "rational_resistance": 0.57,
+    "story_ref": "nanxi_piano_corner",
+    "weight": 0.42,
+    "source_hook": "葡萄架、雨天、孩子们围观练琴",
+    "note": "这会让家里多一个真正可以练习和发呆的角落。",
+    "tags": [
+      "home",
+      "village",
+      "music_space",
+      "high_value"
+    ]
+  },
+  {
+    "id": "goal_black_performance_coat",
+    "name": "新的黑色演出长外套",
+    "price": 8800.0,
+    "kind": "performance_clothing",
+    "desire": 0.44,
+    "rational_resistance": 0.46,
+    "story_ref": "black_performance_coat",
+    "weight": 0.5,
+    "source_hook": "旧演出服袖口磨损、雨夜后台、商场橱窗",
+    "note": "她不太承认自己在意这些，但演出前照镜子时会想起。",
+    "tags": [
+      "performance",
+      "clothing",
+      "city"
+    ]
+  },
+  {
+    "id": "goal_private_rest_week",
+    "name": "一周不接工作的私人休息预算",
+    "price": 6500.0,
+    "kind": "rest_budget",
+    "desire": 0.6,
+    "rational_resistance": 0.38,
+    "story_ref": "private_rest_week",
+    "weight": 0.52,
+    "source_hook": "连续工作、休息债、南溪巷雨声",
+    "note": "它不是物品，却能买回一周不解释、不赶场、不接电话的自由。",
+    "tags": [
+      "rest",
+      "autonomy",
+      "budget"
+    ]
+  },
+  {
+    "id": "goal_old_mahler_score",
+    "name": "带手写批注的马勒旧总谱",
+    "price": 15000.0,
+    "kind": "score_collection",
+    "desire": 0.61,
+    "rational_resistance": 0.58,
+    "story_ref": "old_mahler_score",
+    "weight": 0.46,
+    "source_hook": "旧书摊、潮湿纸页、陌生人的手写批注",
+    "note": "它像一段别人留下的思考，贵得不合理，又让人放不下。",
+    "tags": [
+      "score",
+      "archive",
+      "collection",
+      "high_value"
+    ]
+  },
+  {
+    "id": "goal_luthier_rehair_and_setup",
+    "name": "琴弓重配毛和整琴保养",
+    "price": 5200.0,
+    "kind": "instrument_care",
+    "desire": 0.47,
+    "rational_resistance": 0.34,
+    "story_ref": "luthier_rehair_and_setup",
+    "weight": 0.66,
+    "source_hook": "段宏、雨季、常用小提琴状态",
+    "note": "这不是想买新东西，而是让手里的旧东西继续可靠。",
+    "tags": [
+      "instrument",
+      "maintenance",
+      "violin"
+    ]
+  },
+  {
+    "id": "goal_french_bow",
+    "name": "旧法国琴弓",
+    "price": 28000.0,
+    "kind": "instrument",
+    "desire": 0.68,
+    "rational_resistance": 0.58,
+    "story_ref": "",
+    "weight": 0.7,
+    "source_hook": "真骨鱼说有一把旧法国弓，音色干净，价格不算便宜但值得试",
+    "note": "弓比琴轻，但好弓会让琴声不一样。她知道，所以犹豫。",
+    "tags": [
+      "instrument",
+      "bow",
+      "high_value"
+    ]
+  },
+  {
+    "id": "goal_city_bike",
+    "name": "城市通勤自行车",
+    "price": 3500.0,
+    "kind": "transport",
+    "desire": 0.45,
+    "rational_resistance": 0.35,
+    "story_ref": "",
+    "weight": 0.5,
+    "source_hook": "范师傅说公交改线了，候车时间变长",
+    "note": "不算贵。但她在想买了之后会不会真的骑。",
+    "tags": [
+      "city",
+      "transport",
+      "daily"
+    ]
+  },
+  {
+    "id": "goal_good_chair",
+    "name": "人体工学椅",
+    "price": 4200.0,
+    "kind": "furniture",
+    "desire": 0.4,
+    "rational_resistance": 0.3,
+    "story_ref": "",
+    "weight": 0.45,
+    "source_hook": "二十三楼小寝室的旧椅子坐得腰不舒服",
+    "note": "不买也行，但每次坐下的时候都会想一下。",
+    "tags": [
+      "city",
+      "home",
+      "comfort"
+    ]
+  },
+  {
+    "id": "goal_recording_mic",
+    "name": "入门级录音麦克风",
+    "price": 2500.0,
+    "kind": "equipment",
+    "desire": 0.38,
+    "rational_resistance": 0.42,
+    "story_ref": "",
+    "weight": 0.4,
+    "source_hook": "想自己录一些练习片段，手机收音太差了",
+    "note": "不是必需品。但录下来自己听的时候会想要更好的声音。",
+    "tags": [
+      "music",
+      "equipment",
+      "home"
+    ]
+  },
+  {
+    "id": "goal_violin_case",
+    "name": "轻便防雨琴盒",
+    "price": 2800.0,
+    "kind": "instrument_care",
+    "desire": 0.5,
+    "rational_resistance": 0.38,
+    "story_ref": "",
+    "weight": 0.55,
+    "source_hook": "旧琴盒的搭扣越来越松，下雨天会担心",
+    "note": "保护琴的事不算消费。她是这么说的。",
+    "tags": [
+      "instrument",
+      "daily",
+      "protection"
+    ]
+  },
+  {
+    "id": "goal_summer_shoes",
+    "name": "一双走得久的凉鞋",
+    "price": 600.0,
+    "kind": "clothing",
+    "desire": 0.35,
+    "rational_resistance": 0.15,
+    "story_ref": "",
+    "weight": 0.3,
+    "source_hook": "旧的凉鞋底磨平了，走路的时候脚掌能感觉到地面",
+    "note": "小东西。但她看了三次还没买。",
+    "tags": [
+      "daily",
+      "clothing",
+      "cheap"
+    ]
+  },
+  {
+    "id": "goal_winter_coat",
+    "name": "一件过冬的大衣",
+    "price": 3500.0,
+    "kind": "clothing",
+    "desire": 0.48,
+    "rational_resistance": 0.4,
+    "story_ref": "",
+    "weight": 0.4,
+    "source_hook": "去年的厚外套已经洗得有点薄了",
+    "note": "冬天还远。但现在看到打折的话可以先买。",
+    "tags": [
+      "clothing",
+      "winter",
+      "daily"
+    ]
+  },
+  {
+    "id": "goal_desk_lamp",
+    "name": "护眼台灯",
+    "price": 800.0,
+    "kind": "furniture",
+    "desire": 0.42,
+    "rational_resistance": 0.22,
+    "story_ref": "",
+    "weight": 0.35,
+    "source_hook": "右眼在灯光不好的时候容易累，旧台灯的光偏冷",
+    "note": "一盏灯的事。但她一直用旧的。",
+    "tags": [
+      "home",
+      "eye",
+      "health"
+    ]
+  },
+  {
+    "id": "goal_concert_trip_series",
+    "name": "下半年演出季联票",
+    "price": 4500.0,
+    "kind": "entertainment",
+    "desire": 0.55,
+    "rational_resistance": 0.52,
+    "story_ref": "",
+    "weight": 0.5,
+    "source_hook": "剧院出了下半年套票，场次很好",
+    "note": "不是必要支出，但错过的话可能会后悔。",
+    "tags": [
+      "concert",
+      "entertainment",
+      "city"
+    ]
+  },
+  {
+    "id": "goal_plants_rack",
+    "name": "窗台花架",
+    "price": 350.0,
+    "kind": "furniture",
+    "desire": 0.3,
+    "rational_resistance": 0.1,
+    "story_ref": "",
+    "weight": 0.25,
+    "source_hook": "窗台上的盆太多了，放不下了",
+    "note": "便宜，但买了之后又要买更多植物。她知道这个循环。",
+    "tags": [
+      "home",
+      "plants",
+      "cheap"
+    ]
+  },
+  {
+    "id": "goal_metronome_old",
+    "name": "老式机械节拍器",
+    "price": 650.0,
+    "kind": "tool",
+    "desire": 0.44,
+    "rational_resistance": 0.28,
+    "story_ref": "",
+    "weight": 0.4,
+    "source_hook": "手机上的节拍器总是用着用着就没电了",
+    "note": "机械的准，而且声音比电子款好听。她想要一个。",
+    "tags": [
+      "music",
+      "tool",
+      "instrument"
+    ]
+  },
+  {
+    "id": "goal_sheet_stand",
+    "name": "可折叠谱架",
+    "price": 380.0,
+    "kind": "tool",
+    "desire": 0.32,
+    "rational_resistance": 0.15,
+    "story_ref": "",
+    "weight": 0.3,
+    "source_hook": "家里谱架不稳了，放总谱时它会往前滑",
+    "note": "不是大钱，但一直没有换。旧的还能用。",
+    "tags": [
+      "music",
+      "tool",
+      "daily"
+    ]
+  },
+  {
+    "id": "goal_score_book_collection",
+    "name": "一套室内乐总谱",
+    "price": 1200.0,
+    "kind": "collection",
+    "desire": 0.52,
+    "rational_resistance": 0.4,
+    "story_ref": "",
+    "weight": 0.45,
+    "source_hook": "陆伯说有一套旧总谱品相很好，是之前某乐团用过的",
+    "note": "她不缺谱子，但这套有排练笔迹，她想知道别人是怎么处理的。",
+    "tags": [
+      "score",
+      "collection",
+      "study"
+    ]
+  },
+  {
+    "id": "goal_ear_training_app",
+    "name": "视唱练耳高级课程",
+    "price": 1800.0,
+    "kind": "study",
+    "desire": 0.4,
+    "rational_resistance": 0.5,
+    "story_ref": "",
+    "weight": 0.35,
+    "source_hook": "她在排练时发现自己对某些和声的判断不够快",
+    "note": "有用的。但她不确定自己会不会坚持上完。",
+    "tags": [
+      "study",
+      "music",
+      "self_improvement"
+    ]
+  },
+  {
+    "id": "goal_studio_rug",
+    "name": "城里小寝室的毯子",
+    "price": 450.0,
+    "kind": "furniture",
+    "desire": 0.28,
+    "rational_resistance": 0.12,
+    "story_ref": "",
+    "weight": 0.2,
+    "source_hook": "二十三楼的地板凉，光脚踩上去不太舒服",
+    "note": "小事，但每次踩到地板的时候都会想一次。",
+    "tags": [
+      "city",
+      "home",
+      "comfort"
+    ]
+  },
+  {
+    "id": "goal_rosin_good",
+    "name": "进口松香",
+    "price": 280.0,
+    "kind": "instrument_care",
+    "desire": 0.4,
+    "rational_resistance": 0.2,
+    "story_ref": "",
+    "weight": 0.35,
+    "source_hook": "旧的松香用得差不多了，剩一小块在盒子里打转",
+    "note": "消耗品，不算目标。但她会想试一款好一点的。",
+    "tags": [
+      "instrument",
+      "consumable",
+      "violin"
+    ]
+  },
+  {
+    "id": "goal_weekend_trip",
+    "name": "邻城周末短途旅行",
+    "price": 3000.0,
+    "kind": "travel",
+    "desire": 0.5,
+    "rational_resistance": 0.48,
+    "story_ref": "",
+    "weight": 0.4,
+    "source_hook": "刷到邻城周末有音乐节，顺便可以去看看那座城市",
+    "note": "不算贵，但要专门腾出时间。她在犹豫。",
+    "tags": [
+      "travel",
+      "entertainment",
+      "city"
+    ]
+  },
+  {
+    "id": "goal_cooking_pot",
+    "name": "一个好用的炖锅",
+    "price": 350.0,
+    "kind": "furniture",
+    "desire": 0.3,
+    "rational_resistance": 0.1,
+    "story_ref": "",
+    "weight": 0.25,
+    "source_hook": "现在用的锅底有点不平了，炒菜的时候油会往一边流",
+    "note": "一个锅。但她总觉得还能再拖一拖。",
+    "tags": [
+      "home",
+      "cooking",
+      "daily"
+    ]
+  },
+  {
+    "id": "goal_shoulder_rest",
+    "name": "新肩托",
+    "price": 450.0,
+    "kind": "instrument_care",
+    "desire": 0.45,
+    "rational_resistance": 0.22,
+    "story_ref": "",
+    "weight": 0.4,
+    "source_hook": "旧肩托的海绵有点塌了，夹琴的时候会滑",
+    "note": "小配件，但影响手感。她试过朋友的，确实不一样。",
+    "tags": [
+      "instrument",
+      "violin",
+      "comfort"
+    ]
+  },
+  {
+    "id": "goal_quartet_music_stand",
+    "name": "四重奏谱台灯",
+    "price": 2800.0,
+    "kind": "instrument",
+    "desire": 0.55,
+    "rational_resistance": 0.6,
+    "story_ref": "",
+    "weight": 0.35,
+    "source_hook": "想组一个四重奏，但先要把场地和谱台问题想清楚",
+    "note": "不是一个人能决定的事。她在等合适的人。",
+    "tags": [
+      "music",
+      "chamber",
+      "goal"
+    ]
+  },
+  {
+    "id": "goal_garden_table",
+    "name": "院子里的小圆桌",
+    "price": 900.0,
+    "kind": "furniture",
+    "desire": 0.35,
+    "rational_resistance": 0.3,
+    "story_ref": "",
+    "weight": 0.3,
+    "source_hook": "想在院子里放一张小桌子，夏天可以坐在外面喝茶",
+    "note": "不贵，但总觉得还没到时候买。",
+    "tags": [
+      "home",
+      "village",
+      "garden"
+    ]
+  },
+  {
+    "id": "goal_second_violin",
+    "name": "备用练习琴",
+    "price": 15000.0,
+    "kind": "instrument",
+    "desire": 0.6,
+    "rational_resistance": 0.72,
+    "story_ref": "",
+    "weight": 0.3,
+    "source_hook": "常用琴如果送去维护，就没有琴练了",
+    "note": "理智上知道该有一把备用琴。但两把琴有点奢侈。",
+    "tags": [
+      "instrument",
+      "violin",
+      "work"
+    ]
+  },
+  {
+    "id": "goal_spring_cleaning",
+    "name": "请人做一次大扫除",
+    "price": 600.0,
+    "kind": "service",
+    "desire": 0.28,
+    "rational_resistance": 0.2,
+    "story_ref": "",
+    "weight": 0.2,
+    "source_hook": "大宅院的柜顶和墙角积了一年的灰",
+    "note": "不是自己做不了，是不想做。",
+    "tags": [
+      "home",
+      "service",
+      "daily"
+    ]
+  },
+  {
+    "id": "goal_heating_allowance",
+    "name": "冬天电费储备",
+    "price": 2000.0,
+    "kind": "utility",
+    "desire": 0.38,
+    "rational_resistance": 0.08,
+    "story_ref": "",
+    "weight": 0.35,
+    "source_hook": "去年冬天电费比预想中高",
+    "note": "不算目标，是预算。但她会把它写在计划里。",
+    "tags": [
+      "home",
+      "utility",
+      "winter"
+    ]
+  }
+]

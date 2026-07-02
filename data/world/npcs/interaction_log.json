@@ -1,0 +1,74 @@
+[
+  {
+    "id": "26a93c00789fbe5e",
+    "date": "2026-07-01",
+    "npc_id": "npc_grandpa_zhao",
+    "type": "mention",
+    "relationship_delta": 0.005,
+    "trust_delta": 0.002
+  },
+  {
+    "id": "07866704e02fd54c",
+    "date": "2026-07-01",
+    "npc_id": "npc_quan",
+    "type": "mention",
+    "relationship_delta": 0.005,
+    "trust_delta": 0.002
+  },
+  {
+    "id": "a18f9bed966f0a03",
+    "date": "2026-07-02",
+    "npc_id": "npc_grandpa_zhao",
+    "type": "mention",
+    "relationship_delta": 0.005,
+    "trust_delta": 0.002
+  },
+  {
+    "id": "a18f9bed966f0a03",
+    "date": "2026-07-02",
+    "npc_id": "npc_grandpa_zhao",
+    "type": "mention",
+    "relationship_delta": 0.005,
+    "trust_delta": 0.002
+  },
+  {
+    "id": "5c7c279f00e2cf82",
+    "date": "2026-07-02",
+    "npc_id": "npc_aunt_lin",
+    "type": "mention",
+    "relationship_delta": 0.005,
+    "trust_delta": 0.002
+  },
+  {
+    "id": "f40c34d22c40c85f",
+    "date": "2026-07-02",
+    "npc_id": "npc_liang",
+    "type": "mention",
+    "relationship_delta": 0.005,
+    "trust_delta": 0.002
+  },
+  {
+    "id": "5c7c279f00e2cf82",
+    "date": "2026-07-02",
+    "npc_id": "npc_aunt_lin",
+    "type": "mention",
+    "relationship_delta": 0.005,
+    "trust_delta": 0.002
+  },
+  {
+    "id": "d7393eb85c3538ce",
+    "date": "2026-07-02",
+    "npc_id": "npc_quan",
+    "type": "mention",
+    "relationship_delta": 0.005,
+    "trust_delta": 0.002
+  },
+  {
+    "id": "5c7c279f00e2cf82",
+    "date": "2026-07-02",
+    "npc_id": "npc_aunt_lin",
+    "type": "mention",
+    "relationship_delta": 0.005,
+    "trust_delta": 0.002
+  }
+]

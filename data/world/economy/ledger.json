@@ -1,0 +1,393 @@
+[
+  {
+    "id": "2026-06-18_food_breakfast",
+    "date": "2026-06-18",
+    "type": "expense",
+    "category": "food",
+    "amount": -24.0,
+    "source": "daily_baseline",
+    "description": "咖啡和面包",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-18_food_dinner",
+    "date": "2026-06-18",
+    "type": "expense",
+    "category": "food",
+    "amount": -86.0,
+    "source": "daily_baseline",
+    "description": "三菜一汤",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-18_transport",
+    "date": "2026-06-18",
+    "type": "expense",
+    "category": "transport",
+    "amount": -10.0,
+    "source": "daily_baseline",
+    "description": "地铁和短途公交",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-20_food_breakfast",
+    "date": "2026-06-20",
+    "type": "expense",
+    "category": "food",
+    "amount": -24.0,
+    "source": "daily_baseline",
+    "description": "咖啡和面包",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-20_food_dinner",
+    "date": "2026-06-20",
+    "type": "expense",
+    "category": "food",
+    "amount": -86.0,
+    "source": "daily_baseline",
+    "description": "三菜一汤",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-20_transport",
+    "date": "2026-06-20",
+    "type": "expense",
+    "category": "transport",
+    "amount": -10.0,
+    "source": "daily_baseline",
+    "description": "地铁和短途公交",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-17_food_breakfast",
+    "date": "2026-06-17",
+    "type": "expense",
+    "category": "food",
+    "amount": -24.0,
+    "source": "daily_baseline",
+    "description": "咖啡和面包",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-17_food_dinner",
+    "date": "2026-06-17",
+    "type": "expense",
+    "category": "food",
+    "amount": -86.0,
+    "source": "daily_baseline",
+    "description": "三菜一汤，慢慢吃完",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-17_transport",
+    "date": "2026-06-17",
+    "type": "expense",
+    "category": "transport",
+    "amount": -10.0,
+    "source": "daily_baseline",
+    "description": "地铁和短途公交",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-17_rain_taxi",
+    "date": "2026-06-17",
+    "type": "expense",
+    "category": "expense",
+    "amount": -75.0,
+    "source": "event",
+    "description": "雨变大了。她没有继续走，伸手拦了一辆出租车。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-17_performance_clothes_cleaning",
+    "date": "2026-06-17",
+    "type": "expense",
+    "category": "expense",
+    "amount": -180.0,
+    "source": "event",
+    "description": "演出服袖口溅了雨水和灰，只好送去清洗。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-21_food_breakfast",
+    "date": "2026-06-21",
+    "type": "expense",
+    "category": "food",
+    "amount": -24.0,
+    "source": "daily_baseline",
+    "description": "咖啡和面包",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-21_food_dinner",
+    "date": "2026-06-21",
+    "type": "expense",
+    "category": "food",
+    "amount": -86.0,
+    "source": "daily_baseline",
+    "description": "三菜一汤，慢慢吃完",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-21_transport",
+    "date": "2026-06-21",
+    "type": "expense",
+    "category": "transport",
+    "amount": -10.0,
+    "source": "daily_baseline",
+    "description": "地铁和短途公交",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-21_concert_ticket_temptation",
+    "date": "2026-06-21",
+    "type": "expense",
+    "category": "expense",
+    "amount": -680.0,
+    "source": "event",
+    "description": "刷到一场很想听的室内乐演出，票价不便宜，但座位还在。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-06-21_performance_makeup_missing",
+    "date": "2026-06-21",
+    "type": "expense",
+    "category": "expense",
+    "amount": -210.0,
+    "source": "event",
+    "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-01_food_breakfast",
+    "date": "2026-07-01",
+    "type": "expense",
+    "category": "food",
+    "amount": -24.0,
+    "source": "daily_baseline",
+    "description": "咖啡和面包",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-01_food_dinner",
+    "date": "2026-07-01",
+    "type": "expense",
+    "category": "food",
+    "amount": -86.0,
+    "source": "daily_baseline",
+    "description": "三菜一汤，慢慢吃完",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-01_transport",
+    "date": "2026-07-01",
+    "type": "expense",
+    "category": "transport",
+    "amount": -18.0,
+    "source": "daily_baseline",
+    "description": "地铁加一段打车",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_food_breakfast",
+    "date": "2026-07-02",
+    "type": "expense",
+    "category": "food",
+    "amount": -24.0,
+    "source": "daily_baseline",
+    "description": "咖啡和面包",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_food_dinner",
+    "date": "2026-07-02",
+    "type": "expense",
+    "category": "food",
+    "amount": -86.0,
+    "source": "daily_baseline",
+    "description": "三菜一汤，慢慢吃完",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_transport",
+    "date": "2026-07-02",
+    "type": "expense",
+    "category": "transport",
+    "amount": -18.0,
+    "source": "daily_baseline",
+    "description": "地铁加一段打车",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_performance_makeup_missing",
+    "date": "2026-07-02",
+    "type": "expense",
+    "category": "expense",
+    "amount": -210.0,
+    "source": "event",
+    "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_student_extra_lesson_paid",
+    "date": "2026-07-02",
+    "type": "income",
+    "category": "income",
+    "amount": 600.0,
+    "source": "event",
+    "description": "凉临时加了一节课，下课时把课费转了过来。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_bailout_quan_transfer",
+    "date": "2026-07-02",
+    "type": "income",
+    "category": "income",
+    "amount": 600.0,
+    "source": "event",
+    "description": "泉转了一笔钱过来，备注写'上次说好的演出分成'，其实没有分成这回事。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_private_salon_bonus",
+    "date": "2026-07-02",
+    "type": "income",
+    "category": "income",
+    "amount": 1800.0,
+    "source": "event",
+    "description": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_3b141b0a43e671c5_expense",
+    "date": "2026-07-02",
+    "type": "expense",
+    "category": "instrument_repair",
+    "amount": -3500.0,
+    "source": "accepted_opportunity",
+    "description": "送修南溪巷旧钢琴",
+    "mood_hint": "",
+    "metadata": {
+      "opportunity_id": "3b141b0a43e671c5",
+      "auto_choice": true
+    }
+  },
+  {
+    "id": "2026-07-02_old_score_found",
+    "date": "2026-07-02",
+    "type": "expense",
+    "category": "art_material",
+    "amount": -120.0,
+    "source": "event",
+    "description": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_city_studio_overnight",
+    "date": "2026-07-02",
+    "type": "expense",
+    "category": "expense",
+    "amount": -68.0,
+    "source": "event",
+    "description": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_bailout_zhao_fish",
+    "date": "2026-07-02",
+    "type": "income",
+    "category": "income",
+    "amount": 250.0,
+    "source": "event",
+    "description": "谢老头说'我家那鱼塘今年还行，你拿点去'，给了几条鱼和一小袋米。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_violin_string_change",
+    "date": "2026-07-02",
+    "type": "expense",
+    "category": "expense",
+    "amount": -260.0,
+    "source": "event",
+    "description": "琴弦已经撑到极限，还是换了新的。",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-02_32968fea33f6dc44_expense",
+    "date": "2026-07-02",
+    "type": "expense",
+    "category": "instrument_repair",
+    "amount": -3500.0,
+    "source": "accepted_opportunity",
+    "description": "送修南溪巷旧钢琴",
+    "mood_hint": "",
+    "metadata": {
+      "opportunity_id": "32968fea33f6dc44",
+      "auto_choice": true
+    }
+  },
+  {
+    "id": "2026-07-03_food_breakfast",
+    "date": "2026-07-03",
+    "type": "expense",
+    "category": "food",
+    "amount": -24.0,
+    "source": "daily_baseline",
+    "description": "咖啡和面包",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-03_food_dinner",
+    "date": "2026-07-03",
+    "type": "expense",
+    "category": "food",
+    "amount": -86.0,
+    "source": "daily_baseline",
+    "description": "三菜一汤，慢慢吃完",
+    "mood_hint": "",
+    "metadata": {}
+  },
+  {
+    "id": "2026-07-03_transport",
+    "date": "2026-07-03",
+    "type": "expense",
+    "category": "transport",
+    "amount": -18.0,
+    "source": "daily_baseline",
+    "description": "地铁加一段打车",
+    "mood_hint": "",
+    "metadata": {}
+  }
+]

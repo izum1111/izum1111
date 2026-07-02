@@ -1,0 +1,12 @@
+[
+  {
+    "id": "5e19c5649881174f",
+    "date": "2026-07-02",
+    "source": "送修南溪巷旧钢琴",
+    "fatigue_delta": 0.08,
+    "work_fatigue": 0.08,
+    "energy": 0.884,
+    "work_streak": 1,
+    "rest_debt": 0.09
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "f18dcb9e0c72af2b",
+    "date": "2026-06-21",
+    "applied": true,
+    "forced_rest": false,
+    "reason": "自然恢复",
+    "rest_quality": 0.08,
+    "before": {
+      "work_fatigue": 0.15,
+      "energy": 0.62,
+      "rest_debt": 0.0,
+      "work_streak": 0
+    },
+    "after": {
+      "work_fatigue": 0.07,
+      "energy": 0.684,
+      "rest_debt": 0.0,
+      "work_streak": 0
+    }
+  },
+  {
+    "id": "e4d1521ec025dc2d",
+    "date": "2026-06-29",
+    "applied": true,
+    "forced_rest": false,
+    "reason": "自然恢复",
+    "rest_quality": 0.08,
+    "before": {
+      "work_fatigue": 0.07,
+      "energy": 0.684,
+      "rest_debt": 0.0,
+      "work_streak": 0
+    },
+    "after": {
+      "work_fatigue": 0.0,
+      "energy": 0.748,
+      "rest_debt": 0.0,
+      "work_streak": 0
+    }
+  },
+  {
+    "id": "ce307309b7d66702",
+    "date": "2026-06-30",
+    "applied": true,
+    "forced_rest": false,
+    "reason": "自然恢复",
+    "rest_quality": 0.08,
+    "before": {
+      "work_fatigue": 0.0,
+      "energy": 0.748,
+      "rest_debt": 0.0,
+      "work_streak": 0
+    },
+    "after": {
+      "work_fatigue": 0.0,
+      "energy": 0.812,
+      "rest_debt": 0.0,
+      "work_streak": 0
+    }
+  },
+  {
+    "id": "1228d81e81cd5b3f",
+    "date": "2026-07-01",
+    "applied": true,
+    "forced_rest": false,
+    "reason": "自然恢复",
+    "rest_quality": 0.08,
+    "before": {
+      "work_fatigue": 0.0,
+      "energy": 0.812,
+      "rest_debt": 0.0,
+      "work_streak": 0
+    },
+    "after": {
+      "work_fatigue": 0.0,
+      "energy": 0.876,
+      "rest_debt": 0.0,
+      "work_streak": 0
+    }
+  },
+  {
+    "id": "9a7d76f39db72fcb",
+    "date": "2026-07-02",
+    "applied": true,
+    "forced_rest": false,
+    "reason": "自然恢复",
+    "rest_quality": 0.08,
+    "before": {
+      "work_fatigue": 0.0,
+      "energy": 0.876,
+      "rest_debt": 0.0,
+      "work_streak": 0
+    },
+    "after": {
+      "work_fatigue": 0.0,
+      "energy": 0.94,
+      "rest_debt": 0.0,
+      "work_streak": 0
+    }
+  },
+  {
+    "id": "a73c595b916c1cce",
+    "date": "2026-07-03",
+    "applied": true,
+    "forced_rest": false,
+    "reason": "自然恢复",
+    "rest_quality": 0.08,
+    "before": {
+      "work_fatigue": 0.16,
+      "energy": 0.828,
+      "rest_debt": 0.18,
+      "work_streak": 1
+    },
+    "after": {
+      "work_fatigue": 0.08,
+      "energy": 0.892,
+      "rest_debt": 0.08,
+      "work_streak": 1
+    }
+  }
+]

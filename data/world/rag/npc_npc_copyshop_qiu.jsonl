@@ -1,0 +1,1 @@
+{"id": "d9cd7fd7e4e8aa7c", "date": "2026-07-03", "kind": "npc_daily_story", "title": "邱姐 的日常变化", "text": "邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。 复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。", "tags": ["score", "shop", "daily", "city", "npc", "work"], "refs": {"npc_id": "npc_copyshop_qiu"}, "importance": 0.38, "scope": "npc:npc_copyshop_qiu"}

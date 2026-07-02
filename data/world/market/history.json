@@ -1,0 +1,20 @@
+[
+  {
+    "id": "df12d5da96254d72",
+    "date": "2026-06-18",
+    "category": "instrument_repair",
+    "old": 1.0,
+    "new": 0.97,
+    "delta": -0.03,
+    "reason": "instrument_repair 价格出现小幅波动。"
+  },
+  {
+    "id": "f3fad47acf5ae24e",
+    "date": "2026-07-03",
+    "category": "transport",
+    "old": 1.0,
+    "new": 1.02,
+    "delta": 0.02,
+    "reason": "交通价格出现小幅波动。"
+  }
+]

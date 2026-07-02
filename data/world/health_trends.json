@@ -1,0 +1,26 @@
+[
+  {
+    "date": "2026-07-01",
+    "balance": 98375.0,
+    "financial_security": 0.862,
+    "work_fatigue": 0.0,
+    "reputation": 0.412,
+    "energy": 0.876
+  },
+  {
+    "date": "2026-07-02",
+    "balance": 98247.0,
+    "financial_security": 0.864,
+    "work_fatigue": 0.0,
+    "reputation": 0.412,
+    "energy": 0.94
+  },
+  {
+    "date": "2026-07-03",
+    "balance": 93711.0,
+    "financial_security": 0.812,
+    "work_fatigue": 0.08,
+    "reputation": 0.418,
+    "energy": 0.892
+  }
+]

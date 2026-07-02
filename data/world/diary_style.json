@@ -1,0 +1,10 @@
+{
+  "vocabulary_richness": 0.5,
+  "emotional_depth": 0.4,
+  "self_reflection_freq": 0.3,
+  "paragraph_length": 0.5,
+  "metaphor_usage": 0.2,
+  "updated_at": "2026-07-03",
+  "style_mutation_window": false,
+  "mutation_days_remaining": 0
+}

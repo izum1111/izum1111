@@ -1,0 +1,110 @@
+{
+  "totals": {
+    "calls": 2,
+    "success": 2,
+    "errors": 0,
+    "prompt_tokens": 82,
+    "completion_tokens": 449,
+    "total_tokens": 531,
+    "latency_ms": 0,
+    "last_time": "2026-07-02T18:50:59"
+  },
+  "by_day": {
+    "2026-07-02": {
+      "calls": 2,
+      "success": 2,
+      "errors": 0,
+      "prompt_tokens": 82,
+      "completion_tokens": 449,
+      "total_tokens": 531,
+      "latency_ms": 0,
+      "last_time": "2026-07-02T18:50:59"
+    }
+  },
+  "by_task": {
+    "diary_generation": {
+      "calls": 2,
+      "success": 2,
+      "errors": 0,
+      "prompt_tokens": 82,
+      "completion_tokens": 449,
+      "total_tokens": 531,
+      "latency_ms": 0,
+      "last_time": "2026-07-02T18:50:59"
+    }
+  },
+  "by_provider": {
+    "astrbot_provider": {
+      "calls": 2,
+      "success": 2,
+      "errors": 0,
+      "prompt_tokens": 82,
+      "completion_tokens": 449,
+      "total_tokens": 531,
+      "latency_ms": 0,
+      "last_time": "2026-07-02T18:50:59"
+    }
+  },
+  "by_day_task": {
+    "2026-07-02": {
+      "diary_generation": {
+        "calls": 2,
+        "success": 2,
+        "errors": 0,
+        "prompt_tokens": 82,
+        "completion_tokens": 449,
+        "total_tokens": 531,
+        "latency_ms": 0,
+        "last_time": "2026-07-02T18:50:59"
+      }
+    }
+  },
+  "by_day_provider": {
+    "2026-07-02": {
+      "astrbot_provider": {
+        "calls": 2,
+        "success": 2,
+        "errors": 0,
+        "prompt_tokens": 82,
+        "completion_tokens": 449,
+        "total_tokens": 531,
+        "latency_ms": 0,
+        "last_time": "2026-07-02T18:50:59"
+      }
+    }
+  },
+  "budget_skips": {},
+  "recent": [
+    {
+      "id": "71088dd72becf969ae",
+      "time": "2026-07-02T18:21:55",
+      "date": "2026-07-02",
+      "task": "diary_generation",
+      "provider_id": "astrbot_provider",
+      "model": "astrbot_provider",
+      "prompt_tokens": 41,
+      "completion_tokens": 40,
+      "total_tokens": 81,
+      "estimated": true,
+      "success": true,
+      "latency_ms": 0,
+      "error": ""
+    },
+    {
+      "id": "55b3e94f9b211ce43c",
+      "time": "2026-07-02T18:50:59",
+      "date": "2026-07-02",
+      "task": "diary_generation",
+      "provider_id": "astrbot_provider",
+      "model": "astrbot_provider",
+      "prompt_tokens": 41,
+      "completion_tokens": 409,
+      "total_tokens": 450,
+      "estimated": true,
+      "success": true,
+      "latency_ms": 0,
+      "error": ""
+    }
+  ],
+  "updated_at": "2026-07-02T18:50:59"
+}

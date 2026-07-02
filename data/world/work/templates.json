@@ -1,0 +1,466 @@
+[
+  {
+    "id": "work_teaching_south_piano",
+    "kind": "teaching",
+    "title": "城南琴房加一节钢琴课",
+    "income": 600.0,
+    "fatigue": 0.16,
+    "description": "学生考试临近，问能不能临时加课。自由度高，但会占掉一个下午。"
+  },
+  {
+    "id": "work_conducting_east_hall",
+    "kind": "conducting",
+    "title": "城东小音乐厅临时替班指挥",
+    "income": 3600.0,
+    "fatigue": 0.34,
+    "description": "只排一晚，第二天演出。报酬不错，但对精神集中度要求很高。"
+  },
+  {
+    "id": "work_sheet_music_archive",
+    "kind": "sheet_music",
+    "title": "整理一批旧乐谱",
+    "income": 1100.0,
+    "fatigue": 0.2,
+    "description": "不需要社交，只需要坐很久，把模糊的手写谱整理成电子版。"
+  },
+  {
+    "id": "work_private_salon_short",
+    "kind": "salon",
+    "title": "私人沙龙短演出",
+    "income": 4800.0,
+    "fatigue": 0.28,
+    "description": "观众很少，距离很近。钱不少，但她会不太喜欢那种被注视的感觉。"
+  },
+  {
+    "id": "work_recording_booth_assist",
+    "kind": "recording",
+    "title": "录音棚协助",
+    "income": 1800.0,
+    "fatigue": 0.24,
+    "description": "戴着监听耳机听同一段旋律很多遍，结束后耳朵会有点空。"
+  },
+  {
+    "id": "work_lane_school_demo",
+    "kind": "teaching",
+    "title": "巷口小学短小提琴示范课",
+    "income": 450.0,
+    "fatigue": 0.1,
+    "description": "给南溪巷孩子们上一节很短的示范课。钱不多，但轻，且很容易拒绝或改期。"
+  },
+  {
+    "id": "work_village_children_music",
+    "kind": "teaching",
+    "title": "邻里孩子音乐启蒙小课",
+    "income": 520.0,
+    "fatigue": 0.12,
+    "description": "几个孩子凑在晒谷坪长桌边听她讲节奏和旋律。热闹，但不算正式工作。"
+  },
+  {
+    "id": "work_mall_theatre_opening",
+    "kind": "performance",
+    "title": "澄桥剧院商场开幕短演",
+    "income": 2600.0,
+    "fatigue": 0.22,
+    "description": "商场与剧院联动的小型开幕演出，时间短，灯光亮，人来人往。"
+  },
+  {
+    "id": "work_night_market_rescue_song",
+    "kind": "performance",
+    "title": "夜市酒吧救一首短合奏",
+    "income": 900.0,
+    "fatigue": 0.14,
+    "description": "楼下酒吧临时缺一段小提琴伴奏。很短，也很吵，她可以因为不想下楼而直接拒绝。"
+  },
+  {
+    "id": "work_luthier_sound_notes",
+    "kind": "instrument_assist",
+    "title": "帮段宏试记两把旧琴音色",
+    "income": 800.0,
+    "fatigue": 0.11,
+    "description": "在旧琴坊试两把修好的旧琴，写下音色记录。更像帮忙，不会被绑定。"
+  },
+  {
+    "id": "work_score_copy_short_review",
+    "kind": "score",
+    "title": "短页总谱校对",
+    "income": 950.0,
+    "fatigue": 0.15,
+    "description": "只校对几页总谱，要求当天交。适合缺钱时接，不适合疲劳很高时硬做。"
+  },
+  {
+    "id": "work_open_rehearsal_comment",
+    "kind": "consulting",
+    "title": "公开排练后一页短评",
+    "income": 1600.0,
+    "fatigue": 0.16,
+    "description": "去听一场公开排练，只写一页专业短评。不承诺参与后续项目。"
+  },
+  {
+    "id": "work_neighbor_wedding_one_song",
+    "kind": "performance",
+    "title": "邻居婚宴只拉一首曲子",
+    "income": 700.0,
+    "fatigue": 0.12,
+    "description": "南溪巷熟人托她在婚宴上拉一首。人情味重，时间短，但她可以推掉。"
+  },
+  {
+    "id": "work_theatre_children_workshop",
+    "kind": "teaching",
+    "title": "剧院儿童工作坊半小时示范",
+    "income": 1400.0,
+    "fatigue": 0.18,
+    "description": "澄桥剧院商场的儿童工作坊，需要半小时示范和十分钟问答。"
+  },
+  {
+    "id": "work_recording_single_phrase",
+    "kind": "recording",
+    "title": "录一段很短的弦乐句",
+    "income": 1200.0,
+    "fatigue": 0.13,
+    "description": "只录一段弦乐句，录完就走。工作边界清楚，不需要长时间社交。"
+  },
+  {
+    "id": "work_old_bookstall_score_catalog",
+    "kind": "archive",
+    "title": "旧书摊手写谱粗分类",
+    "income": 650.0,
+    "fatigue": 0.1,
+    "description": "帮旧书摊把一小箱手写谱按乐器粗分。钱少，但安静，还可能看见有趣的谱。"
+  },
+  {
+    "id": "work_school_choir_last_minute",
+    "kind": "teaching",
+    "title": "巷口小学合唱临时压节奏",
+    "income": 520.0,
+    "fatigue": 0.11,
+    "description": "孩子们合唱总抢拍，江尽老师请她来压半小时节奏。很短，也很吵。"
+  },
+  {
+    "id": "work_mall_stage_soundcheck",
+    "kind": "performance",
+    "title": "商场小舞台试音救场",
+    "income": 880.0,
+    "fatigue": 0.14,
+    "description": "商场小舞台临时缺人试音，时间短，灯光刺眼。她可以只救这一场。"
+  },
+  {
+    "id": "work_recording_salon",
+    "kind": "recording",
+    "title": "录音棚伴奏录音半天",
+    "income": 2000.0,
+    "fatigue": 0.22,
+    "description": "棚里录一套流行歌的弦乐伴奏，不用见人，谱子提前发，录完就走。自由度高，只是耳朵会累。"
+  },
+  {
+    "id": "work_recording_score",
+    "kind": "sheet_music",
+    "title": "手写旧谱电子化整理",
+    "income": 1200.0,
+    "fatigue": 0.15,
+    "description": "帮人把一堆手写旧谱转成打印谱。需要认笔迹，不用社交，在家就能做。"
+  },
+  {
+    "id": "work_wedding_quartet",
+    "kind": "performance",
+    "title": "婚礼弦乐四重奏一场",
+    "income": 2500.0,
+    "fatigue": 0.28,
+    "description": "周末婚礼，四重奏，两小时中场休息。报酬不错但需要穿正式，台上被陌生人盯着看。"
+  },
+  {
+    "id": "work_masterclass_demo",
+    "kind": "teaching",
+    "title": "大师课示范演奏",
+    "income": 1800.0,
+    "fatigue": 0.2,
+    "description": "给大师课做示范，现场被人看被人讲。收入还可以但精神消耗高，结束后会想安静待一会儿。"
+  },
+  {
+    "id": "work_orchestra_sub_violin",
+    "kind": "performance",
+    "title": "乐团替补小提琴手",
+    "income": 1600.0,
+    "fatigue": 0.24,
+    "description": "某乐团缺一提替补，排练加演出共两天。谱子多但不用 solo，坐在里面拉就行。"
+  },
+  {
+    "id": "work_bar_duo",
+    "kind": "performance",
+    "title": "酒吧小提琴和钢琴二重",
+    "income": 1200.0,
+    "fatigue": 0.16,
+    "description": "和酒吧驻唱钢琴手合两首曲子，环境热但时间短，报酬够第二天的饭钱。"
+  },
+  {
+    "id": "work_hospital_volunteer",
+    "kind": "misc",
+    "title": "医院安宁病房音乐会",
+    "income": 300.0,
+    "fatigue": 0.1,
+    "description": "不是赚钱的活。有人联系能不能来拉几首安静点的曲子。她可能会去，不会收钱。"
+  },
+  {
+    "id": "work_commercial_jingle_violin",
+    "kind": "recording",
+    "title": "广告小提琴旋律录音",
+    "income": 3500.0,
+    "fatigue": 0.14,
+    "description": "录一段30秒的广告旋律，要求不高，但棚时按小时算。钱多活少，只是听成品时不一定认得出是自己拉的。"
+  },
+  {
+    "id": "work_community_class",
+    "kind": "teaching",
+    "title": "社区琴童集体课两节",
+    "income": 900.0,
+    "fatigue": 0.18,
+    "description": "社区文化中心周末的少儿小提琴集体课。孩子水平参差但态度好，不太累。"
+  },
+  {
+    "id": "work_sheet_music_arrange",
+    "kind": "sheet_music",
+    "title": "流行歌弦乐改编",
+    "income": 2500.0,
+    "fatigue": 0.2,
+    "description": "把一首流行歌编成弦乐四重奏版。可以在家做，截稿时间宽松，但需要反复听原曲。"
+  },
+  {
+    "id": "work_piano_accompany",
+    "kind": "teaching",
+    "title": "声乐考试钢伴",
+    "income": 800.0,
+    "fatigue": 0.1,
+    "description": "给声乐学生当钢琴伴奏。谱子简单，排练一次就上，只是她钢琴不是主项，会有一点不确定。"
+  },
+  {
+    "id": "work_exam_invigilator",
+    "kind": "misc",
+    "title": "音乐考级现场协助",
+    "income": 600.0,
+    "fatigue": 0.08,
+    "description": "在考级现场帮忙翻谱、叫号、维持秩序。不用上台，只是时间长，坐着无聊。"
+  },
+  {
+    "id": "work_studio_session_musician",
+    "kind": "recording",
+    "title": "编曲工作室弦乐录制",
+    "income": 3000.0,
+    "fatigue": 0.26,
+    "description": "编曲工作室约了半天录弦乐声部。谱子是现写的，需要 sight-read，精神集中度高但钱好。"
+  },
+  {
+    "id": "work_short_tour_accompany",
+    "kind": "performance",
+    "title": "邻城三天短巡演伴奏",
+    "income": 6000.0,
+    "fatigue": 0.4,
+    "description": "跟一个歌手跑邻城三场小型巡演。报酬高但连轴转，三天里面只有回程的车里是安静的。"
+  },
+  {
+    "id": "work_teaching_music_theory",
+    "kind": "teaching",
+    "title": "乐理考前辅导两节",
+    "income": 700.0,
+    "fatigue": 0.1,
+    "description": "学生要考乐理，需要人带着过一遍调式和和弦。不用琴，坐在琴房里讲就行，不费体力。"
+  },
+  {
+    "id": "work_park_concert_casual",
+    "kind": "performance",
+    "title": "公园露天音乐会演出",
+    "income": 1000.0,
+    "fatigue": 0.12,
+    "description": "露天场地，傍晚场，观众坐在草地上听。阳光、风、偶尔跑过的孩子。不算正式演出但舒服。"
+  },
+  {
+    "id": "work_private_party_strings",
+    "kind": "performance",
+    "title": "私人晚宴弦乐助兴",
+    "income": 3500.0,
+    "fatigue": 0.25,
+    "description": "有钱人家晚宴请了弦乐小合奏。曲子柔和就行，没有人会认真听。报酬高但需要穿正装待到结束。"
+  },
+  {
+    "id": "work_online_lesson",
+    "kind": "teaching",
+    "title": "线上小提琴启蒙课",
+    "income": 500.0,
+    "fatigue": 0.08,
+    "description": "线上教一个初学者基本功。不用出门，只是屏幕那边的动作看不太清楚，需要多讲几遍。"
+  },
+  {
+    "id": "work_orchestra_reading_session",
+    "kind": "performance",
+    "title": "新作品试奏会",
+    "income": 800.0,
+    "fatigue": 0.2,
+    "description": "本地作曲家写了一部新作品，找乐团读谱试奏。排练一次，不用上台演出。谱子难但有意思。"
+  },
+  {
+    "id": "work_summer_camp_counselor",
+    "kind": "teaching",
+    "title": "音乐夏令营一周助教",
+    "income": 5000.0,
+    "fatigue": 0.35,
+    "description": "暑假音乐夏令营助教，带孩子们练琴、排合奏。时间长，很累，但结束时孩子们会送你手写卡片。"
+  },
+  {
+    "id": "work_studio_sweeper",
+    "kind": "misc",
+    "title": "琴房周末保洁兼看门",
+    "income": 400.0,
+    "fatigue": 0.06,
+    "description": "琴房周末找的人帮忙打扫和看门。简单，不用脑，但她在那里可以一边打扫一边蹭琴练。"
+  },
+  {
+    "id": "work_film_score_extra",
+    "kind": "recording",
+    "title": "电影配乐小提琴声部",
+    "income": 4000.0,
+    "fatigue": 0.3,
+    "description": "电影配乐录音，小提琴声部需要录好几遍不同的情绪。谱子不复杂但导演可能会说'再来一遍'很多次。"
+  },
+  {
+    "id": "work_restaurant_casual_gig",
+    "kind": "performance",
+    "title": "西餐厅晚宴独奏",
+    "income": 1500.0,
+    "fatigue": 0.15,
+    "description": "在商场西餐厅拉一晚上背景音乐。不用和人交流，琴声被盘子和聊天声盖掉大半，报酬还行。"
+  },
+  {
+    "id": "work_teaching_group_class",
+    "kind": "teaching",
+    "title": "艺考生集体课两小时",
+    "income": 1200.0,
+    "fatigue": 0.18,
+    "description": "给一群艺考生上集体课，讲演奏技巧和曲目处理。不用一对一，压力小一些，但嗓门要大。"
+  },
+  {
+    "id": "work_choir_piano",
+    "kind": "teaching",
+    "title": "合唱团排练伴奏",
+    "income": 900.0,
+    "fatigue": 0.14,
+    "description": "给社区合唱团当排练伴奏。曲子简单，节奏稳就可以。团员们年纪都大了，唱得认真但不太准，她觉得挺可爱的。"
+  },
+  {
+    "id": "work_academy_sub_teacher",
+    "kind": "teaching",
+    "title": "音乐学院代课两周",
+    "income": 12000.0,
+    "fatigue": 0.45,
+    "description": "有老师请假需要人代两周小提琴个别课。收入稳定，但每天都要准时出现在固定教室，她会考虑自己能不能接受这个频率。"
+  },
+  {
+    "id": "work_concert_master_sub",
+    "kind": "performance",
+    "title": "学生乐团客座首席",
+    "income": 2000.0,
+    "fatigue": 0.22,
+    "description": "某学生乐团缺一场排练和演出的首席。曲目不难，只是坐在前排需要带领弦乐声部，比坐后排多一点注意力。"
+  },
+  {
+    "id": "work_workshop_host",
+    "kind": "teaching",
+    "title": "乐器体验工作坊主讲",
+    "income": 1500.0,
+    "fatigue": 0.2,
+    "description": "面向初学者的乐器体验工作坊，讲讲小提琴的历史、发声原理，带大家试试空弦。轻松，像聊天一样。"
+  },
+  {
+    "id": "work_art_exhibition_music",
+    "kind": "performance",
+    "title": "画廊开幕式演奏",
+    "income": 1800.0,
+    "fatigue": 0.12,
+    "description": "画展开幕式上拉琴，不用太大声，不用太炫技。环境安静，画比人多。偶尔有人过来问她在拉什么。"
+  },
+  {
+    "id": "work_teaching_special_needs",
+    "kind": "teaching",
+    "title": "特殊儿童音乐课",
+    "income": 600.0,
+    "fatigue": 0.12,
+    "description": "给特殊儿童上一节音乐课，用琴和他们互动。不需要技巧，需要耐心。可能会比其他课累一点，但不是体力上的累。"
+  },
+  {
+    "id": "work_studio_production_assist",
+    "kind": "misc",
+    "title": "音乐制作助理一天",
+    "income": 1000.0,
+    "fatigue": 0.18,
+    "description": "在录音棚给制作人打下手，记谱、倒咖啡、偶尔拉两笔参考音。轻松，能学到东西，但需要考虑棚里的空调温度对她右手的影响。"
+  },
+  {
+    "id": "work_competition_accompanist",
+    "kind": "teaching",
+    "title": "比赛钢伴排练加正式",
+    "income": 1500.0,
+    "fatigue": 0.2,
+    "description": "陪一个参赛选手练比赛曲目并上台伴奏。压力中等，曲子练熟之后就不紧张了，而且参赛者紧张的时候她会更稳。"
+  },
+  {
+    "id": "work_remote_arrangement",
+    "kind": "sheet_music",
+    "title": "远程弦乐编曲委托",
+    "income": 3000.0,
+    "fatigue": 0.22,
+    "description": "独立音乐人发来一首Demo，想让她编成弦乐版。全程线上沟通，deadline宽松，可以在家做。"
+  },
+  {
+    "id": "work_retreat_house_musician",
+    "kind": "performance",
+    "title": "艺术驻地开放日演出",
+    "income": 1000.0,
+    "fatigue": 0.08,
+    "description": "郊区艺术驻地的开放日，邀请她来做一个短演出加简单交流。环境好，人少，像半个休息日。"
+  },
+  {
+    "id": "work_teaching_retired_class",
+    "kind": "teaching",
+    "title": "退休中心音乐欣赏课",
+    "income": 500.0,
+    "fatigue": 0.06,
+    "description": "在退休中心讲一节课，放一些录音，讲讲作曲家的故事，最后拉了首短的。老人们鼓掌很认真。"
+  },
+  {
+    "id": "work_jazz_band_guest",
+    "kind": "performance",
+    "title": "爵士乐队特邀小提琴",
+    "income": 2200.0,
+    "fatigue": 0.2,
+    "description": "本地爵士乐队邀请她客串几首曲子。即兴成分多，她不是最习惯，但那种不需要严格看谱的自由度，偶尔试一次也可以。"
+  },
+  {
+    "id": "work_radio_interview",
+    "kind": "misc",
+    "title": "地方电台音乐访谈",
+    "income": 800.0,
+    "fatigue": 0.15,
+    "description": "地方电台的访谈节目，聊聊学琴经历和最近的演出。不用拉琴，只用说话，但面对话筒讲自己还是有点不自在。"
+  },
+  {
+    "id": "work_subway_busking",
+    "kind": "performance",
+    "title": "地铁站短演出",
+    "income": 300.0,
+    "fatigue": 0.06,
+    "description": "朋友拉她去地铁站口做一次快闪演出，不需要扩音设备，拉了十分钟就收琴盒走人。钱不多但走过的人都停下来了一会。"
+  },
+  {
+    "id": "work_sample_library_recording",
+    "kind": "recording",
+    "title": "音源采样小提琴录制",
+    "income": 2800.0,
+    "fatigue": 0.18,
+    "description": "录音棚给音源库录小提琴采样，每个音要拉好几遍不同力度。枯燥但报酬稳定，而且不需要情感投入。"
+  },
+  {
+    "id": "work_teaching_cram_before_exam",
+    "kind": "teaching",
+    "title": "考前冲刺课连续三天",
+    "income": 2400.0,
+    "fatigue": 0.3,
+    "description": "学生考试前最后冲刺，连续三天每天两小时。收入不错但精力消耗大，而且连续三天见到同一个人对她来说有点密集。"
+  }
+]

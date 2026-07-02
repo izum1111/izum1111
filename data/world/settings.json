@@ -1,0 +1,135 @@
+{
+  "auto_llm_world_tick": true,
+  "last_auto_llm_tick": "",
+  "runtime_config": {
+    "world_core": {
+      "enable_current_state_injection": true,
+      "use_v3_diary_generation": true
+    },
+    "visibility": {
+      "owner_user_ids": [],
+      "friend_user_ids": [],
+      "default_private_role": "owner",
+      "default_group_role": "group_member"
+    },
+    "npc_soulmap": {
+      "enabled": true,
+      "auto_capture_enabled": true,
+      "min_score": 0.55,
+      "max_items_per_npc": 24,
+      "prompt_limit": 6
+    },
+    "startup": {
+      "startup_tick_days": 2,
+      "generate_yesterday_diary_on_startup": true,
+      "sync_livingmemory_on_startup": true,
+      "livingmemory_sync_limit": 20
+    },
+    "automation": {
+      "auto_llm_world_tick": true,
+      "send_casual_reply_after_diary": true,
+      "interesting_highlights_enabled": true,
+      "interesting_highlights_min_score": 0.62,
+      "interesting_highlights_max_items": 5,
+      "daily_token_budget": 50000,
+      "npc_diary_llm_max_per_week": 2
+    },
+    "nickname": {
+      "enabled": true,
+      "group_id": "562065857",
+      "platform_id": "",
+      "candidate_count": 10,
+      "max_length": 24,
+      "avoid_repeat_days": 7
+    },
+    "proactivity": {
+      "enable_heartbeat": true,
+      "interval_minutes": 30,
+      "auto_thinking_days": 7,
+      "daily_share": true,
+      "event_notifications": true,
+      "max_llm_calls_per_day": 3,
+      "max_daily_candidates": 2,
+      "min_interval_minutes": 180,
+      "quiet_hours_start": 22,
+      "quiet_hours_end": 8
+    },
+    "token_budget": {
+      "daily_soft_limit": 40000,
+      "daily_hard_limit": 50000,
+      "single_task_max_tokens": 12000
+    },
+    "providers": {
+      "default_provider_id": "",
+      "task_provider_ids": {},
+      "task_policies": {}
+    },
+    "economy": {
+      "base_balance": 100000,
+      "comfort_balance": 100000,
+      "safety_reserve": 60000,
+      "wealthy_balance": 200000
+    },
+    "simulation": {
+      "enable_npc_daily_storylines": true,
+      "enable_goal_lifecycle": true,
+      "enable_auto_opportunity_choice": true,
+      "enable_daily_random_events": true
+    },
+    "fatigue": {
+      "rest_fatigue_threshold": 0.72,
+      "rest_energy_threshold": 0.28,
+      "rest_debt_threshold": 0.68,
+      "max_work_streak": 3,
+      "natural_recovery_quality": 0.08,
+      "forced_recovery_quality": 0.26,
+      "deep_recovery_quality": 0.34
+    },
+    "rag": {
+      "enable_rag_compaction": true,
+      "compact_max_entries": 260,
+      "compact_keep_recent": 140,
+      "compact_min_importance": 0.78,
+      "rag_max_results": 6,
+      "rag_entry_char_limit": 900
+    },
+    "rag_connection": {
+      "enabled": true,
+      "mysql_host": "localhost",
+      "mysql_port": 3306,
+      "mysql_user": "root",
+      "mysql_password": "123456",
+      "mysql_database": "phrolova_rag",
+      "milvus_host": "localhost",
+      "milvus_port": 19530,
+      "milvus_user": "",
+      "milvus_password": "",
+      "embedding_provider": "dashscope",
+      "embedding_model": "text-embedding-v3",
+      "embedding_base_url": "",
+      "embedding_api_key_env": "DASHSCOPE_API_KEY",
+      "embedding_dim": 1024,
+      "livingmemory_sync_enabled": false
+    },
+    "pages": {
+      "allow_world_actions": true,
+      "default_rag_limit": 16,
+      "default_npc_story_limit": 18
+    },
+    "schedule": {
+      "wake": "08:20",
+      "morning_start": "09:00",
+      "noon": "12:00",
+      "afternoon": "14:00",
+      "evening": "18:30",
+      "night": "22:30"
+    },
+    "limits": {
+      "world_changes": 5,
+      "direct_impacts": 3,
+      "economic_events": 3,
+      "opportunities": 3,
+      "npc_updates": 4
+    }
+  }
+}

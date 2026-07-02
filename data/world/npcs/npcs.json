@@ -1,0 +1,821 @@
+[
+  {
+    "id": "npc_quan",
+    "name": "泉",
+    "role": "青梅竹马 / 重要朋友",
+    "sub_type": "important",
+    "movement_type": "fixed",
+    "home_grid": "5,5",
+    "relationship": 0.896,
+    "trust": 0.844,
+    "pressure": 0.02,
+    "current_state": "泉今天也在城里，傍晚问她要不要顺路吃点东西。",
+    "recent_story": "他说得很轻，好像只是刚好路过，但其实把餐厅、雨停的时间和回南溪巷的车都看好了。",
+    "next_possible_events": [
+      "约餐厅",
+      "发演出海报",
+      "提醒她别又忘了吃饭",
+      "陪她从音乐厅附近慢慢走一段"
+    ],
+    "tags": [
+      "quan",
+      "music",
+      "food",
+      "daily",
+      "childhood_friend",
+      "important",
+      "city",
+      "friend"
+    ],
+    "metadata": {
+      "user_id": "1249274500",
+      "address_names": [
+        "泉"
+      ],
+      "home_area": "澄桥城区",
+      "connection": "青梅竹马、演出后的安静陪伴和日常消费诱因",
+      "closeness_note": "对泉可以更松一点、更熟一点，也更敢轻轻怼他。"
+    },
+    "current_grid": "5,5",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_student_nanxi",
+    "name": "南希",
+    "role": "邻居学生 / 钢琴课学生",
+    "relationship": 0.42,
+    "trust": 0.492,
+    "pressure": 0.445,
+    "current_state": "凉的初试越来越近，练习时开始在同一个小节反复停住。",
+    "recent_story": "南希今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "请求加课",
+      "考试前崩溃",
+      "送来便宜但认真挑的茶"
+    ],
+    "tags": [
+      "piano",
+      "neighbor",
+      "student",
+      "school",
+      "work"
+    ],
+    "metadata": {
+      "home_area": "南溪巷",
+      "connection": "短课收入和邻里压力"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "1,4",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_luthier_shen",
+    "name": "段宏",
+    "role": "制琴师",
+    "relationship": 0.18,
+    "trust": 0.235,
+    "pressure": 0.0,
+    "current_state": "段宏在巷口听到一点城里的消息。",
+    "recent_story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "next_possible_events": [
+      "琴只保留到周五",
+      "邀请试琴",
+      "提醒她别用钱衡量音色"
+    ],
+    "tags": [
+      "instrument",
+      "violin",
+      "shop",
+      "goal"
+    ],
+    "metadata": {
+      "home_area": "旧琴坊",
+      "connection": "高价值目标和物品故事"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "5,5",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_music_hall_chen",
+    "name": "陈理人",
+    "role": "城东小音乐厅负责人",
+    "relationship": 0.34,
+    "trust": 0.37,
+    "pressure": 0.254,
+    "current_state": "陈理人听说下周可能缺一位替班指挥，先把消息压住没有群发。",
+    "recent_story": "他知道弗洛洛不喜欢被长时间绑定，所以只问她能不能留一个晚上。",
+    "next_possible_events": [
+      "临时替班指挥",
+      "介绍赞助人",
+      "压低报酬引发拒绝"
+    ],
+    "tags": [
+      "network",
+      "city",
+      "concert",
+      "work"
+    ],
+    "metadata": {
+      "home_area": "城东小音乐厅",
+      "connection": "短期专业工作"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "4,2",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_aunt_lin",
+    "name": "林姨",
+    "role": "隔壁婶婶 / 邻里饭桌组织者",
+    "relationship": 0.554,
+    "trust": 0.46,
+    "pressure": 0.07,
+    "current_state": "林姨今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "recent_story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "next_possible_events": [
+      "邻里长桌饭",
+      "送来一碗汤",
+      "打趣她和泉"
+    ],
+    "tags": [
+      "neighbor",
+      "food",
+      "daily",
+      "village"
+    ],
+    "metadata": {
+      "home_area": "南溪巷",
+      "connection": "邻里聚餐和情绪缓冲"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "5,2",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_grandpa_zhao",
+    "name": "谢老头",
+    "role": "小田地照看人 / 钓鱼老手",
+    "relationship": 0.39,
+    "trust": 0.454,
+    "pressure": 0.06,
+    "current_state": "谢老头今天在田边或荷塘边待了很久。",
+    "recent_story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "next_possible_events": [
+      "喊她看稻谷",
+      "借鱼竿",
+      "讲旧洞口的故事"
+    ],
+    "tags": [
+      "field",
+      "neighbor",
+      "village",
+      "pond",
+      "rest"
+    ],
+    "metadata": {
+      "home_area": "南溪巷",
+      "connection": "休息和乡野日常"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "2,2",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_twins_xiaoman_xiaoyu",
+    "name": "小满和小雨",
+    "role": "巷子里的孩子 / 探险发起人",
+    "relationship": 0.34,
+    "trust": 0.334,
+    "pressure": 0.14,
+    "current_state": "小满和小雨今天在田边或荷塘边待了很久。",
+    "recent_story": "稻谷、荷叶和旧竹竿把南溪巷的时间拉慢了一点。",
+    "next_possible_events": [
+      "抓泥鳅",
+      "探山洞",
+      "围观练琴"
+    ],
+    "tags": [
+      "woods",
+      "children",
+      "school",
+      "village",
+      "pond"
+    ],
+    "metadata": {
+      "home_area": "南溪巷",
+      "connection": "轻微打扰和生活感"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "0,0",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_teacher_he",
+    "name": "江尽老师",
+    "role": "巷口小学音乐老师",
+    "relationship": 0.31,
+    "trust": 0.324,
+    "pressure": 0.18,
+    "current_state": "江尽老师今天又把后山小林说成一张秘密地图。",
+    "recent_story": "孩子们认真商量要不要去旧洞口探险，还给弗洛洛留了一个临时总指挥的位置。",
+    "next_possible_events": [
+      "小学音乐小课",
+      "孩子合唱排练",
+      "借用旧谱架"
+    ],
+    "tags": [
+      "teaching",
+      "children",
+      "school",
+      "village",
+      "work"
+    ],
+    "metadata": {
+      "home_area": "巷口小学",
+      "connection": "低压短课和邻里关系"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "5,5",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_uncle_ma",
+    "name": "马叔",
+    "role": "小卖部老板 / 偶尔载人去城里",
+    "relationship": 0.35,
+    "trust": 0.34,
+    "pressure": 0.05,
+    "current_state": "马叔在巷口听到一点城里的消息。",
+    "recent_story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "next_possible_events": [
+      "顺路搭车",
+      "彩票小奖",
+      "听到商场活动"
+    ],
+    "tags": [
+      "lottery",
+      "shop",
+      "neighbor",
+      "transport",
+      "village"
+    ],
+    "metadata": {
+      "home_area": "南溪巷口",
+      "connection": "通勤和小事件"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "3,3",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_cousin_yaoyao",
+    "name": "瑶瑶",
+    "role": "年轻邻居 / 城里夜市熟人",
+    "relationship": 0.324,
+    "trust": 0.26,
+    "pressure": 0.13,
+    "current_state": "瑶瑶今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "recent_story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "next_possible_events": [
+      "夜市邀约",
+      "酒吧门口遇见",
+      "商场打折消息"
+    ],
+    "tags": [
+      "mall",
+      "night",
+      "neighbor",
+      "food",
+      "city"
+    ],
+    "metadata": {
+      "home_area": "澄桥城区",
+      "connection": "城市夜生活和消费诱因"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "2,4",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_security_luo",
+    "name": "罗叔",
+    "role": "二十三楼公寓保安",
+    "relationship": 0.236,
+    "trust": 0.3,
+    "pressure": 0.04,
+    "current_state": "罗叔今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "recent_story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "next_possible_events": [
+      "提醒快递",
+      "借伞",
+      "说楼下酒吧太吵"
+    ],
+    "tags": [
+      "studio",
+      "night",
+      "daily",
+      "city"
+    ],
+    "metadata": {
+      "home_area": "二十三楼公寓",
+      "connection": "城市小寝室生活细节"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "3,2",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_bar_singer_yan",
+    "name": "软软",
+    "role": "夜市酒吧驻唱",
+    "relationship": 0.18,
+    "trust": 0.18,
+    "pressure": 0.172,
+    "current_state": "软软今晚在城里的灯光、人声和夜市味道里出现了一次。",
+    "recent_story": "二十三楼窗外车水马龙，楼下年轻男女勾着肩走过，热闹和孤单都贴得很近。",
+    "next_possible_events": [
+      "酒吧短合奏",
+      "夜里听见熟悉旋律",
+      "拒绝太吵的邀约"
+    ],
+    "tags": [
+      "night",
+      "music",
+      "bar",
+      "city",
+      "work"
+    ],
+    "metadata": {
+      "home_area": "夜市酒吧街",
+      "connection": "短演出和夜间气氛"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "0,1",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_chef_hao",
+    "name": "郝师傅",
+    "role": "澄桥商场餐厅主厨",
+    "relationship": 0.204,
+    "trust": 0.2,
+    "pressure": 0.07,
+    "current_state": "郝师傅今天提到一顿热饭，语气像是在给平淡日子留个入口。",
+    "recent_story": "弗洛洛不一定会去，但这类邀请会轻轻推高她的消费欲望。",
+    "next_possible_events": [
+      "牛排折扣",
+      "餐厅留座",
+      "送一份热汤"
+    ],
+    "tags": [
+      "mall",
+      "food",
+      "comfort",
+      "city"
+    ],
+    "metadata": {
+      "home_area": "澄桥剧院商场",
+      "connection": "富裕时的舒适消费"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "5,1",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_patron_meng",
+    "name": "孟岚",
+    "role": "剧院赞助人 / 艺术基金联系人",
+    "relationship": 0.124,
+    "trust": 0.14,
+    "pressure": 0.315,
+    "current_state": "孟岚让助理发来一场大师课的资料，条件写得礼貌但不够清楚。",
+    "recent_story": "弗洛洛看了两遍，没有立刻回复。她想听课，但不想被赞助变成一条绳子。",
+    "next_possible_events": [
+      "赞助面谈",
+      "大师课消息",
+      "边界不清导致拒绝"
+    ],
+    "tags": [
+      "network",
+      "study",
+      "city",
+      "concert",
+      "patron"
+    ],
+    "metadata": {
+      "home_area": "剧院圈",
+      "connection": "赞助机会和自由边界"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "4,1",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_copyshop_qiu",
+    "name": "邱姐",
+    "role": "复印装订店老板",
+    "relationship": 0.2,
+    "trust": 0.25,
+    "pressure": 0.068,
+    "current_state": "邱姐今天把一摞装订好的总谱放在柜台边，旁边还压着几页急着校对的手写谱。",
+    "recent_story": "复印机今天卡纸三次，邱姐一边修一边说这种机器和人一样，累了就要停。",
+    "next_possible_events": [
+      "总谱装订延误",
+      "旧谱扫描优惠",
+      "临时校对小活"
+    ],
+    "tags": [
+      "score",
+      "shop",
+      "daily",
+      "city",
+      "work"
+    ],
+    "metadata": {
+      "home_area": "澄桥复印装订店",
+      "connection": "旧谱、合同和短校对工作"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "5,1",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_bus_driver_fan",
+    "name": "范师傅",
+    "role": "南溪巷口公交司机",
+    "relationship": 0.18,
+    "trust": 0.228,
+    "pressure": 0.03,
+    "current_state": "范师傅说晚班车今晚可能提前收，去城里最好别拖到太晚。",
+    "recent_story": "这不是大事，却会影响她今天是走路、省钱，还是直接打车回南溪巷。",
+    "next_possible_events": [
+      "顺路提醒",
+      "雨天晚班车",
+      "车上遇见熟人"
+    ],
+    "tags": [
+      "transport",
+      "daily",
+      "village",
+      "city"
+    ],
+    "metadata": {
+      "home_area": "南溪巷口公交站",
+      "connection": "通勤选择和省钱路线"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "0,3",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_clinic_dr_yu",
+    "name": "余医生",
+    "role": "社区诊所医生",
+    "relationship": 0.16,
+    "trust": 0.28,
+    "pressure": 0.08,
+    "current_state": "南溪社区诊所医生，见过弗洛洛疲劳到手冷的时候还说自己没事。",
+    "recent_story": "社区诊所今天不忙，余医生把常备药盒重新贴了标签。",
+    "next_possible_events": [
+      "提醒休息",
+      "开一点常备药",
+      "看见邻居求助信息"
+    ],
+    "tags": [
+      "neighbor",
+      "village",
+      "clinic",
+      "rest"
+    ],
+    "metadata": {
+      "home_area": "南溪社区诊所",
+      "connection": "疲劳保护和现实身体感"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "0,4",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_bookstall_old_lu",
+    "name": "陆伯",
+    "role": "旧书摊摊主",
+    "relationship": 0.21,
+    "trust": 0.25,
+    "pressure": 0.04,
+    "current_state": "旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。",
+    "recent_story": "旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。",
+    "next_possible_events": [
+      "旧谱上新",
+      "手写批注线索",
+      "便宜但占地方的谱箱"
+    ],
+    "tags": [
+      "score",
+      "daily",
+      "city",
+      "goal",
+      "book"
+    ],
+    "metadata": {
+      "home_area": "旧书摊",
+      "connection": "旧谱收藏和低压艺术消费"
+    },
+    "sub_type": "normal",
+    "movement_type": "fixed",
+    "current_grid": "1,4",
+    "npc_params": {}
+  },
+  {
+    "id": "npc_general_shu",
+    "name": "薯条上将",
+    "role": "花匠 / 花店老板 / 花卉市场经营者",
+    "sub_type": "important",
+    "movement_type": "fixed",
+    "home_grid": "0,4",
+    "owned_buildings": [
+      "bld_flower_shop_main",
+      "bld_flower_field",
+      "bld_flower_greenhouse",
+      "bld_flower_market_stalls"
+    ],
+    "relationship": 0.1,
+    "trust": 0.115,
+    "pressure": 0.2,
+    "current_state": "薯条上将在巷口听到一点城里的消息。",
+    "recent_story": "澄桥剧院商场有活动，去城里不过几里地，远不到需要把日子切成两半。",
+    "next_possible_events": [
+      "赶早市出货",
+      "给新花种换土",
+      "拒绝一个不懂花的大订单",
+      "在花田边发现一株野花"
+    ],
+    "tags": [
+      "shop",
+      "market",
+      "nature",
+      "important",
+      "flower"
+    ],
+    "npc_params": {
+      "allergy_level": 0.3,
+      "daily_sales_target": 200,
+      "flower_stock": 1560
+    },
+    "metadata": {
+      "user_id": "3469548474",
+      "address_names": [
+        "薯条",
+        "薯条老师",
+        "薯条上将"
+      ],
+      "home_area": "花卉园区",
+      "connection": "花店/花田/花市经营者"
+    },
+    "current_grid": "0,4"
+  },
+  {
+    "id": "npc_fish",
+    "name": "鱼",
+    "role": "博物馆标本（风干的鱼）",
+    "sub_type": "important",
+    "movement_type": "passive",
+    "home_grid": "0,0",
+    "current_grid": "0,0",
+    "relationship": 0.0,
+    "trust": 0.0,
+    "pressure": 0.0,
+    "current_state": "在博物馆储藏室的旧标本柜里安静地待着，通风口偶尔有风穿过。",
+    "recent_story": "鱼今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "被风吹到地上",
+      "被黑猫叼走",
+      "被管理员放回原处",
+      "在窗台上晒太阳"
+    ],
+    "tags": [
+      "museum",
+      "specimen",
+      "quiet",
+      "fish",
+      "important"
+    ],
+    "npc_params": {
+      "wind_threshold": 0.6,
+      "cat_move_p": 0.15,
+      "hardness": 1.0,
+      "diary_style": "environment_record"
+    },
+    "metadata": {
+      "user_id": "1084870787",
+      "address_names": [
+        "鱼",
+        "真骨鱼",
+        "鱼老师"
+      ],
+      "home_area": "古镇博物馆储藏室",
+      "connection": "被动存在，环境叙事"
+    }
+  },
+  {
+    "id": "npc_liang",
+    "name": "凉",
+    "role": "自由的大象 / 全城吉祥物",
+    "sub_type": "important",
+    "movement_type": "roaming",
+    "home_grid": "",
+    "current_grid": "2,0",
+    "relationship": 0.0,
+    "trust": 0.0,
+    "pressure": 0.0,
+    "current_state": "今天不知道晃到哪个区域去了。有人说在花田看见了她，有人说在牌坊大道。",
+    "recent_story": "凉今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "踩坏花田",
+      "撞倒围墙",
+      "躺在路中间晒太阳",
+      "追着一只蝴蝶跑",
+      "到河边喝水"
+    ],
+    "tags": [
+      "elephant",
+      "roaming",
+      "important",
+      "free",
+      "auspicious"
+    ],
+    "npc_params": {
+      "move_probability": 0.6,
+      "max_move_steps": 1,
+      "destruct_p": 0.2,
+      "auspicious": true
+    },
+    "metadata": {
+      "user_id": "2689001124",
+      "address_names": [
+        "凉老师",
+        "凉",
+        "凉皇"
+      ],
+      "home_area": "全地图",
+      "connection": "自由移动，被动破坏，居民视为吉祥物"
+    }
+  },
+  {
+    "id": "npc_yumo",
+    "name": "羽墨",
+    "role": "流浪黑猫 / 故事观察者",
+    "sub_type": "important",
+    "movement_type": "roaming",
+    "home_grid": "",
+    "current_grid": "5,3",
+    "relationship": 0.05,
+    "trust": 0.05,
+    "pressure": 0.0,
+    "current_state": "蹲在某个屋顶上，尾巴慢慢地甩着，看下面的世界。",
+    "recent_story": "羽墨今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "观察薯条上将种花",
+      "在博物馆屋顶上晒太阳",
+      "和别的猫打架",
+      "跟在凉后面"
+    ],
+    "tags": [
+      "observer",
+      "cat",
+      "roaming",
+      "important",
+      "fighter"
+    ],
+    "npc_params": {
+      "move_probability": 0.6,
+      "max_move_steps": 2,
+      "observe_random_p": 0.1,
+      "min_gap_days": 3,
+      "fight_power": 0.95
+    },
+    "metadata": {
+      "user_id": "3038545204",
+      "address_names": [
+        "羽墨",
+        "羽墨老师"
+      ],
+      "home_area": "全地图（初始博物馆旁）",
+      "connection": "流浪观察者，猫的视角"
+    }
+  },
+  {
+    "id": "npc_all_night_sleeper",
+    "name": "整宵安眠",
+    "role": "赛马娘 / 中长距离追马跑者",
+    "sub_type": "important",
+    "movement_type": "fixed",
+    "home_grid": "1,5",
+    "owned_buildings": [
+      "bld_racetrack_arch",
+      "bld_racetrack_stands",
+      "bld_racetrack_track",
+      "bld_stable_dorm",
+      "bld_betting_hall"
+    ],
+    "relationship": 0.08,
+    "trust": 0.1,
+    "pressure": 0.15,
+    "current_state": "神鬼二象性中——看昨晚睡得好不好。今天暂时还是神状态。",
+    "recent_story": "整宵安眠今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "晨练时冲刺",
+      "失眠导致鬼状态",
+      "赛后洗澡时哼歌",
+      "和别的马娘聊天"
+    ],
+    "tags": [
+      "uma_musume",
+      "racetrack",
+      "horse",
+      "important",
+      "racer"
+    ],
+    "npc_params": {
+      "sleep_quality": 0.7,
+      "state": "god",
+      "race_distance": "middle_long",
+      "best_style": "closing"
+    },
+    "metadata": {
+      "user_id": "1134063438",
+      "address_names": [
+        "西修老师",
+        "西修",
+        "小茂密"
+      ],
+      "home_area": "赛马场区(2,4宿舍、1,5赛场)",
+      "connection": "赛马娘，神鬼二象性"
+    },
+    "current_grid": "1,5"
+  },
+  {
+    "id": "npc_pigeon_liuxu",
+    "name": "柳絮",
+    "role": "自由白鸽 / 天空巡游者",
+    "sub_type": "important",
+    "movement_type": "roaming",
+    "home_grid": "",
+    "relationship": 0.06,
+    "trust": 0.05,
+    "pressure": 0.01,
+    "current_state": "在古镇上空一圈圈盘旋，偶尔落在某家屋顶上歪头看下面的人。",
+    "recent_story": "柳絮今天也在自己的生活里轻微移动了一步。",
+    "next_possible_events": [
+      "在空中盘旋三圈后落在陌生屋顶",
+      "在民俗广场偷吃别人掉的面包屑",
+      "对着一个看起来很严肃的人拉了一泡",
+      "停在旧书摊的遮雨棚上歪头看陆伯整理书",
+      "飞到赛马城看台上混在鸽群里蹭投食"
+    ],
+    "tags": [
+      "mischief",
+      "sky",
+      "bird",
+      "pigeon",
+      "roaming",
+      "important"
+    ],
+    "npc_params": {
+      "move_probability": 0.45,
+      "max_move_steps": 5,
+      "poop_probability": 0.08,
+      "poop_target_conditions": "不喜欢的人：表情严肃/穿西装/赶路太快/说话大声",
+      "favorite_food": "麦当劳薯条",
+      "favorite_perch": "花棚顶/旧书摊遮雨棚/牌坊顶上/赛马城看台栏杆",
+      "dislikes": "打伞的人、突然鼓掌的人、穿橙色衣服的人"
+    },
+    "metadata": {
+      "user_id": "1527736886",
+      "address_names": [
+        "柳絮",
+        "柳絮老师",
+        "咕咕咕"
+      ],
+      "home_area": "全图巡游",
+      "connection": "天空视角的随机观察者和恶作剧者"
+    },
+    "current_grid": "4,0"
+  }
+]

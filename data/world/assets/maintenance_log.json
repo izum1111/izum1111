@@ -1,0 +1,12 @@
+[
+  {
+    "id": "32bddc6a208d335d",
+    "date": "2026-07-02",
+    "asset_id": "asset_old_piano",
+    "name": "南溪巷旧钢琴",
+    "action": "repair",
+    "condition_delta": 0.18,
+    "cost": 3500.0,
+    "reason": "自动接受机会：送修南溪巷旧钢琴"
+  }
+]

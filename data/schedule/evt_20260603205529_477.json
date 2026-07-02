@@ -1,0 +1,56 @@
+{
+  "event_id": "evt_20260603205529_477",
+  "name": "海边小城独居",
+  "event_type": "travel",
+  "start_date": "2026-06-15",
+  "days": 5,
+  "daily_plans": [
+    {
+      "day": 1,
+      "phase": "preparation",
+      "phase_label": "启程",
+      "description": "没带乐谱。这次只是想走走",
+      "mood": "微暖",
+      "encounter_hint": "火车上对面座位的人在看一本关于频率的书",
+      "thought_hint": "很久没有不带目的地出门了"
+    },
+    {
+      "day": 2,
+      "phase": "conclusion",
+      "phase_label": "离开",
+      "description": "收拾行李的时候发现口袋里多了一个贝壳",
+      "mood": "微暖",
+      "encounter_hint": "旅馆老板娘说下次来可以住那间有阳台的房间",
+      "thought_hint": "海的声音会留在记忆里很久。也许比记忆更久"
+    },
+    {
+      "day": 3,
+      "phase": "exploration",
+      "phase_label": "探索",
+      "description": "在旧灯塔的废墟里坐到天黑",
+      "mood": "孤独",
+      "encounter_hint": "在旧灯塔下遇到一个弹吉他的少年",
+      "thought_hint": "贝壳的纹路像年轮。每一道都是一次潮汐的记忆"
+    },
+    {
+      "day": 4,
+      "phase": "exploration",
+      "phase_label": "探索",
+      "description": "在小巷里找到一家卖海鲜面的小店",
+      "mood": "微暖",
+      "encounter_hint": "渔夫送了一条刚钓上来的鱼",
+      "thought_hint": "海的声音比城市的安静。右眼里的嗡鸣被浪声盖住了，暂时"
+    },
+    {
+      "day": 5,
+      "phase": "exploration",
+      "phase_label": "探索",
+      "description": "沿着海岸线走了很远，直到看不见城镇的灯光",
+      "mood": "好奇",
+      "encounter_hint": "在旧灯塔下遇到一个弹吉他的少年",
+      "thought_hint": "海浪的声音像低音提琴的震音，但比任何乐器都温柔"
+    }
+  ],
+  "notes": "",
+  "auto_generated": true
+}

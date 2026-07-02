@@ -1,0 +1,1582 @@
+[
+  {
+    "id": "lottery_small_win",
+    "kind": "income",
+    "weight": 0.025,
+    "amount": 200.0,
+    "description": "路过马叔小卖部时随手买的彩票中了小奖。",
+    "participants": [],
+    "tags": [
+      "village",
+      "lottery",
+      "money"
+    ]
+  },
+  {
+    "id": "patient_donation",
+    "kind": "expense",
+    "weight": 0.035,
+    "amount": -300.0,
+    "description": "刷手机看到重病患者求助，还是伸了手。",
+    "consequence": "钱少了一点，但心里安静了一点。",
+    "tags": [
+      "donation",
+      "phone",
+      "money"
+    ],
+    "participants": []
+  },
+  {
+    "id": "violin_bumped",
+    "kind": "asset_damage",
+    "weight": 0.012,
+    "amount": -1200.0,
+    "asset_id": "asset_main_violin",
+    "description": "演出后台有人转身太急，琴盒被撞了一下。",
+    "consequence": "她说没事，但那声闷响留在耳朵里。",
+    "tags": [
+      "instrument",
+      "damage",
+      "work"
+    ],
+    "participants": []
+  },
+  {
+    "id": "old_score_found",
+    "kind": "goal_seed",
+    "weight": 0.035,
+    "amount": -120.0,
+    "description": "旧书摊翻到一叠没人要的手写谱，她还是买了下来。",
+    "tags": [
+      "score",
+      "goal",
+      "book"
+    ],
+    "participants": []
+  },
+  {
+    "id": "student_extra_lesson_paid",
+    "kind": "income",
+    "weight": 0.07,
+    "amount": 600.0,
+    "description": "凉临时加了一节课，下课时把课费转了过来。",
+    "consequence": "钱到账很轻，但肩颈沉了一点。",
+    "tags": [
+      "work",
+      "teaching",
+      "student"
+    ],
+    "participants": []
+  },
+  {
+    "id": "private_salon_bonus",
+    "kind": "income",
+    "weight": 0.03,
+    "amount": 1800.0,
+    "description": "私人沙龙结束后，有人额外塞了一只信封，说今晚的返场很值。",
+    "consequence": "她不太喜欢被感谢，但钱放进包里时没有拒绝。",
+    "tags": [
+      "work",
+      "salon",
+      "money"
+    ],
+    "participants": []
+  },
+  {
+    "id": "sheet_music_commission",
+    "kind": "income",
+    "weight": 0.05,
+    "amount": 1100.0,
+    "description": "整理旧谱的委托结清了，对方说字迹难认所以多补了一点。",
+    "tags": [
+      "work",
+      "score"
+    ],
+    "participants": []
+  },
+  {
+    "id": "concert_ticket_temptation",
+    "kind": "expense",
+    "weight": 0.04,
+    "amount": -680.0,
+    "description": "刷到一场很想听的室内乐演出，票价不便宜，但座位还在。",
+    "consequence": "买完票以后她把页面关掉，像关掉一盏太亮的灯。",
+    "tags": [
+      "concert",
+      "desire",
+      "city"
+    ],
+    "participants": []
+  },
+  {
+    "id": "rain_taxi",
+    "kind": "expense",
+    "weight": 0.055,
+    "amount": -75.0,
+    "description": "雨变大了。她没有继续走，伸手拦了一辆出租车。",
+    "tags": [
+      "transport",
+      "rain",
+      "city"
+    ],
+    "participants": []
+  },
+  {
+    "id": "treat_quan_dinner",
+    "kind": "expense",
+    "weight": 0.03,
+    "amount": -360.0,
+    "description": "和泉去餐厅吃饭，最后她付了账。",
+    "consequence": "账单不轻，但泉说好吃的时候，她没有后悔。",
+    "tags": [
+      "friend",
+      "food",
+      "city"
+    ],
+    "participants": []
+  },
+  {
+    "id": "violin_string_change",
+    "kind": "expense",
+    "weight": 0.035,
+    "amount": -260.0,
+    "description": "琴弦已经撑到极限，还是换了新的。",
+    "tags": [
+      "instrument",
+      "repair"
+    ],
+    "participants": []
+  },
+  {
+    "id": "performance_clothes_cleaning",
+    "kind": "expense",
+    "weight": 0.022,
+    "amount": -180.0,
+    "description": "演出服袖口溅了雨水和灰，只好送去清洗。",
+    "tags": [
+      "work",
+      "clothing"
+    ],
+    "participants": []
+  },
+  {
+    "id": "patron_card",
+    "kind": "network",
+    "weight": 0.018,
+    "description": "演出后有人递来名片，说如果她想出国听大师课，可以聊聊资助。",
+    "consequence": "她把名片夹进谱子里，没有立刻答应。",
+    "tags": [
+      "network",
+      "patron",
+      "study"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "annoying_manager",
+    "kind": "network",
+    "weight": 0.016,
+    "description": "一个新的负责人开始用很烦的语气安排排练时间，像在安排机器。",
+    "consequence": "她忽然很清楚：这份活如果变得太蠢，她随时会走。",
+    "tags": [
+      "work",
+      "boundary"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "mall_theatre_short_performance_paid",
+    "kind": "income",
+    "weight": 0.035,
+    "amount": 2600.0,
+    "description": "澄桥剧院商场的小型开幕短演结算了，时间不长，灯光却很刺眼。",
+    "consequence": "报酬不低，但城市商场的热闹让她回家后仍有点发空。",
+    "tags": [
+      "work",
+      "city",
+      "mall",
+      "theatre"
+    ],
+    "participants": []
+  },
+  {
+    "id": "bar_rescue_song_tip",
+    "kind": "income",
+    "weight": 0.025,
+    "amount": 900.0,
+    "description": "夜市酒吧临时救了一首短合奏，软软把小费分给了她。",
+    "consequence": "钱不多，但楼下的鼓点在耳朵里留得太久。",
+    "tags": [
+      "work",
+      "night",
+      "bar"
+    ],
+    "participants": []
+  },
+  {
+    "id": "neighbor_long_table_dinner",
+    "kind": "expense",
+    "weight": 0.045,
+    "amount": -88.0,
+    "description": "晒谷坪长桌又摆起来了，她买了点水果和饮料带过去。",
+    "consequence": "花得不多，但被邻居们轮流打趣了一整晚。",
+    "tags": [
+      "village",
+      "neighbor",
+      "food"
+    ],
+    "participants": []
+  },
+  {
+    "id": "aunt_lin_sends_soup",
+    "kind": "ambient",
+    "weight": 0.05,
+    "description": "林姨端来一碗汤，说只是顺手多做了，连碗都不用急着还。",
+    "consequence": "南溪巷的熟人气让她不用解释自己今天有没有好好吃饭。",
+    "tags": [
+      "village",
+      "neighbor",
+      "food"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "rice_field_walk",
+    "kind": "ambient",
+    "weight": 0.045,
+    "description": "傍晚去小田地看稻谷，水面倒着天色，鞋底沾了一点泥。",
+    "consequence": "账本和日程都离她远了一小段路。",
+    "tags": [
+      "village",
+      "field",
+      "rest"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "lotus_pond_fishing",
+    "kind": "ambient",
+    "weight": 0.04,
+    "description": "谢老头把旧竹竿递给她，让她在小荷塘边坐一会儿。",
+    "consequence": "什么也没钓上来，但她没有觉得这段时间被浪费。",
+    "tags": [
+      "village",
+      "pond",
+      "rest"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "loach_muddy_shoes",
+    "kind": "expense",
+    "weight": 0.03,
+    "amount": -36.0,
+    "description": "孩子们抓泥鳅时把泥点甩到她鞋面上，她路过小卖部买了湿巾和一瓶水。",
+    "consequence": "她本来想板起脸，最后还是被两个孩子笑散了。",
+    "tags": [
+      "village",
+      "children",
+      "pond"
+    ],
+    "participants": []
+  },
+  {
+    "id": "kids_cave_map",
+    "kind": "ambient",
+    "weight": 0.035,
+    "description": "小满和小雨把后山旧洞口画成一张秘密地图，认真邀请她当总指挥。",
+    "consequence": "这件事幼稚得要命，却让她觉得南溪巷很活。",
+    "tags": [
+      "village",
+      "children",
+      "woods"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "school_music_help",
+    "kind": "income",
+    "weight": 0.035,
+    "amount": 450.0,
+    "description": "巷口小学请她做了一节很短的小提琴示范课，孩子们安静得出奇。",
+    "consequence": "钱不多，但她走出教室时听见有人在走廊里学她刚拉过的旋律。",
+    "tags": [
+      "village",
+      "school",
+      "teaching",
+      "work"
+    ],
+    "participants": []
+  },
+  {
+    "id": "city_supermarket_bulk_buy",
+    "kind": "expense",
+    "weight": 0.04,
+    "amount": -230.0,
+    "description": "去澄桥大超市补了米、牛奶、厨房纸和一点临期甜点。",
+    "consequence": "省钱和想让生活舒服一点，在同一个购物车里挤着。",
+    "tags": [
+      "city",
+      "supermarket",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "mall_steak_after_rich_day",
+    "kind": "expense",
+    "weight": 0.025,
+    "amount": -520.0,
+    "description": "余额看起来很安全，她忽然想在澄桥商场吃一顿真正的牛排。",
+    "consequence": "她点单时只犹豫了半秒，像允许自己把今天过得更宽一点。",
+    "tags": [
+      "city",
+      "mall",
+      "food",
+      "wealthy"
+    ],
+    "participants": []
+  },
+  {
+    "id": "city_studio_overnight",
+    "kind": "expense",
+    "weight": 0.035,
+    "amount": -68.0,
+    "description": "下班太晚，她没有赶回南溪巷，在城里二十三楼小寝室过夜，顺手买了热粥和洗漱用品。",
+    "consequence": "窗外车流和楼下夜市都很亮，她站在窗边看了一会儿。",
+    "tags": [
+      "city",
+      "studio",
+      "night"
+    ],
+    "participants": []
+  },
+  {
+    "id": "night_market_noise",
+    "kind": "ambient",
+    "weight": 0.035,
+    "description": "二十三楼下的夜市和酒吧街一直到很晚都没安静，年轻人互相勾着肩从灯里走过。",
+    "consequence": "她隔着玻璃看了一会儿，觉得热闹离自己很近，又没有真的碰到她。",
+    "tags": [
+      "city",
+      "night",
+      "studio"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "village_rain_roof",
+    "kind": "ambient",
+    "weight": 0.04,
+    "description": "南溪巷下了一阵急雨，大宅院瓦檐滴水，院子里的葡萄叶被打得很亮。",
+    "consequence": "雨声把她从手机和账本里拉出来了一会儿。",
+    "tags": [
+      "village",
+      "courtyard",
+      "rain"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "neighbor_borrow_salt",
+    "kind": "ambient",
+    "weight": 0.035,
+    "description": "隔壁来借盐，顺手带走了她门口那袋要丢的旧纸箱。",
+    "consequence": "熟人社会的边界很近，但有时候近得刚刚好。",
+    "tags": [
+      "village",
+      "neighbor",
+      "daily"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "hongmu_violin_page_reopened",
+    "kind": "ambient",
+    "weight": 0.035,
+    "description": "她又打开了红木小提琴的照片，盯了十几秒后把页面关掉。",
+    "consequence": "高价值目标把随手消费压住了一截。",
+    "tags": [
+      "goal",
+      "instrument",
+      "violin"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "mall_theatre_poster",
+    "kind": "ambient",
+    "weight": 0.035,
+    "description": "澄桥剧院商场换了新的演出海报，灯箱亮得像一整面小型舞台。",
+    "consequence": "城市的演出机会离南溪巷只有几里地，并不遥远。",
+    "tags": [
+      "city",
+      "mall",
+      "concert"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "neighbor_basket_exchange",
+    "kind": "ambient",
+    "weight": 0.04,
+    "description": "林姨把一篮青菜放到门口，说谢老头田里摘多了，不拿就蔫了。",
+    "consequence": "这顿饭忽然有了来处，她也少花了一点买菜的钱。",
+    "tags": [
+      "village",
+      "neighbor",
+      "food",
+      "daily"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "pond_child_lost_boot",
+    "kind": "ambient",
+    "weight": 0.028,
+    "description": "小雨在荷塘边丢了一只雨靴，半条巷子的孩子都趴在水边帮忙找。",
+    "consequence": "事情很小，却把下午拖得又慢又吵。她没有真的生气。",
+    "tags": [
+      "village",
+      "children",
+      "pond",
+      "daily"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "cave_flashlight_batteries",
+    "kind": "expense",
+    "weight": 0.025,
+    "amount": -42.0,
+    "description": "孩子们说后山旧洞口太黑，她路过小卖部买了两板电池和一只便宜手电。",
+    "consequence": "她明明说自己不参与，最后还是把手电递给了他们。",
+    "tags": [
+      "village",
+      "children",
+      "woods",
+      "shop"
+    ],
+    "participants": []
+  },
+  {
+    "id": "studio_quiet_keyboard_tryout",
+    "kind": "goal_seed",
+    "weight": 0.022,
+    "amount": 0.0,
+    "description": "二十三楼小寝室隔壁有人夜里练琴，她忽然又去看静音电钢琴的页面。",
+    "consequence": "城市小房间如果能练习，似乎就不只是临时过夜的地方。",
+    "tags": [
+      "city",
+      "studio",
+      "goal",
+      "instrument"
+    ],
+    "participants": []
+  },
+  {
+    "id": "supermarket_imported_cheese",
+    "kind": "expense",
+    "weight": 0.026,
+    "amount": -96.0,
+    "description": "澄桥大超市进口奶酪打折，她站了半分钟，最后还是拿了一小块。",
+    "consequence": "这不像必要消费，但晚上切开时她没有后悔。",
+    "tags": [
+      "city",
+      "supermarket",
+      "food",
+      "comfort"
+    ],
+    "participants": []
+  },
+  {
+    "id": "city_walk_instead_subway",
+    "kind": "ambient",
+    "weight": 0.034,
+    "description": "天气还好，她没有进地铁，沿着河边慢慢走回南溪巷方向。",
+    "consequence": "省下的钱很少，但她需要这一段不被任何人安排的路。",
+    "tags": [
+      "city",
+      "transport",
+      "rest",
+      "frugal"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "rich_day_small_taxi",
+    "kind": "expense",
+    "weight": 0.02,
+    "amount": -118.0,
+    "description": "余额让人安心，她从商场出来后直接打车回南溪巷，没有和雨较劲。",
+    "consequence": "车窗上的雨线让她觉得今天可以稍微对自己好一点。",
+    "tags": [
+      "city",
+      "transport",
+      "rain",
+      "wealthy"
+    ],
+    "participants": []
+  },
+  {
+    "id": "charity_followup_message",
+    "kind": "ambient",
+    "weight": 0.02,
+    "description": "上次捐助的病人家属发来一句很短的感谢，她看完后没有回复。",
+    "consequence": "钱已经花出去了，但那件事没有完全从心里离开。",
+    "tags": [
+      "donation",
+      "phone",
+      "afterglow"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "violin_humidity_care",
+    "kind": "expense",
+    "weight": 0.027,
+    "amount": -140.0,
+    "description": "南溪巷连着下雨，她给琴盒补了干燥剂和一块新的擦琴布。",
+    "consequence": "这笔钱不显眼，却让她晚上合上琴盒时安心了一点。",
+    "tags": [
+      "instrument",
+      "maintenance",
+      "rain"
+    ],
+    "participants": []
+  },
+  {
+    "id": "performance_makeup_missing",
+    "kind": "expense",
+    "weight": 0.018,
+    "amount": -210.0,
+    "description": "演出前发现常用的发夹和淡妆用品不见了，只好在商场临时补一套。",
+    "consequence": "她讨厌这种被小东西逼着消费的感觉。",
+    "tags": [
+      "work",
+      "performance",
+      "mall",
+      "expense"
+    ],
+    "participants": []
+  },
+  {
+    "id": "score_copy_shop_delay",
+    "kind": "expense",
+    "weight": 0.024,
+    "amount": -58.0,
+    "description": "复印店把谱子装订慢了，她多等了二十分钟，又买了一杯热饮。",
+    "consequence": "热饮的甜味压住了一点烦躁，但没有压住时间被浪费的感觉。",
+    "tags": [
+      "score",
+      "city",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "short_rehearsal_cash_paid",
+    "kind": "income",
+    "weight": 0.026,
+    "amount": 1200.0,
+    "description": "城东小音乐厅一场短排练临时结了现金，说下次还想请她来。",
+    "consequence": "她把钱放进钱包，却没有答应下次一定来。",
+    "tags": [
+      "work",
+      "concert",
+      "income",
+      "boundary"
+    ],
+    "participants": []
+  },
+  {
+    "id": "school_parent_thank_you",
+    "kind": "ambient",
+    "weight": 0.025,
+    "description": "巷口小学有家长在路上认出她，认真说孩子回家后一直在哼那段旋律。",
+    "consequence": "这类感谢没有钱，却会让她短暂地不那么想逃开人群。",
+    "tags": [
+      "school",
+      "children",
+      "village",
+      "teaching"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "late_bar_noise_sleep_loss",
+    "kind": "ambient",
+    "weight": 0.024,
+    "description": "楼下酒吧散场太晚，二十三楼窗户关紧了还是能听见笑声和鼓点。",
+    "consequence": "第二天醒来时她会更想把安排排得松一点。",
+    "tags": [
+      "city",
+      "night",
+      "studio",
+      "fatigue"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "patron_invites_open_rehearsal",
+    "kind": "network",
+    "weight": 0.014,
+    "description": "孟岚发来一张公开排练邀请，说只是去听，不谈资助也不谈条件。",
+    "consequence": "这次邀请比名片轻一点，但仍然带着剧院圈的气味。",
+    "tags": [
+      "patron",
+      "network",
+      "concert",
+      "city"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "manager_contract_pressure",
+    "kind": "network",
+    "weight": 0.012,
+    "description": "有人拿来一份长期合作协议，时间排得太满，语气却像这是一种优待。",
+    "consequence": "她看完第一页就知道，自己不该把自由签出去。",
+    "tags": [
+      "work",
+      "boundary",
+      "contract"
+    ],
+    "participants": [],
+    "amount": 0.0
+  },
+  {
+    "id": "lottery_small_win_v2",
+    "kind": "income",
+    "weight": 0.02,
+    "amount": 100.0,
+    "description": "马叔说今天彩票有人中了小奖，弗洛洛看了一眼自己的票，差一个数字。",
+    "tags": [
+      "village",
+      "lottery",
+      "money"
+    ],
+    "participants": []
+  },
+  {
+    "id": "street_perform_tip",
+    "kind": "income",
+    "weight": 0.015,
+    "amount": 350.0,
+    "description": "路过城东广场有人在街头演奏，她站了一会儿，对方递过来琴盒里分了几张零钱说是刚才那段和声接得好。",
+    "tags": [
+      "city",
+      "music",
+      "work",
+      "money"
+    ],
+    "participants": []
+  },
+  {
+    "id": "old_score_sold",
+    "kind": "income",
+    "weight": 0.012,
+    "amount": 250.0,
+    "description": "陆伯说有人想收一本旧谱，问她手里有没有想出手的。她翻出一本很少用的，卖了。",
+    "tags": [
+      "city",
+      "score",
+      "book",
+      "money",
+      "npc_bookstall_old_lu"
+    ],
+    "participants": []
+  },
+  {
+    "id": "impulse_concert_ticket",
+    "kind": "expense",
+    "weight": 0.025,
+    "amount": -680.0,
+    "description": "刷到一场很想听的室内乐演出。票价不便宜但座位还在。她犹豫了一下还是买了。",
+    "tags": [
+      "city",
+      "concert",
+      "desire",
+      "entertainment"
+    ],
+    "participants": []
+  },
+  {
+    "id": "instrument_string_break",
+    "kind": "expense",
+    "weight": 0.018,
+    "amount": -320.0,
+    "description": "E弦断了。不是弹断的是换季的时候自己松的。去旧琴坊买了一根新的。",
+    "tags": [
+      "instrument",
+      "violin",
+      "maintenance",
+      "npc_luthier_shen"
+    ],
+    "participants": []
+  },
+  {
+    "id": "sheet_music_bought",
+    "kind": "expense",
+    "weight": 0.03,
+    "amount": -85.0,
+    "description": "在旧书摊翻到一本带手写批注的谱子，翻了两个来回还是买了下来。",
+    "tags": [
+      "city",
+      "score",
+      "book",
+      "art",
+      "npc_bookstall_old_lu"
+    ],
+    "participants": []
+  },
+  {
+    "id": "plants_new_pot",
+    "kind": "expense",
+    "weight": 0.01,
+    "amount": -65.0,
+    "description": "路过花市给窗台那盆彼岸花换了一个新盆。旧的裂了一道缝她看了好几天了。",
+    "tags": [
+      "home",
+      "plants",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "medicine_refill",
+    "kind": "expense",
+    "weight": 0.015,
+    "amount": -120.0,
+    "description": "去余医生那里开了点常备药顺便量了血压。余医生说还好但别熬夜。",
+    "tags": [
+      "clinic",
+      "health",
+      "daily",
+      "npc_clinic_dr_yu"
+    ],
+    "participants": []
+  },
+  {
+    "id": "print_score_binding",
+    "kind": "expense",
+    "weight": 0.02,
+    "amount": -45.0,
+    "description": "去邱姐那里装订了一份新总谱。邱姐说最近纸涨价了但没多收她的。",
+    "tags": [
+      "city",
+      "score",
+      "work",
+      "npc_copyshop_qiu"
+    ],
+    "participants": []
+  },
+  {
+    "id": "violin_bow_hair",
+    "kind": "asset_damage",
+    "weight": 0.015,
+    "amount": -400.0,
+    "description": "琴弓的毛松了几根拉起来不太顺手。该去找真骨鱼换了。",
+    "consequence": "她用手指拨了拨剩下的弓毛心想还能撑一周。",
+    "tags": [
+      "instrument",
+      "maintenance",
+      "npc_luthier_shen"
+    ],
+    "participants": []
+  },
+  {
+    "id": "sheet_music_wet",
+    "kind": "asset_damage",
+    "weight": 0.01,
+    "amount": -30.0,
+    "description": "下雨窗户没关严窗台上几张旧谱湿了一角。她赶紧擦干用书压平。",
+    "consequence": "谱子干了之后边沿有点皱但还能用。她反而觉得这样更像自己的谱了。",
+    "tags": [
+      "home",
+      "score",
+      "weather"
+    ],
+    "participants": []
+  },
+  {
+    "id": "friend_masterclass_tip",
+    "kind": "goal_seed",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "泉发来一条链接说某个大师课在招生问她想不想看。她点开看了关掉又点开看了一次。",
+    "tags": [
+      "goal",
+      "study",
+      "quan",
+      "npc_quan"
+    ],
+    "participants": []
+  },
+  {
+    "id": "new_violin_case_ad",
+    "kind": "goal_seed",
+    "weight": 0.02,
+    "amount": -1500.0,
+    "description": "看到一个新琴盒的广告轻便防水。她现在的那个用了好几年搭扣有点松了。",
+    "tags": [
+      "instrument",
+      "goal",
+      "shopping"
+    ],
+    "participants": []
+  },
+  {
+    "id": "city_studio_upgrade",
+    "kind": "goal_seed",
+    "weight": 0.015,
+    "amount": -3000.0,
+    "description": "二十三楼小寝室的椅子坐得腰不舒服她开始想是不是该换一把好一点的。",
+    "tags": [
+      "city",
+      "home",
+      "goal",
+      "comfort"
+    ],
+    "participants": []
+  },
+  {
+    "id": "concert_trip_idea",
+    "kind": "goal_seed",
+    "weight": 0.018,
+    "amount": 0.0,
+    "description": "刷到邻城一场室内乐演出曲目很好。她算了算路费和票钱在页面上停了一会儿。",
+    "tags": [
+      "city",
+      "concert",
+      "goal",
+      "travel"
+    ],
+    "participants": []
+  },
+  {
+    "id": "old_classmate_message",
+    "kind": "network",
+    "weight": 0.02,
+    "amount": 0.0,
+    "description": "很久没联系的同学发了一条消息问她还拉不拉琴。她回了一个字：嗯。",
+    "consequence": "那条消息让她想了一会儿过去的事情但没有很久。",
+    "tags": [
+      "network",
+      "memory",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "new_student_inquiry",
+    "kind": "network",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "有人通过琴房问到她的联系方式说想给孩子找一个小提琴老师。她没立刻回。",
+    "consequence": "她把那条消息放在已读里等想清楚了再说。",
+    "tags": [
+      "work",
+      "teaching",
+      "network"
+    ],
+    "participants": []
+  },
+  {
+    "id": "concert_invite_from_chen",
+    "kind": "network",
+    "weight": 0.018,
+    "amount": 0.0,
+    "description": "陈理人问月底有没有空留一场曲目是她喜欢的。",
+    "consequence": "她说了考虑一下然后真的在考虑。",
+    "tags": [
+      "work",
+      "concert",
+      "network",
+      "npc_music_hall_chen"
+    ],
+    "participants": []
+  },
+  {
+    "id": "street_cat_sitting",
+    "kind": "ambient",
+    "weight": 0.04,
+    "amount": 0.0,
+    "description": "巷口有一只猫蹲在墙头看过来。她站了一会儿猫先走了。",
+    "tags": [
+      "village",
+      "daily",
+      "life"
+    ],
+    "participants": []
+  },
+  {
+    "id": "evening_sunset_quiet",
+    "kind": "ambient",
+    "weight": 0.035,
+    "amount": 0.0,
+    "description": "傍晚的云好看得不真实。她站在院子里看了很久直到蚊子开始咬她。",
+    "tags": [
+      "village",
+      "daily",
+      "rest"
+    ],
+    "participants": []
+  },
+  {
+    "id": "neighbor_radio_music",
+    "kind": "ambient",
+    "weight": 0.03,
+    "amount": 0.0,
+    "description": "不知道谁家在放一首老歌旋律从巷子那头飘过来。她听了一会儿没想起来歌名。",
+    "tags": [
+      "village",
+      "music",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "library_quiet_hour",
+    "kind": "ambient",
+    "weight": 0.02,
+    "amount": 0.0,
+    "description": "路过社区阅览室时里面很安静她站在门口看了一眼就走了进去翻了翻旧杂志。",
+    "tags": [
+      "village",
+      "daily",
+      "rest"
+    ],
+    "participants": []
+  },
+  {
+    "id": "night_stroll_after_rain",
+    "kind": "ambient",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "雨后巷子里有一股干净的气味她走了一段路没有目的地。",
+    "tags": [
+      "village",
+      "night",
+      "rest",
+      "weather"
+    ],
+    "participants": []
+  },
+  {
+    "id": "phone_old_photo",
+    "kind": "ambient",
+    "weight": 0.02,
+    "amount": 0.0,
+    "description": "手机相册推送了一张去年的照片。她看了一下日期原来已经过了一年了。",
+    "tags": [
+      "daily",
+      "memory"
+    ],
+    "participants": []
+  },
+  {
+    "id": "rain_day_indoor_practice",
+    "kind": "ambient",
+    "weight": 0.03,
+    "amount": 0.0,
+    "description": "雨天不适合出门。她索性练了一下午琴直到手指酸了才停下来。",
+    "tags": [
+      "weather",
+      "practice",
+      "home",
+      "music"
+    ],
+    "participants": []
+  },
+  {
+    "id": "hot_day_lazy",
+    "kind": "ambient",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "太热了风扇吹出来的风都是暖的。她什么也不想做躺在竹椅上听蝉鸣。",
+    "consequence": "一个下午就这么没了。她觉得也不算浪费。",
+    "tags": [
+      "weather",
+      "summer",
+      "rest",
+      "village"
+    ],
+    "participants": []
+  },
+  {
+    "id": "cold_morning_slow_start",
+    "kind": "ambient",
+    "weight": 0.02,
+    "amount": 0.0,
+    "description": "天冷被子外面和里面是两个世界。她多赖了二十分钟才起来烧水。",
+    "tags": [
+      "weather",
+      "winter",
+      "home",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "wind_knocked_plants",
+    "kind": "ambient",
+    "weight": 0.015,
+    "amount": 0.0,
+    "description": "风把窗台的一盆花吹倒了。土撒了一地她蹲在那里收拾了很久。",
+    "consequence": "花没事但盆裂了一道口。她用胶带缠了一下继续用。",
+    "tags": [
+      "weather",
+      "home",
+      "plants",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "foggy_lane_walk",
+    "kind": "ambient",
+    "weight": 0.015,
+    "amount": 0.0,
+    "description": "雾很大巷子看起来不像平时的巷子。她在门口站了一会儿决定今天不走远了。",
+    "tags": [
+      "weather",
+      "village",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "spring_blossom_seen",
+    "kind": "ambient",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "路边的花开了。不是什么名贵的花但开得很好。她停下来看了几秒。",
+    "tags": [
+      "season",
+      "spring",
+      "daily",
+      "rest"
+    ],
+    "participants": []
+  },
+  {
+    "id": "autumn_leave_crunch",
+    "kind": "ambient",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "巷子里落了一地叶子踩上去的声音很好听。她故意多踩了几步。",
+    "tags": [
+      "season",
+      "autumn",
+      "village",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "summer_evening_cool",
+    "kind": "ambient",
+    "weight": 0.03,
+    "amount": 0.0,
+    "description": "傍晚终于凉快了一点她搬了椅子坐在院子里什么也没做直到天完全黑下来。",
+    "tags": [
+      "season",
+      "summer",
+      "rest",
+      "home"
+    ],
+    "participants": []
+  },
+  {
+    "id": "winter_first_cold_day",
+    "kind": "ambient",
+    "weight": 0.02,
+    "amount": -15.0,
+    "description": "入冬以来最冷的一天。她翻出厚衣服泡了一杯热茶决定今天不出门了。",
+    "tags": [
+      "season",
+      "winter",
+      "home",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "aunt_lin_soup_delivered",
+    "kind": "ambient",
+    "weight": 0.03,
+    "amount": 0.0,
+    "description": "林姨端了一碗汤过来。没说什么特别的话放下就走了。碗底压了一片薄荷叶。",
+    "consequence": "汤很好喝。她把碗洗干净想着明天还的时候要说声谢谢。",
+    "tags": [
+      "village",
+      "food",
+      "neighbor",
+      "npc_aunt_lin"
+    ],
+    "participants": []
+  },
+  {
+    "id": "zhao_field_harvest_note",
+    "kind": "ambient",
+    "weight": 0.018,
+    "amount": 0.0,
+    "description": "谢老头说今年的稻谷长得不错。语气像是在说一件和自己关系不大的事。",
+    "tags": [
+      "village",
+      "field",
+      "daily",
+      "npc_grandpa_zhao"
+    ],
+    "participants": []
+  },
+  {
+    "id": "kids_frog_hunt",
+    "kind": "ambient",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "小满和小雨在荷塘边抓青蛙弄了一身泥。看到弗洛洛经过兴奋地举着桶给她看。",
+    "tags": [
+      "village",
+      "children",
+      "pond",
+      "daily",
+      "npc_twins_xiaoman_xiaoyu"
+    ],
+    "participants": []
+  },
+  {
+    "id": "he_school_choir",
+    "kind": "ambient",
+    "weight": 0.02,
+    "amount": 0.0,
+    "description": "路过巷口小学时听到孩子们在排合唱江尽老师的声音从窗口传出来。",
+    "tags": [
+      "village",
+      "school",
+      "music",
+      "daily",
+      "npc_teacher_he"
+    ],
+    "participants": []
+  },
+  {
+    "id": "ma_store_news",
+    "kind": "ambient",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "马叔说澄桥商场最近在搞活动。她问什么活动他说不清楚反正有活动。",
+    "tags": [
+      "village",
+      "shop",
+      "daily",
+      "npc_uncle_ma"
+    ],
+    "participants": []
+  },
+  {
+    "id": "yaoyao_night_market_tip",
+    "kind": "ambient",
+    "weight": 0.02,
+    "amount": -45.0,
+    "description": "瑶瑶发来一条消息说夜市新开了一家烤串摊很好吃。她晚上正好在附近就去了。",
+    "tags": [
+      "city",
+      "night",
+      "food",
+      "daily",
+      "npc_cousin_yaoyao"
+    ],
+    "participants": []
+  },
+  {
+    "id": "yan_bar_heard_from_street",
+    "kind": "ambient",
+    "weight": 0.02,
+    "amount": 0.0,
+    "description": "从二十三楼下楼扔垃圾时听到软软在唱一首慢歌。她在楼梯间站了一会儿等那首歌结束才走出去。",
+    "tags": [
+      "city",
+      "night",
+      "music",
+      "daily",
+      "npc_bar_singer_yan"
+    ],
+    "participants": []
+  },
+  {
+    "id": "lu_bookstall_new_arrival",
+    "kind": "ambient",
+    "weight": 0.025,
+    "amount": -35.0,
+    "description": "陆伯说新到了一批旧谱。她翻了翻带了一本回来不贵但觉得捡到了好东西。",
+    "tags": [
+      "city",
+      "score",
+      "book",
+      "daily",
+      "npc_bookstall_old_lu"
+    ],
+    "participants": []
+  },
+  {
+    "id": "yu_clinic_reminder",
+    "kind": "ambient",
+    "weight": 0.015,
+    "amount": 0.0,
+    "description": "在路上遇到余医生。余医生看了她一眼说：最近又熬夜了吧。她没法反驳。",
+    "tags": [
+      "village",
+      "clinic",
+      "health",
+      "daily",
+      "npc_clinic_dr_yu"
+    ],
+    "participants": []
+  },
+  {
+    "id": "quan_dinner_invite",
+    "kind": "social",
+    "weight": 0.03,
+    "amount": -120.0,
+    "description": "泉问晚上要不要一起吃饭。她想了想今天没什么事就答应了。",
+    "consequence": "一顿饭吃了两个小时。回来看手机泉发了一张她低头吃东西的照片。丑但是没删。",
+    "tags": [
+      "city",
+      "food",
+      "friend",
+      "social",
+      "npc_quan"
+    ],
+    "participants": []
+  },
+  {
+    "id": "quan_ride_offer",
+    "kind": "social",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "泉正好要经过南溪巷问要不要顺路带她回去。她上了车一路没怎么说话但也不尴尬。",
+    "tags": [
+      "city",
+      "village",
+      "transport",
+      "friend",
+      "npc_quan"
+    ],
+    "participants": []
+  },
+  {
+    "id": "neighbor_yard_dinner",
+    "kind": "social",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "晒谷坪又在摆长桌饭了。有人喊她来她端了碗过去坐了一会儿被林姨塞了好几样菜。",
+    "tags": [
+      "village",
+      "food",
+      "social",
+      "neighbor"
+    ],
+    "participants": []
+  },
+  {
+    "id": "quiet_evening_alone",
+    "kind": "social",
+    "weight": 0.03,
+    "amount": 0.0,
+    "description": "晚上没有安排。她把灯调暗听了一会儿之前排练的录音快进了一些倒回去听了一些。",
+    "tags": [
+      "home",
+      "music",
+      "rest",
+      "alone"
+    ],
+    "participants": []
+  },
+  {
+    "id": "impulse_phone_scroll",
+    "kind": "social",
+    "weight": 0.035,
+    "amount": 0.0,
+    "description": "睡前刷手机刷到一个乐队的现场视频又刷到一个讲怎么省钱的帖子又刷到一只狗。最后忘了为什么要打开手机。",
+    "tags": [
+      "daily",
+      "phone",
+      "night"
+    ],
+    "participants": []
+  },
+  {
+    "id": "tired_eyes_after_practice",
+    "kind": "health",
+    "weight": 0.03,
+    "amount": 0.0,
+    "description": "练琴太久右眼开始有点疼。她闭了一会儿眼用头发遮了一下没有找眼药水。",
+    "tags": [
+      "health",
+      "practice",
+      "eye",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "neck_stiff_after_rehearsal",
+    "kind": "health",
+    "weight": 0.025,
+    "amount": -45.0,
+    "description": "排练完脖子僵了转头的时候有一块地方扯着疼。她在药店买了一贴膏药。",
+    "tags": [
+      "health",
+      "work",
+      "practice",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "good_sleep_after_long_day",
+    "kind": "health",
+    "weight": 0.02,
+    "amount": 0.0,
+    "description": "今天很累但躺下来之后没有失眠。她记得最后一个念头是明天没有排练然后就睡着了。",
+    "tags": [
+      "health",
+      "rest",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "student_test_anxiety",
+    "kind": "work",
+    "weight": 0.02,
+    "amount": 0.0,
+    "description": "凉发了一条消息说考试曲目有一段还是过不去。弗洛洛回了一条：明天来琴房。",
+    "consequence": "她答应了之后有点后悔但也没有真的后悔。",
+    "tags": [
+      "work",
+      "teaching",
+      "student",
+      "piano",
+      "npc_student_nanxi"
+    ],
+    "participants": []
+  },
+  {
+    "id": "last_minute_substitute",
+    "kind": "work",
+    "weight": 0.018,
+    "amount": 2500.0,
+    "description": "陈理人打来电话说晚上替班的人临时来不了了问弗洛洛能不能上。她沉默了三秒说好。",
+    "consequence": "挂掉电话她就后悔了。但晚上上台之后又觉得还好接了。",
+    "tags": [
+      "work",
+      "concert",
+      "conducting",
+      "npc_music_hall_chen"
+    ],
+    "participants": []
+  },
+  {
+    "id": "copy_shop_proofread",
+    "kind": "work",
+    "weight": 0.015,
+    "amount": 180.0,
+    "description": "邱姐问能不能帮忙赶一份急件有人在演出前要加印总谱。弗洛洛帮忙校了一页错音。",
+    "tags": [
+      "work",
+      "score",
+      "city",
+      "npc_copyshop_qiu"
+    ],
+    "participants": []
+  },
+  {
+    "id": "mall_new_exhibition",
+    "kind": "ambient",
+    "weight": 0.018,
+    "amount": 0.0,
+    "description": "澄桥商场大厅在办一个小型画展。她路过时看了几幅有一幅的配色让她站了一会儿。",
+    "tags": [
+      "city",
+      "art",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "bus_route_changed",
+    "kind": "ambient",
+    "weight": 0.015,
+    "amount": 0.0,
+    "description": "南溪巷到澄桥的公交改了一段路线多了两站。范师傅说习惯了就好。",
+    "tags": [
+      "city",
+      "village",
+      "transport",
+      "daily",
+      "npc_bus_driver_fan"
+    ],
+    "participants": []
+  },
+  {
+    "id": "night_market_new_dessert",
+    "kind": "ambient",
+    "weight": 0.02,
+    "amount": -25.0,
+    "description": "楼下夜市新开了一个卖糖水的摊位。她犹豫了两天今天终于去买了一杯。好喝。",
+    "tags": [
+      "city",
+      "night",
+      "food",
+      "daily"
+    ],
+    "participants": []
+  },
+  {
+    "id": "bailout_aunt_lin_vegetables",
+    "kind": "income",
+    "weight": 0.045,
+    "amount": 350.0,
+    "description": "林姨送了一袋自家种的菜和一盒鸡蛋，说'最近菜多，吃不完'。",
+    "consequence": "袋子很重，她提着爬楼的时候才想起林姨家的菜地其实没多大。",
+    "tags": [
+      "village",
+      "neighbor",
+      "gift",
+      "bailout"
+    ],
+    "metadata": {
+      "gift_source": "npc_aunt_lin",
+      "bailout": true
+    },
+    "participants": [
+      "npc_aunt_lin"
+    ]
+  },
+  {
+    "id": "bailout_quan_transfer",
+    "kind": "income",
+    "weight": 0.04,
+    "amount": 600.0,
+    "description": "泉转了一笔钱过来，备注写'上次说好的演出分成'，其实没有分成这回事。",
+    "consequence": "她想退回去，但手指停在屏幕上很久，最后按了收款。",
+    "tags": [
+      "friend",
+      "money",
+      "gift",
+      "bailout"
+    ],
+    "metadata": {
+      "gift_source": "npc_quan",
+      "bailout": true
+    },
+    "participants": [
+      "npc_quan"
+    ]
+  },
+  {
+    "id": "bailout_ma_red_envelope",
+    "kind": "income",
+    "weight": 0.035,
+    "amount": 400.0,
+    "description": "马叔说'你上次帮我整理的那批谱子，我再补你点'，硬塞了一个红包。",
+    "consequence": "红包的厚度不算大，但马叔塞的时候用了两只手。",
+    "tags": [
+      "village",
+      "neighbor",
+      "gift",
+      "bailout"
+    ],
+    "metadata": {
+      "gift_source": "npc_uncle_ma",
+      "bailout": true
+    },
+    "participants": [
+      "npc_uncle_ma"
+    ]
+  },
+  {
+    "id": "bailout_zhao_fish",
+    "kind": "income",
+    "weight": 0.03,
+    "amount": 250.0,
+    "description": "谢老头说'我家那鱼塘今年还行，你拿点去'，给了几条鱼和一小袋米。",
+    "consequence": "鱼还活着，在塑料袋里偶尔摆一下尾巴。她觉得自己和这条鱼有点像。",
+    "tags": [
+      "village",
+      "neighbor",
+      "gift",
+      "bailout"
+    ],
+    "metadata": {
+      "gift_source": "npc_grandpa_zhao",
+      "bailout": true
+    },
+    "participants": [
+      "npc_grandpa_zhao"
+    ]
+  },
+  {
+    "id": "bailout_teacher_card",
+    "kind": "income",
+    "weight": 0.03,
+    "amount": 300.0,
+    "description": "何老师放了一张购物卡在你桌上，背面写着'教研组多的'。",
+    "consequence": "教研组有没有多的卡她不关心，但何老师的字还是一如既往的横不平竖不直。",
+    "tags": [
+      "school",
+      "teaching",
+      "gift",
+      "bailout"
+    ],
+    "metadata": {
+      "gift_source": "npc_teacher_he",
+      "bailout": true
+    },
+    "participants": [
+      "npc_teacher_he"
+    ]
+  },
+  {
+    "id": "bailout_shen_violin",
+    "kind": "ambient",
+    "weight": 0.025,
+    "amount": 0.0,
+    "description": "段宏说'这把琴你先用着，不收钱'——你知道他其实可以收。他说这话的时候在擦桌角一块已经擦得很干净的桌面。",
+    "consequence": "她没有说谢谢。她知道这两个字说出来，他就真的不会收钱了。",
+    "tags": [
+      "instrument",
+      "craft",
+      "gift",
+      "bailout"
+    ],
+    "metadata": {
+      "gift_source": "npc_luthier_shen",
+      "bailout": true
+    },
+    "participants": [
+      "npc_luthier_shen"
+    ]
+  }
+]

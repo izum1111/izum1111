@@ -1,0 +1,1 @@
+{"id": "324b5c975836e407", "date": "2026-07-03", "kind": "npc_daily_story", "title": "陆伯 的日常变化", "text": "旧书摊摊主，知道哪些旧谱是真没人要，哪些是懂的人才会翻第二遍。 旧书摊今天把防雨布压得很低，陆伯说潮气会让纸页先想起过去。", "tags": ["score", "daily", "city", "goal", "npc", "book"], "refs": {"npc_id": "npc_bookstall_old_lu"}, "importance": 0.38, "scope": "npc:npc_bookstall_old_lu"}
