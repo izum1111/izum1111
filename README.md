@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 弗洛洛生活模拟插件 (phrolova_life_sim)
 
 ---
