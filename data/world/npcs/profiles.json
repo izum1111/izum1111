@@ -5,12 +5,12 @@
     "role": "青梅竹马 / 重要朋友",
     "tags": [
       "quan",
-      "music",
-      "food",
-      "daily",
       "childhood_friend",
+      "daily",
+      "music",
       "important",
       "city",
+      "food",
       "friend"
     ],
     "relationship": 0.896,
@@ -68,10 +68,10 @@
     "role": "邻居学生 / 钢琴课学生",
     "tags": [
       "piano",
-      "neighbor",
-      "student",
       "school",
-      "work"
+      "work",
+      "student",
+      "neighbor"
     ],
     "relationship": 0.42,
     "trust": 0.492,
@@ -122,9 +122,9 @@
     "role": "制琴师",
     "tags": [
       "instrument",
-      "violin",
       "shop",
-      "goal"
+      "goal",
+      "violin"
     ],
     "relationship": 0.18,
     "trust": 0.235,
@@ -175,9 +175,9 @@
     "role": "城东小音乐厅负责人",
     "tags": [
       "network",
+      "work",
       "city",
-      "concert",
-      "work"
+      "concert"
     ],
     "relationship": 0.34,
     "trust": 0.37,
@@ -226,10 +226,10 @@
     "name": "林姨",
     "role": "隔壁婶婶 / 邻里饭桌组织者",
     "tags": [
-      "neighbor",
-      "food",
+      "village",
       "daily",
-      "village"
+      "food",
+      "neighbor"
     ],
     "relationship": 0.554,
     "trust": 0.46,
@@ -279,11 +279,11 @@
     "name": "谢老头",
     "role": "小田地照看人 / 钓鱼老手",
     "tags": [
-      "field",
-      "neighbor",
+      "rest",
       "village",
+      "field",
       "pond",
-      "rest"
+      "neighbor"
     ],
     "relationship": 0.39,
     "trust": 0.454,
@@ -329,11 +329,11 @@
     "name": "小满和小雨",
     "role": "巷子里的孩子 / 探险发起人",
     "tags": [
-      "woods",
-      "children",
       "school",
       "village",
-      "pond"
+      "pond",
+      "children",
+      "woods"
     ],
     "relationship": 0.34,
     "trust": 0.334,
@@ -382,11 +382,11 @@
     "name": "江尽老师",
     "role": "巷口小学音乐老师",
     "tags": [
-      "teaching",
-      "children",
       "school",
       "village",
-      "work"
+      "teaching",
+      "work",
+      "children"
     ],
     "relationship": 0.31,
     "trust": 0.324,
@@ -435,11 +435,11 @@
     "name": "马叔",
     "role": "小卖部老板 / 偶尔载人去城里",
     "tags": [
-      "lottery",
       "shop",
-      "neighbor",
+      "village",
       "transport",
-      "village"
+      "lottery",
+      "neighbor"
     ],
     "relationship": 0.35,
     "trust": 0.34,
@@ -488,11 +488,11 @@
     "name": "瑶瑶",
     "role": "年轻邻居 / 城里夜市熟人",
     "tags": [
-      "mall",
       "night",
-      "neighbor",
+      "city",
+      "mall",
       "food",
-      "city"
+      "neighbor"
     ],
     "relationship": 0.324,
     "trust": 0.26,
@@ -540,9 +540,9 @@
     "name": "罗叔",
     "role": "二十三楼公寓保安",
     "tags": [
+      "daily",
       "studio",
       "night",
-      "daily",
       "city"
     ],
     "relationship": 0.236,
@@ -589,11 +589,11 @@
     "name": "软软",
     "role": "夜市酒吧驻唱",
     "tags": [
-      "night",
-      "music",
       "bar",
-      "city",
-      "work"
+      "music",
+      "night",
+      "work",
+      "city"
     ],
     "relationship": 0.18,
     "trust": 0.18,
@@ -642,10 +642,10 @@
     "name": "郝师傅",
     "role": "澄桥商场餐厅主厨",
     "tags": [
-      "mall",
-      "food",
       "comfort",
-      "city"
+      "city",
+      "mall",
+      "food"
     ],
     "relationship": 0.204,
     "trust": 0.2,
@@ -693,10 +693,10 @@
     "role": "剧院赞助人 / 艺术基金联系人",
     "tags": [
       "network",
-      "study",
+      "patron",
       "city",
       "concert",
-      "patron"
+      "study"
     ],
     "relationship": 0.124,
     "trust": 0.14,
@@ -744,11 +744,11 @@
     "name": "邱姐",
     "role": "复印装订店老板",
     "tags": [
-      "score",
       "shop",
       "daily",
+      "work",
       "city",
-      "work"
+      "score"
     ],
     "relationship": 0.2,
     "trust": 0.25,
@@ -796,9 +796,9 @@
     "name": "范师傅",
     "role": "南溪巷口公交司机",
     "tags": [
-      "transport",
       "daily",
       "village",
+      "transport",
       "city"
     ],
     "relationship": 0.18,
@@ -846,10 +846,10 @@
     "name": "余医生",
     "role": "社区诊所医生",
     "tags": [
-      "neighbor",
+      "rest",
       "village",
       "clinic",
-      "rest"
+      "neighbor"
     ],
     "relationship": 0.16,
     "trust": 0.28,
@@ -897,11 +897,11 @@
     "name": "陆伯",
     "role": "旧书摊摊主",
     "tags": [
-      "score",
       "daily",
-      "city",
       "goal",
-      "book"
+      "book",
+      "city",
+      "score"
     ],
     "relationship": 0.21,
     "trust": 0.25,
@@ -950,9 +950,9 @@
     "role": "花匠 / 花店老板 / 花卉市场经营者",
     "tags": [
       "shop",
-      "market",
-      "nature",
       "important",
+      "nature",
+      "market",
       "flower"
     ],
     "relationship": 0.1,
@@ -988,11 +988,11 @@
     "name": "鱼",
     "role": "博物馆标本（风干的鱼）",
     "tags": [
-      "museum",
-      "specimen",
       "quiet",
+      "important",
+      "museum",
       "fish",
-      "important"
+      "specimen"
     ],
     "relationship": 0.0,
     "trust": 0.0,
@@ -1027,10 +1027,10 @@
     "name": "凉",
     "role": "自由的大象 / 全城吉祥物",
     "tags": [
+      "free",
+      "important",
       "elephant",
       "roaming",
-      "important",
-      "free",
       "auspicious"
     ],
     "relationship": 0.0,
@@ -1069,9 +1069,9 @@
     "tags": [
       "observer",
       "cat",
-      "roaming",
+      "fighter",
       "important",
-      "fighter"
+      "roaming"
     ],
     "relationship": 0.05,
     "trust": 0.05,
@@ -1106,10 +1106,10 @@
     "role": "赛马娘 / 中长距离追马跑者",
     "tags": [
       "uma_musume",
-      "racetrack",
-      "horse",
+      "racer",
       "important",
-      "racer"
+      "horse",
+      "racetrack"
     ],
     "relationship": 0.08,
     "trust": 0.1,
@@ -1144,12 +1144,12 @@
     "name": "柳絮",
     "role": "自由白鸽 / 天空巡游者",
     "tags": [
-      "mischief",
-      "sky",
+      "important",
       "bird",
-      "pigeon",
       "roaming",
-      "important"
+      "mischief",
+      "pigeon",
+      "sky"
     ],
     "relationship": 0.06,
     "trust": 0.05,

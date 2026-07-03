@@ -3,7 +3,7 @@
   "interval_minutes": 30,
   "quota_date": "2026-07-03",
   "llm_calls_today": 0,
-  "last_tick_at": "2026-07-03T01:13:44",
+  "last_tick_at": "2026-07-03T09:23:49",
   "seen_notification_ids": [
     "bcd5a7b403c3ff0f",
     "30a1f599bbb8afe5",
@@ -114,7 +114,7 @@
     "notifications": [],
     "daily_share": {
       "queued": false,
-      "reason": "quiet_hours"
+      "reason": "no_recent_session"
     },
     "proactive_candidate": {
       "queued": false,

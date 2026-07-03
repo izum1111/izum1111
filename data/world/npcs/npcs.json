@@ -19,12 +19,12 @@
     ],
     "tags": [
       "quan",
-      "music",
-      "food",
-      "daily",
       "childhood_friend",
+      "daily",
+      "music",
       "important",
       "city",
+      "food",
       "friend"
     ],
     "metadata": {
@@ -55,10 +55,10 @@
     ],
     "tags": [
       "piano",
-      "neighbor",
-      "student",
       "school",
-      "work"
+      "work",
+      "student",
+      "neighbor"
     ],
     "metadata": {
       "home_area": "南溪巷",
@@ -85,9 +85,9 @@
     ],
     "tags": [
       "instrument",
-      "violin",
       "shop",
-      "goal"
+      "goal",
+      "violin"
     ],
     "metadata": {
       "home_area": "旧琴坊",
@@ -114,9 +114,9 @@
     ],
     "tags": [
       "network",
+      "work",
       "city",
-      "concert",
-      "work"
+      "concert"
     ],
     "metadata": {
       "home_area": "城东小音乐厅",
@@ -142,10 +142,10 @@
       "打趣她和泉"
     ],
     "tags": [
-      "neighbor",
-      "food",
+      "village",
       "daily",
-      "village"
+      "food",
+      "neighbor"
     ],
     "metadata": {
       "home_area": "南溪巷",
@@ -171,11 +171,11 @@
       "讲旧洞口的故事"
     ],
     "tags": [
-      "field",
-      "neighbor",
+      "rest",
       "village",
+      "field",
       "pond",
-      "rest"
+      "neighbor"
     ],
     "metadata": {
       "home_area": "南溪巷",
@@ -201,11 +201,11 @@
       "围观练琴"
     ],
     "tags": [
-      "woods",
-      "children",
       "school",
       "village",
-      "pond"
+      "pond",
+      "children",
+      "woods"
     ],
     "metadata": {
       "home_area": "南溪巷",
@@ -231,11 +231,11 @@
       "借用旧谱架"
     ],
     "tags": [
-      "teaching",
-      "children",
       "school",
       "village",
-      "work"
+      "teaching",
+      "work",
+      "children"
     ],
     "metadata": {
       "home_area": "巷口小学",
@@ -261,11 +261,11 @@
       "听到商场活动"
     ],
     "tags": [
-      "lottery",
       "shop",
-      "neighbor",
+      "village",
       "transport",
-      "village"
+      "lottery",
+      "neighbor"
     ],
     "metadata": {
       "home_area": "南溪巷口",
@@ -291,11 +291,11 @@
       "商场打折消息"
     ],
     "tags": [
-      "mall",
       "night",
-      "neighbor",
+      "city",
+      "mall",
       "food",
-      "city"
+      "neighbor"
     ],
     "metadata": {
       "home_area": "澄桥城区",
@@ -321,9 +321,9 @@
       "说楼下酒吧太吵"
     ],
     "tags": [
+      "daily",
       "studio",
       "night",
-      "daily",
       "city"
     ],
     "metadata": {
@@ -350,11 +350,11 @@
       "拒绝太吵的邀约"
     ],
     "tags": [
-      "night",
-      "music",
       "bar",
-      "city",
-      "work"
+      "music",
+      "night",
+      "work",
+      "city"
     ],
     "metadata": {
       "home_area": "夜市酒吧街",
@@ -380,10 +380,10 @@
       "送一份热汤"
     ],
     "tags": [
-      "mall",
-      "food",
       "comfort",
-      "city"
+      "city",
+      "mall",
+      "food"
     ],
     "metadata": {
       "home_area": "澄桥剧院商场",
@@ -410,10 +410,10 @@
     ],
     "tags": [
       "network",
-      "study",
+      "patron",
       "city",
       "concert",
-      "patron"
+      "study"
     ],
     "metadata": {
       "home_area": "剧院圈",
@@ -439,11 +439,11 @@
       "临时校对小活"
     ],
     "tags": [
-      "score",
       "shop",
       "daily",
+      "work",
       "city",
-      "work"
+      "score"
     ],
     "metadata": {
       "home_area": "澄桥复印装订店",
@@ -469,9 +469,9 @@
       "车上遇见熟人"
     ],
     "tags": [
-      "transport",
       "daily",
       "village",
+      "transport",
       "city"
     ],
     "metadata": {
@@ -498,10 +498,10 @@
       "看见邻居求助信息"
     ],
     "tags": [
-      "neighbor",
+      "rest",
       "village",
       "clinic",
-      "rest"
+      "neighbor"
     ],
     "metadata": {
       "home_area": "南溪社区诊所",
@@ -527,11 +527,11 @@
       "便宜但占地方的谱箱"
     ],
     "tags": [
-      "score",
       "daily",
-      "city",
       "goal",
-      "book"
+      "book",
+      "city",
+      "score"
     ],
     "metadata": {
       "home_area": "旧书摊",
@@ -568,9 +568,9 @@
     ],
     "tags": [
       "shop",
-      "market",
-      "nature",
       "important",
+      "nature",
+      "market",
       "flower"
     ],
     "npc_params": {
@@ -610,11 +610,11 @@
       "在窗台上晒太阳"
     ],
     "tags": [
-      "museum",
-      "specimen",
       "quiet",
+      "important",
+      "museum",
       "fish",
-      "important"
+      "specimen"
     ],
     "npc_params": {
       "wind_threshold": 0.6,
@@ -654,10 +654,10 @@
       "到河边喝水"
     ],
     "tags": [
+      "free",
+      "important",
       "elephant",
       "roaming",
-      "important",
-      "free",
       "auspicious"
     ],
     "npc_params": {
@@ -699,9 +699,9 @@
     "tags": [
       "observer",
       "cat",
-      "roaming",
+      "fighter",
       "important",
-      "fighter"
+      "roaming"
     ],
     "npc_params": {
       "move_probability": 0.6,
@@ -747,10 +747,10 @@
     ],
     "tags": [
       "uma_musume",
-      "racetrack",
-      "horse",
+      "racer",
       "important",
-      "racer"
+      "horse",
+      "racetrack"
     ],
     "npc_params": {
       "sleep_quality": 0.7,
@@ -790,12 +790,12 @@
       "飞到赛马城看台上混在鸽群里蹭投食"
     ],
     "tags": [
-      "mischief",
-      "sky",
+      "important",
       "bird",
-      "pigeon",
       "roaming",
-      "important"
+      "mischief",
+      "pigeon",
+      "sky"
     ],
     "npc_params": {
       "move_probability": 0.45,
